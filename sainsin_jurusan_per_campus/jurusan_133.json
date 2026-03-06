@@ -1,0 +1,274 @@
+{
+  "data": [
+    {
+      "id": "133013",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "183",
+      "capacity": "60",
+      "acceptance_rate": 32.79,
+      "id_univ": "133"
+    },
+    {
+      "id": "133030",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "133"
+    },
+    {
+      "id": "133024",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "108",
+      "capacity": "60",
+      "acceptance_rate": 55.56,
+      "id_univ": "133"
+    },
+    {
+      "id": "133008",
+      "name": "BUDI DAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "22",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "133"
+    },
+    {
+      "id": "133014",
+      "name": "ILMU ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "158",
+      "capacity": "60",
+      "acceptance_rate": 37.97,
+      "id_univ": "133"
+    },
+    {
+      "id": "133020",
+      "name": "ILMU HUBUNGAN INTERNASIONAL",
+      "type": "Sarjana",
+      "interest": "84",
+      "capacity": "46",
+      "acceptance_rate": 54.76,
+      "id_univ": "133"
+    },
+    {
+      "id": "133019",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "201",
+      "capacity": "20",
+      "acceptance_rate": 9.95,
+      "id_univ": "133"
+    },
+    {
+      "id": "133003",
+      "name": "ILMU KELAUTAN",
+      "type": "Sarjana",
+      "interest": "50",
+      "capacity": "38",
+      "acceptance_rate": 76,
+      "id_univ": "133"
+    },
+    {
+      "id": "133015",
+      "name": "ILMU PEMERINTAHAN",
+      "type": "Sarjana",
+      "interest": "116",
+      "capacity": "60",
+      "acceptance_rate": 51.72,
+      "id_univ": "133"
+    },
+    {
+      "id": "133026",
+      "name": "KAJIAN FILM, TELEVISI, DAN MEDIA",
+      "type": "Sarjana",
+      "interest": "48",
+      "capacity": "40",
+      "acceptance_rate": 83.33,
+      "id_univ": "133"
+    },
+    {
+      "id": "133021",
+      "name": "KEDOKTERAN",
+      "type": "Sarjana",
+      "interest": "353",
+      "capacity": "20",
+      "acceptance_rate": 5.67,
+      "id_univ": "133"
+    },
+    {
+      "id": "133025",
+      "name": "KEWIRAUSAHAAN",
+      "type": "Sarjana",
+      "interest": "47",
+      "capacity": "20",
+      "acceptance_rate": 42.55,
+      "id_univ": "133"
+    },
+    {
+      "id": "133023",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "38",
+      "acceptance_rate": 100,
+      "id_univ": "133"
+    },
+    {
+      "id": "133018",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "243",
+      "capacity": "60",
+      "acceptance_rate": 24.69,
+      "id_univ": "133"
+    },
+    {
+      "id": "133004",
+      "name": "MANAJEMEN SUMBERDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "28",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "133"
+    },
+    {
+      "id": "133012",
+      "name": "PENDIDIKAN BAHASA INDONESIA",
+      "type": "Sarjana",
+      "interest": "101",
+      "capacity": "60",
+      "acceptance_rate": 59.41,
+      "id_univ": "133"
+    },
+    {
+      "id": "133017",
+      "name": "PENDIDIKAN BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "77",
+      "capacity": "60",
+      "acceptance_rate": 77.92,
+      "id_univ": "133"
+    },
+    {
+      "id": "133006",
+      "name": "PENDIDIKAN BIOLOGI",
+      "type": "Sarjana",
+      "interest": "52",
+      "capacity": "40",
+      "acceptance_rate": 76.92,
+      "id_univ": "133"
+    },
+    {
+      "id": "133029",
+      "name": "PENDIDIKAN FISIKA",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "133"
+    },
+    {
+      "id": "133007",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "38",
+      "acceptance_rate": 100,
+      "id_univ": "133"
+    },
+    {
+      "id": "133005",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "30",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "133"
+    },
+    {
+      "id": "133027",
+      "name": "PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "133"
+    },
+    {
+      "id": "133010",
+      "name": "SOSIAL EKONOMI PERIKANAN",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "133"
+    },
+    {
+      "id": "133016",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "60",
+      "capacity": "40",
+      "acceptance_rate": 66.67,
+      "id_univ": "133"
+    },
+    {
+      "id": "133001",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "125",
+      "capacity": "54",
+      "acceptance_rate": 43.2,
+      "id_univ": "133"
+    },
+    {
+      "id": "133022",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "137",
+      "capacity": "32",
+      "acceptance_rate": 23.36,
+      "id_univ": "133"
+    },
+    {
+      "id": "133002",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "248",
+      "capacity": "60",
+      "acceptance_rate": 24.19,
+      "id_univ": "133"
+    },
+    {
+      "id": "133011",
+      "name": "TEKNIK PERKAPALAN",
+      "type": "Sarjana",
+      "interest": "128",
+      "capacity": "32",
+      "acceptance_rate": 25,
+      "id_univ": "133"
+    },
+    {
+      "id": "133028",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "24",
+      "acceptance_rate": -1,
+      "id_univ": "133"
+    },
+    {
+      "id": "133009",
+      "name": "TEKNOLOGI HASIL PERIKANAN",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "133"
+    }
+  ]
+}

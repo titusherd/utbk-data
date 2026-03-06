@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "id": "194002",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "44",
+      "acceptance_rate": 100,
+      "id_univ": "194"
+    },
+    {
+      "id": "194001",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": null,
+      "capacity": "44",
+      "acceptance_rate": 100,
+      "id_univ": "194"
+    },
+    {
+      "id": "194003",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "24",
+      "capacity": "60",
+      "acceptance_rate": 100,
+      "id_univ": "194"
+    }
+  ]
+}

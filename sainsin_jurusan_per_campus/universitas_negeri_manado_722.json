@@ -1,0 +1,481 @@
+{
+  "data": [
+    {
+      "id": "722046",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "90",
+      "capacity": "62",
+      "acceptance_rate": 68.89,
+      "id_univ": "722"
+    },
+    {
+      "id": "722018",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "22",
+      "acceptance_rate": 88,
+      "id_univ": "722"
+    },
+    {
+      "id": "722026",
+      "name": "BAH & SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "27",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722047",
+      "name": "BIMBINGAN KONSELING",
+      "type": "Sarjana",
+      "interest": "56",
+      "capacity": "50",
+      "acceptance_rate": 89.29,
+      "id_univ": "722"
+    },
+    {
+      "id": "722057",
+      "name": "GEOFISIKA",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722035",
+      "name": "ILMU ADM NEGARA",
+      "type": "Sarjana",
+      "interest": "49",
+      "capacity": "30",
+      "acceptance_rate": 61.22,
+      "id_univ": "722"
+    },
+    {
+      "id": "722002",
+      "name": "ILMU BIOLOGI",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722052",
+      "name": "ILMU EKONOMI",
+      "type": "Sarjana",
+      "interest": "30",
+      "capacity": "26",
+      "acceptance_rate": 86.67,
+      "id_univ": "722"
+    },
+    {
+      "id": "722006",
+      "name": "ILMU FISIKA",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722012",
+      "name": "ILMU GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "6",
+      "capacity": "8",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722036",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "85",
+      "capacity": "70",
+      "acceptance_rate": 82.35,
+      "id_univ": "722"
+    },
+    {
+      "id": "722013",
+      "name": "ILMU KEOLAHRAGAAN",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "12",
+      "acceptance_rate": 85.71,
+      "id_univ": "722"
+    },
+    {
+      "id": "722021",
+      "name": "ILMU KESEHATAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "185",
+      "capacity": "70",
+      "acceptance_rate": 37.84,
+      "id_univ": "722"
+    },
+    {
+      "id": "722004",
+      "name": "ILMU KIMIA",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722058",
+      "name": "ILMU LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722055",
+      "name": "MANAJEMEN PEMASARAN",
+      "type": "Diploma Tiga",
+      "interest": "137",
+      "capacity": "12",
+      "acceptance_rate": 8.76,
+      "id_univ": "722"
+    },
+    {
+      "id": "722038",
+      "name": "MANAJEMEN S1",
+      "type": "Sarjana",
+      "interest": "159",
+      "capacity": "106",
+      "acceptance_rate": 66.67,
+      "id_univ": "722"
+    },
+    {
+      "id": "722037",
+      "name": "PEND EKONOMI S1",
+      "type": "Sarjana",
+      "interest": "24",
+      "capacity": "26",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722034",
+      "name": "PEND GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722048",
+      "name": "PEND. ANAK USIA DINI",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722025",
+      "name": "PEND. BAH INGGRIS",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "24",
+      "acceptance_rate": 77.42,
+      "id_univ": "722"
+    },
+    {
+      "id": "722028",
+      "name": "PEND. BAH. JERMAN",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "4",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722029",
+      "name": "PEND. BAH. PERANCIS",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "4",
+      "acceptance_rate": -1,
+      "id_univ": "722"
+    },
+    {
+      "id": "722024",
+      "name": "PEND. BAHASA INDONESIA",
+      "type": "Sarjana",
+      "interest": "65",
+      "capacity": "38",
+      "acceptance_rate": 58.46,
+      "id_univ": "722"
+    },
+    {
+      "id": "722027",
+      "name": "PEND. BAHASA JEPANG",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722001",
+      "name": "PEND. BIOLOGI",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722005",
+      "name": "PEND. FISIKA",
+      "type": "Sarjana",
+      "interest": "6",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722010",
+      "name": "PEND. INF./KOM",
+      "type": "Sarjana",
+      "interest": "45",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722040",
+      "name": "PEND. JASMANI, KES. REK",
+      "type": "Sarjana",
+      "interest": "32",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722039",
+      "name": "PEND. KEPELATIHAN OR",
+      "type": "Sarjana",
+      "interest": "26",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722023",
+      "name": "PEND. KES. KEL",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722003",
+      "name": "PEND. KIMIA",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722007",
+      "name": "PEND. MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722033",
+      "name": "PEND. SEJARAH",
+      "type": "Sarjana",
+      "interest": "19",
+      "capacity": "16",
+      "acceptance_rate": 84.21,
+      "id_univ": "722"
+    },
+    {
+      "id": "722030",
+      "name": "PEND. SENI MUSIK",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722031",
+      "name": "PEND. SENI RUPA",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "8",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722008",
+      "name": "PEND. TEK BANGUNAN",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722009",
+      "name": "PEND. TEK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722011",
+      "name": "PEND. TEK MESIN",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722017",
+      "name": "PENDIDIKAN IPA",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722051",
+      "name": "PENDIDIKAN IPS",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "8",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722049",
+      "name": "PENDIDIKAN SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "16",
+      "acceptance_rate": 80,
+      "id_univ": "722"
+    },
+    {
+      "id": "722044",
+      "name": "PGSD",
+      "type": "Sarjana",
+      "interest": "166",
+      "capacity": "142",
+      "acceptance_rate": 85.54,
+      "id_univ": "722"
+    },
+    {
+      "id": "722042",
+      "name": "PLB/P.KH",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722041",
+      "name": "PLS",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    },
+    {
+      "id": "722032",
+      "name": "PPKN",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "16",
+      "acceptance_rate": 64,
+      "id_univ": "722"
+    },
+    {
+      "id": "722043",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "157",
+      "capacity": "78",
+      "acceptance_rate": 49.68,
+      "id_univ": "722"
+    },
+    {
+      "id": "722019",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "157",
+      "capacity": "66",
+      "acceptance_rate": 42.04,
+      "id_univ": "722"
+    },
+    {
+      "id": "722053",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "18",
+      "capacity": "12",
+      "acceptance_rate": 66.67,
+      "id_univ": "722"
+    },
+    {
+      "id": "722022",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "38",
+      "capacity": "30",
+      "acceptance_rate": 78.95,
+      "id_univ": "722"
+    },
+    {
+      "id": "722020",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "54",
+      "capacity": "38",
+      "acceptance_rate": 70.37,
+      "id_univ": "722"
+    },
+    {
+      "id": "722054",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "131",
+      "capacity": "12",
+      "acceptance_rate": 9.16,
+      "id_univ": "722"
+    },
+    {
+      "id": "722056",
+      "name": "TEKNOLOGI KAYU",
+      "type": "Diploma Tiga",
+      "interest": "5",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "722"
+    }
+  ]
+}

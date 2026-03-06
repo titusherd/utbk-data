@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "id": "123004",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "49",
+      "capacity": "53",
+      "acceptance_rate": 100,
+      "id_univ": "123"
+    },
+    {
+      "id": "123005",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "53",
+      "acceptance_rate": 100,
+      "id_univ": "123"
+    },
+    {
+      "id": "123011",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "124",
+      "capacity": "60",
+      "acceptance_rate": 48.39,
+      "id_univ": "123"
+    },
+    {
+      "id": "123010",
+      "name": "HUKUM",
+      "type": "Sarjana",
+      "interest": "267",
+      "capacity": "80",
+      "acceptance_rate": 29.96,
+      "id_univ": "123"
+    },
+    {
+      "id": "123006",
+      "name": "ILMU KESEHATAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "374",
+      "capacity": "200",
+      "acceptance_rate": 53.48,
+      "id_univ": "123"
+    },
+    {
+      "id": "123001",
+      "name": "ILMU KOMPUTER",
+      "type": "Sarjana",
+      "interest": "276",
+      "capacity": "108",
+      "acceptance_rate": 39.13,
+      "id_univ": "123"
+    },
+    {
+      "id": "123008",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "221",
+      "capacity": "88",
+      "acceptance_rate": 39.82,
+      "id_univ": "123"
+    },
+    {
+      "id": "123007",
+      "name": "ILMU PERPUSTAKAAN",
+      "type": "Sarjana",
+      "interest": "67",
+      "capacity": "95",
+      "acceptance_rate": 100,
+      "id_univ": "123"
+    },
+    {
+      "id": "123009",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "356",
+      "capacity": "140",
+      "acceptance_rate": 39.33,
+      "id_univ": "123"
+    },
+    {
+      "id": "123003",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "26",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "123"
+    },
+    {
+      "id": "123002",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "215",
+      "capacity": "114",
+      "acceptance_rate": 53.02,
+      "id_univ": "123"
+    }
+  ]
+}

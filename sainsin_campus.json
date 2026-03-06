@@ -1,0 +1,588 @@
+{
+  "data": [
+    {
+      "id": "341",
+      "name": "INSTITUT PERTANIAN BOGOR"
+    },
+    {
+      "id": "332",
+      "name": "INSTITUT TEKNOLOGI BANDUNG"
+    },
+    {
+      "id": "718",
+      "name": "INSTITUT TEKNOLOGI BJ. HABIBIE SULAWESI SELATAN"
+    },
+    {
+      "id": "542",
+      "name": "INSTITUT TEKNOLOGI KALIMANTAN"
+    },
+    {
+      "id": "382",
+      "name": "INSTITUT TEKNOLOGI SEPULUH NOPEMBER"
+    },
+    {
+      "id": "192",
+      "name": "INSTITUT TEKNOLOGI SUMATERA"
+    },
+    {
+      "id": "115",
+      "name": "ISBI ACEH"
+    },
+    {
+      "id": "335",
+      "name": "ISBI BANDUNG"
+    },
+    {
+      "id": "913",
+      "name": "ISBI TANAH PAPUA"
+    },
+    {
+      "id": "613",
+      "name": "ISI DENPASAR"
+    },
+    {
+      "id": "143",
+      "name": "ISI PADANG PANJANG"
+    },
+    {
+      "id": "354",
+      "name": "ISI SURAKARTA"
+    },
+    {
+      "id": "364",
+      "name": "ISI YOGYAKARTA"
+    },
+    {
+      "id": "482",
+      "name": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA (PENS)"
+    },
+    {
+      "id": "432",
+      "name": "POLITEKNIK MANUFAKTUR BANDUNG"
+    },
+    {
+      "id": "281",
+      "name": "POLITEKNIK MANUFAKTUR NEGERI BANGKA BELITUNG"
+    },
+    {
+      "id": "454",
+      "name": "POLITEKNIK MARITIM NEGERI INDONESIA "
+    },
+    {
+      "id": "831",
+      "name": "POLITEKNIK NEGERI AMBON"
+    },
+    {
+      "id": "617",
+      "name": "POLITEKNIK NEGERI BALI"
+    },
+    {
+      "id": "563",
+      "name": "POLITEKNIK NEGERI BALIKPAPAN"
+    },
+    {
+      "id": "431",
+      "name": "POLITEKNIK NEGERI BANDUNG"
+    },
+    {
+      "id": "536",
+      "name": "POLITEKNIK NEGERI BANJARMASIN"
+    },
+    {
+      "id": "471",
+      "name": "POLITEKNIK NEGERI BANYUWANGI"
+    },
+    {
+      "id": "231",
+      "name": "POLITEKNIK NEGERI BATAM"
+    },
+    {
+      "id": "232",
+      "name": "POLITEKNIK NEGERI BENGKALIS"
+    },
+    {
+      "id": "453",
+      "name": "POLITEKNIK NEGERI CILACAP"
+    },
+    {
+      "id": "931",
+      "name": "POLITEKNIK NEGERI FAKFAK"
+    },
+    {
+      "id": "433",
+      "name": "POLITEKNIK NEGERI INDRAMAYU"
+    },
+    {
+      "id": "421",
+      "name": "POLITEKNIK NEGERI JAKARTA"
+    },
+    {
+      "id": "472",
+      "name": "POLITEKNIK NEGERI JEMBER"
+    },
+    {
+      "id": "516",
+      "name": "POLITEKNIK NEGERI KETAPANG"
+    },
+    {
+      "id": "641",
+      "name": "POLITEKNIK NEGERI KUPANG"
+    },
+    {
+      "id": "291",
+      "name": "POLITEKNIK NEGERI LAMPUNG"
+    },
+    {
+      "id": "221",
+      "name": "POLITEKNIK NEGERI LHOKSEUMAWE"
+    },
+    {
+      "id": "473",
+      "name": "POLITEKNIK NEGERI MADIUN"
+    },
+    {
+      "id": "483",
+      "name": "POLITEKNIK NEGERI MADURA"
+    },
+    {
+      "id": "474",
+      "name": "POLITEKNIK NEGERI MALANG"
+    },
+    {
+      "id": "727",
+      "name": "POLITEKNIK NEGERI MANADO"
+    },
+    {
+      "id": "222",
+      "name": "POLITEKNIK NEGERI MEDAN"
+    },
+    {
+      "id": "422",
+      "name": "POLITEKNIK NEGERI MEDIA KREATIF"
+    },
+    {
+      "id": "552",
+      "name": "POLITEKNIK NEGERI NUNUKAN"
+    },
+    {
+      "id": "728",
+      "name": "POLITEKNIK NEGERI NUSA UTARA"
+    },
+    {
+      "id": "241",
+      "name": "POLITEKNIK NEGERI PADANG"
+    },
+    {
+      "id": "515",
+      "name": "POLITEKNIK NEGERI PONTIANAK"
+    },
+    {
+      "id": "562",
+      "name": "POLITEKNIK NEGERI SAMARINDA"
+    },
+    {
+      "id": "517",
+      "name": "POLITEKNIK NEGERI SAMBAS"
+    },
+    {
+      "id": "452",
+      "name": "POLITEKNIK NEGERI SEMARANG"
+    },
+    {
+      "id": "271",
+      "name": "POLITEKNIK NEGERI SRIWIJAYA"
+    },
+    {
+      "id": "434",
+      "name": "POLITEKNIK NEGERI SUBANG"
+    },
+    {
+      "id": "537",
+      "name": "POLITEKNIK NEGERI TANAH LAUT"
+    },
+    {
+      "id": "716",
+      "name": "POLITEKNIK NEGERI UJUNG PANDANG"
+    },
+    {
+      "id": "832",
+      "name": "POLITEKNIK PERIKANAN NEGERI TUAL"
+    },
+    {
+      "id": "481",
+      "name": "POLITEKNIK PERKAPALAN NEGERI SURABAYA"
+    },
+    {
+      "id": "642",
+      "name": "POLITEKNIK PERTANIAN NEGERI KUPANG"
+    },
+    {
+      "id": "717",
+      "name": "POLITEKNIK PERTANIAN NEGERI PANGKAJENE KEPULAUAN"
+    },
+    {
+      "id": "242",
+      "name": "POLITEKNIK PERTANIAN NEGERI PAYAKUMBUH"
+    },
+    {
+      "id": "561",
+      "name": "POLITEKNIK PERTANIAN NEGERI SAMARINDA"
+    },
+    {
+      "id": "368",
+      "name": "UIN K.H. ABDURRAHMAN WAHID PEKALONGAN"
+    },
+    {
+      "id": "194",
+      "name": "UIN MAHMUD YUNUS BATUSANGKAR"
+    },
+    {
+      "id": "366",
+      "name": "UIN PROFESOR KIAI HAJI SAIFUDDIN ZUHRI PURWOKERTO"
+    },
+    {
+      "id": "367",
+      "name": "UIN SALATIGA"
+    },
+    {
+      "id": "195",
+      "name": "UIN SJECH M. DJAMIL DJAMBEK BUKITTINGGI"
+    },
+    {
+      "id": "571",
+      "name": "UIN SULTAN AJI MUHAMMAD IDRIS SAMARINDA"
+    },
+    {
+      "id": "124",
+      "name": "UIN SYEKH ALI HASAN AHMAD ADDARY PADANGSIDIMPUAN"
+    },
+    {
+      "id": "381",
+      "name": "UNIVERSITAS AIRLANGGA"
+    },
+    {
+      "id": "141",
+      "name": "UNIVERSITAS ANDALAS"
+    },
+    {
+      "id": "181",
+      "name": "UNIVERSITAS BANGKA BELITUNG"
+    },
+    {
+      "id": "161",
+      "name": "UNIVERSITAS BENGKULU"
+    },
+    {
+      "id": "551",
+      "name": "UNIVERSITAS BORNEO TARAKAN"
+    },
+    {
+      "id": "372",
+      "name": "UNIVERSITAS BRAWIJAYA"
+    },
+    {
+      "id": "911",
+      "name": "UNIVERSITAS CENDERAWASIH"
+    },
+    {
+      "id": "355",
+      "name": "UNIVERSITAS DIPONEGORO"
+    },
+    {
+      "id": "361",
+      "name": "UNIVERSITAS GADJAH MADA"
+    },
+    {
+      "id": "751",
+      "name": "UNIVERSITAS HALUOLEO"
+    },
+    {
+      "id": "711",
+      "name": "UNIVERSITAS HASANUDDIN"
+    },
+    {
+      "id": "321",
+      "name": "UNIVERSITAS INDONESIA"
+    },
+    {
+      "id": "713",
+      "name": "UNIVERSITAS ISLAM NEGERI ALAUDDIN"
+    },
+    {
+      "id": "532",
+      "name": "UNIVERSITAS ISLAM NEGERI ANTASARI BANJARMASIN"
+    },
+    {
+      "id": "116",
+      "name": "UNIVERSITAS ISLAM NEGERI AR-RANIRY"
+    },
+    {
+      "id": "732",
+      "name": "UNIVERSITAS ISLAM NEGERI DATOKARAMA PALU"
+    },
+    {
+      "id": "144",
+      "name": "UNIVERSITAS ISLAM NEGERI IMAM BONJOL PADANG"
+    },
+    {
+      "id": "322",
+      "name": "UNIVERSITAS ISLAM NEGERI JAKARTA"
+    },
+    {
+      "id": "374",
+      "name": "UNIVERSITAS ISLAM NEGERI MALANG (UIN MALANG)"
+    },
+    {
+      "id": "622",
+      "name": "UNIVERSITAS ISLAM NEGERI MATARAM"
+    },
+    {
+      "id": "172",
+      "name": "UNIVERSITAS ISLAM NEGERI RADEN FATAH"
+    },
+    {
+      "id": "193",
+      "name": "UNIVERSITAS ISLAM NEGERI RADEN INTAN LAMPUNG"
+    },
+    {
+      "id": "358",
+      "name": "UNIVERSITAS ISLAM NEGERI RADEN MAS SAID SURAKARTA"
+    },
+    {
+      "id": "312",
+      "name": "UNIVERSITAS ISLAM NEGERI SULTAN MAULANA HASANUDDIN BANTEN"
+    },
+    {
+      "id": "132",
+      "name": "UNIVERSITAS ISLAM NEGERI SULTAN SYARIF KASIM"
+    },
+    {
+      "id": "152",
+      "name": "UNIVERSITAS ISLAM NEGERI SULTAN THAHA SAIFUDDIN JAMBI"
+    },
+    {
+      "id": "123",
+      "name": "UNIVERSITAS ISLAM NEGERI SUMATERA UTARA"
+    },
+    {
+      "id": "386",
+      "name": "UNIVERSITAS ISLAM NEGERI SUNAN AMPEL SURABAYA"
+    },
+    {
+      "id": "336",
+      "name": "UNIVERSITAS ISLAM NEGERI SUNAN GUNUNG DJATI"
+    },
+    {
+      "id": "365",
+      "name": "UNIVERSITAS ISLAM NEGERI SUNAN KALIJAGA"
+    },
+    {
+      "id": "357",
+      "name": "UNIVERSITAS ISLAM NEGERI WALISONGO"
+    },
+    {
+      "id": "151",
+      "name": "UNIVERSITAS JAMBI"
+    },
+    {
+      "id": "371",
+      "name": "UNIVERSITAS JEMBER"
+    },
+    {
+      "id": "351",
+      "name": "UNIVERSITAS JENDERAL SOEDIRMAN"
+    },
+    {
+      "id": "821",
+      "name": "UNIVERSITAS KHAIRUN"
+    },
+    {
+      "id": "531",
+      "name": "UNIVERSITAS LAMBUNG MANGKURAT"
+    },
+    {
+      "id": "191",
+      "name": "UNIVERSITAS LAMPUNG"
+    },
+    {
+      "id": "112",
+      "name": "UNIVERSITAS MALIKUSSALEH"
+    },
+    {
+      "id": "133",
+      "name": "UNIVERSITAS MARITIM RAJA ALI HAJI"
+    },
+    {
+      "id": "621",
+      "name": "UNIVERSITAS MATARAM"
+    },
+    {
+      "id": "541",
+      "name": "UNIVERSITAS MULAWARMAN"
+    },
+    {
+      "id": "912",
+      "name": "UNIVERSITAS MUSAMUS MERAUKE"
+    },
+    {
+      "id": "752",
+      "name": "UNIVERSITAS NEGERI GORONTALO"
+    },
+    {
+      "id": "323",
+      "name": "UNIVERSITAS NEGERI JAKARTA"
+    },
+    {
+      "id": "712",
+      "name": "UNIVERSITAS NEGERI MAKASSAR"
+    },
+    {
+      "id": "373",
+      "name": "UNIVERSITAS NEGERI MALANG"
+    },
+    {
+      "id": "722",
+      "name": "UNIVERSITAS NEGERI MANADO"
+    },
+    {
+      "id": "122",
+      "name": "UNIVERSITAS NEGERI MEDAN"
+    },
+    {
+      "id": "142",
+      "name": "UNIVERSITAS NEGERI PADANG"
+    },
+    {
+      "id": "356",
+      "name": "UNIVERSITAS NEGERI SEMARANG"
+    },
+    {
+      "id": "383",
+      "name": "UNIVERSITAS NEGERI SURABAYA"
+    },
+    {
+      "id": "362",
+      "name": "UNIVERSITAS NEGERI YOGYAKARTA"
+    },
+    {
+      "id": "631",
+      "name": "UNIVERSITAS NUSA CENDANA"
+    },
+    {
+      "id": "333",
+      "name": "UNIVERSITAS PADJADJARAN"
+    },
+    {
+      "id": "521",
+      "name": "UNIVERSITAS PALANGKARAYA"
+    },
+    {
+      "id": "921",
+      "name": "UNIVERSITAS PAPUA"
+    },
+    {
+      "id": "811",
+      "name": "UNIVERSITAS PATTIMURA"
+    },
+    {
+      "id": "612",
+      "name": "UNIVERSITAS PENDIDIKAN GANESHA"
+    },
+    {
+      "id": "334",
+      "name": "UNIVERSITAS PENDIDIKAN INDONESIA"
+    },
+    {
+      "id": "131",
+      "name": "UNIVERSITAS RIAU"
+    },
+    {
+      "id": "721",
+      "name": "UNIVERSITAS SAM RATULANGI"
+    },
+    {
+      "id": "114",
+      "name": "UNIVERSITAS SAMUDRA"
+    },
+    {
+      "id": "353",
+      "name": "UNIVERSITAS SEBELAS MARET"
+    },
+    {
+      "id": "753",
+      "name": "UNIVERSITAS SEMBILAN BELAS NOVEMBER KOLAKA"
+    },
+    {
+      "id": "342",
+      "name": "UNIVERSITAS SILIWANGI"
+    },
+    {
+      "id": "331",
+      "name": "UNIVERSITAS SINGAPERBANGSA KARAWANG"
+    },
+    {
+      "id": "171",
+      "name": "UNIVERSITAS SRIWIJAYA"
+    },
+    {
+      "id": "741",
+      "name": "UNIVERSITAS SULAWESI BARAT"
+    },
+    {
+      "id": "311",
+      "name": "UNIVERSITAS SULTAN AGENG TIRTAYASA"
+    },
+    {
+      "id": "121",
+      "name": "UNIVERSITAS SUMATERA UTARA"
+    },
+    {
+      "id": "111",
+      "name": "UNIVERSITAS SYIAH KUALA"
+    },
+    {
+      "id": "731",
+      "name": "UNIVERSITAS TADULAKO"
+    },
+    {
+      "id": "511",
+      "name": "UNIVERSITAS TANJUNGPURA"
+    },
+    {
+      "id": "329",
+      "name": "UNIVERSITAS TERBUKA"
+    },
+    {
+      "id": "113",
+      "name": "UNIVERSITAS TEUKU UMAR"
+    },
+    {
+      "id": "352",
+      "name": "UNIVERSITAS TIDAR"
+    },
+    {
+      "id": "632",
+      "name": "UNIVERSITAS TIMOR"
+    },
+    {
+      "id": "384",
+      "name": "UNIVERSITAS TRUNOJOYO MADURA"
+    },
+    {
+      "id": "611",
+      "name": "UNIVERSITAS UDAYANA"
+    },
+    {
+      "id": "324",
+      "name": "UPN \"VETERAN\" JAKARTA"
+    },
+    {
+      "id": "385",
+      "name": "UPN \"VETERAN\" JAWA TIMUR"
+    },
+    {
+      "id": "363",
+      "name": "UPN \"VETERAN\" YOGYAKARTA"
+    }
+  ]
+}

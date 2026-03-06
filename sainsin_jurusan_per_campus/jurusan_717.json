@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": "717013",
+      "name": "ADMINISTRASI BISNIS INTERNASIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "42",
+      "capacity": "24",
+      "acceptance_rate": 57.14,
+      "id_univ": "717"
+    },
+    {
+      "id": "717012",
+      "name": "AGRIBISNIS PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "20",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717003",
+      "name": "AGRIBISNIS PETERNAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "5",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717001",
+      "name": "AGROINDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "23",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717020",
+      "name": "AKUNTANSI BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717017",
+      "name": "PENANGKAPAN IKAN",
+      "type": "Diploma Tiga",
+      "interest": "9",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717002",
+      "name": "PENGELOLAAN PELABUHAN PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "9",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717008",
+      "name": "PENGELOLAAN PERKEBUNAN KOPI",
+      "type": "Sarjana Terapan",
+      "interest": "1",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717011",
+      "name": "PENGOLAHAN DAN PENYIMPANAN HASIL PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "7",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717018",
+      "name": "TEKNIK KELAUTAN",
+      "type": "Diploma Tiga",
+      "interest": "44",
+      "capacity": "14",
+      "acceptance_rate": 31.82,
+      "id_univ": "717"
+    },
+    {
+      "id": "717009",
+      "name": "TEKNOLOGI BUDIDAYA PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "21",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717006",
+      "name": "TEKNOLOGI PAKAN TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "2",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717004",
+      "name": "TEKNOLOGI PEMBENIHAN IKAN",
+      "type": "Sarjana Terapan",
+      "interest": "6",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717007",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN HORTIKULTURA",
+      "type": "Sarjana Terapan",
+      "interest": "3",
+      "capacity": "17",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717005",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "12",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    },
+    {
+      "id": "717010",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "8",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "717"
+    }
+  ]
+}

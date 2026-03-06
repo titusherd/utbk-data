@@ -1,0 +1,112 @@
+{
+  "data": [
+    {
+      "id": "357009",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "53",
+      "capacity": "42",
+      "acceptance_rate": 79.25,
+      "id_univ": "357"
+    },
+    {
+      "id": "357008",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "357"
+    },
+    {
+      "id": "357005",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "174",
+      "capacity": "48",
+      "acceptance_rate": 27.59,
+      "id_univ": "357"
+    },
+    {
+      "id": "357032",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "169",
+      "capacity": "92",
+      "acceptance_rate": 54.44,
+      "id_univ": "357"
+    },
+    {
+      "id": "357031",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "49",
+      "capacity": "48",
+      "acceptance_rate": 97.96,
+      "id_univ": "357"
+    },
+    {
+      "id": "357007",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "27",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "357"
+    },
+    {
+      "id": "357033",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "271",
+      "capacity": "76",
+      "acceptance_rate": 28.04,
+      "id_univ": "357"
+    },
+    {
+      "id": "357006",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "32",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "357"
+    },
+    {
+      "id": "357029",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "262",
+      "capacity": "64",
+      "acceptance_rate": 24.43,
+      "id_univ": "357"
+    },
+    {
+      "id": "357030",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "69",
+      "capacity": "48",
+      "acceptance_rate": 69.57,
+      "id_univ": "357"
+    },
+    {
+      "id": "357034",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "74",
+      "capacity": "56",
+      "acceptance_rate": 75.68,
+      "id_univ": "357"
+    },
+    {
+      "id": "357010",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "164",
+      "capacity": "54",
+      "acceptance_rate": 32.93,
+      "id_univ": "357"
+    }
+  ]
+}

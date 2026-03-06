@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "193001",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "29",
+      "capacity": "80",
+      "acceptance_rate": 100,
+      "id_univ": "193"
+    },
+    {
+      "id": "193004",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": null,
+      "capacity": "80",
+      "acceptance_rate": 100,
+      "id_univ": "193"
+    },
+    {
+      "id": "193003",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "21",
+      "capacity": "80",
+      "acceptance_rate": 100,
+      "id_univ": "193"
+    },
+    {
+      "id": "193002",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "146",
+      "capacity": "36",
+      "acceptance_rate": 24.66,
+      "id_univ": "193"
+    }
+  ]
+}

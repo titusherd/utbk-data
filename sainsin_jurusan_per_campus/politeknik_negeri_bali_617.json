@@ -1,0 +1,256 @@
+{
+  "data": [
+    {
+      "id": "617011",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "441",
+      "capacity": "108",
+      "acceptance_rate": 24.49,
+      "id_univ": "617"
+    },
+    {
+      "id": "617023",
+      "name": "ADMINISTRASI BISNIS (KAMPUS KAB. KARANGASEM)",
+      "type": "Diploma Tiga",
+      "interest": "17",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617012",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "248",
+      "capacity": "95",
+      "acceptance_rate": 38.31,
+      "id_univ": "617"
+    },
+    {
+      "id": "617028",
+      "name": "AKUNTANSI BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617007",
+      "name": "AKUNTANSI MANAJERIAL",
+      "type": "Sarjana Terapan",
+      "interest": "200",
+      "capacity": "81",
+      "acceptance_rate": 40.5,
+      "id_univ": "617"
+    },
+    {
+      "id": "617006",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "366",
+      "capacity": "68",
+      "acceptance_rate": 18.58,
+      "id_univ": "617"
+    },
+    {
+      "id": "617026",
+      "name": "BAHASA INGGRIS UNTUK KOMUNIKASI BISNIS DAN PROFESIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "104",
+      "capacity": "14",
+      "acceptance_rate": 13.46,
+      "id_univ": "617"
+    },
+    {
+      "id": "617010",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "283",
+      "capacity": "54",
+      "acceptance_rate": 19.08,
+      "id_univ": "617"
+    },
+    {
+      "id": "617008",
+      "name": "MANAJEMEN BISNIS INTERNASIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "376",
+      "capacity": "95",
+      "acceptance_rate": 25.27,
+      "id_univ": "617"
+    },
+    {
+      "id": "617009",
+      "name": "MANAJEMEN BISNIS PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "509",
+      "capacity": "95",
+      "acceptance_rate": 18.66,
+      "id_univ": "617"
+    },
+    {
+      "id": "617021",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "226",
+      "capacity": "54",
+      "acceptance_rate": 23.89,
+      "id_univ": "617"
+    },
+    {
+      "id": "617001",
+      "name": "MANAJEMEN PROYEK KONSTRUKSI",
+      "type": "Sarjana Terapan",
+      "interest": "101",
+      "capacity": "68",
+      "acceptance_rate": 67.33,
+      "id_univ": "617"
+    },
+    {
+      "id": "617022",
+      "name": "PERHOTELAN",
+      "type": "Diploma Tiga",
+      "interest": "570",
+      "capacity": "162",
+      "acceptance_rate": 28.42,
+      "id_univ": "617"
+    },
+    {
+      "id": "617016",
+      "name": "PERHOTELAN (KAMPUS KAB. JEMBRANA)",
+      "type": "Diploma Tiga",
+      "interest": "32",
+      "capacity": "27",
+      "acceptance_rate": 84.38,
+      "id_univ": "617"
+    },
+    {
+      "id": "617015",
+      "name": "PERHOTELAN (KAMPUS KAB. KARANGASEM)",
+      "type": "Diploma Tiga",
+      "interest": "27",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617019",
+      "name": "PERHOTELAN (KAMPUS KAB. LOMBOK BARAT)",
+      "type": "Diploma Tiga",
+      "interest": "19",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617025",
+      "name": "REKAYASA PERANCANGAN MEKANIK",
+      "type": "Sarjana Terapan",
+      "interest": "8",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617014",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "109",
+      "capacity": "68",
+      "acceptance_rate": 62.39,
+      "id_univ": "617"
+    },
+    {
+      "id": "617018",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "161",
+      "capacity": "68",
+      "acceptance_rate": 42.24,
+      "id_univ": "617"
+    },
+    {
+      "id": "617003",
+      "name": "TEKNIK OTOMASI",
+      "type": "Sarjana Terapan",
+      "interest": "38",
+      "capacity": "41",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617020",
+      "name": "TEKNIK PENDINGIN DAN TATA UDARA",
+      "type": "Diploma Tiga",
+      "interest": "30",
+      "capacity": "41",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617013",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "257",
+      "capacity": "68",
+      "acceptance_rate": 26.46,
+      "id_univ": "617"
+    },
+    {
+      "id": "617027",
+      "name": "TEKNOLOGI REKAYASA ENERGI TERBARUKAN",
+      "type": "Sarjana Terapan",
+      "interest": "21",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617024",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI BANGUNAN AIR",
+      "type": "Sarjana Terapan",
+      "interest": "16",
+      "capacity": "14",
+      "acceptance_rate": 87.5,
+      "id_univ": "617"
+    },
+    {
+      "id": "617005",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI BANGUNAN GEDUNG",
+      "type": "Sarjana Terapan",
+      "interest": "45",
+      "capacity": "27",
+      "acceptance_rate": 60,
+      "id_univ": "617"
+    },
+    {
+      "id": "617004",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "87",
+      "capacity": "54",
+      "acceptance_rate": 62.07,
+      "id_univ": "617"
+    },
+    {
+      "id": "617002",
+      "name": "TEKNOLOGI REKAYASA UTILITAS",
+      "type": "Sarjana Terapan",
+      "interest": "20",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "617"
+    },
+    {
+      "id": "617017",
+      "name": "USAHA PERJALANAN WISATA",
+      "type": "Diploma Tiga",
+      "interest": "228",
+      "capacity": "41",
+      "acceptance_rate": 17.98,
+      "id_univ": "617"
+    }
+  ]
+}

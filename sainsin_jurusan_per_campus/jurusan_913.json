@@ -1,0 +1,49 @@
+{
+  "data": [
+    {
+      "id": "913001",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "913"
+    },
+    {
+      "id": "913003",
+      "name": "SENI KRIYA",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "913"
+    },
+    {
+      "id": "913004",
+      "name": "SENI MUSIK",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "14",
+      "acceptance_rate": -1,
+      "id_univ": "913"
+    },
+    {
+      "id": "913002",
+      "name": "SENI RUPA MURNI",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "913"
+    },
+    {
+      "id": "913005",
+      "name": "SENI TARI",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "14",
+      "acceptance_rate": -1,
+      "id_univ": "913"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "data": [
+    {
+      "id": "474032",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "2475",
+      "capacity": "72",
+      "acceptance_rate": 2.91,
+      "id_univ": "474"
+    },
+    {
+      "id": "474033",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "1247",
+      "capacity": "60",
+      "acceptance_rate": 4.81,
+      "id_univ": "474"
+    },
+    {
+      "id": "474031",
+      "name": "AKUNTANSI (KAMPUS KAB LUMAJANG)",
+      "type": "Diploma Tiga",
+      "interest": "56",
+      "capacity": "36",
+      "acceptance_rate": 64.29,
+      "id_univ": "474"
+    },
+    {
+      "id": "474014",
+      "name": "AKUNTANSI MANAJEMEN",
+      "type": "Sarjana Terapan",
+      "interest": "1224",
+      "capacity": "96",
+      "acceptance_rate": 7.84,
+      "id_univ": "474"
+    },
+    {
+      "id": "474021",
+      "name": "AKUNTANSI MANAJEMEN (PSDKU PAMEKASAN)",
+      "type": "Sarjana Terapan",
+      "interest": "13",
+      "capacity": "10",
+      "acceptance_rate": 76.92,
+      "id_univ": "474"
+    },
+    {
+      "id": "474028",
+      "name": "AKUNTANSI, KAMPUS KEDIRI",
+      "type": "Diploma Tiga",
+      "interest": "337",
+      "capacity": "60",
+      "acceptance_rate": 17.8,
+      "id_univ": "474"
+    },
+    {
+      "id": "474039",
+      "name": "BAHASA INGGRIS UNTUK INDUSTRI PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "226",
+      "capacity": "24",
+      "acceptance_rate": 10.62,
+      "id_univ": "474"
+    },
+    {
+      "id": "474017",
+      "name": "BAHASA INGGRIS UNTUK KOMUNIKASI BISNIS DAN PROFESIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "451",
+      "capacity": "36",
+      "acceptance_rate": 7.98,
+      "id_univ": "474"
+    },
+    {
+      "id": "474015",
+      "name": "KEUANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "393",
+      "capacity": "36",
+      "acceptance_rate": 9.16,
+      "id_univ": "474"
+    },
+    {
+      "id": "474020",
+      "name": "KEUANGAN (PSDKU KEDIRI)",
+      "type": "Sarjana Terapan",
+      "interest": "251",
+      "capacity": "36",
+      "acceptance_rate": 14.34,
+      "id_univ": "474"
+    },
+    {
+      "id": "474030",
+      "name": "MANAJEMEN INFORMATIKA (KAMPUS KAB PAMEKASAN)",
+      "type": "Diploma Tiga",
+      "interest": "43",
+      "capacity": "10",
+      "acceptance_rate": 23.26,
+      "id_univ": "474"
+    },
+    {
+      "id": "474034",
+      "name": "MANAJEMEN INFORMATIKA, KAMPUS KEDIRI",
+      "type": "Diploma Tiga",
+      "interest": "463",
+      "capacity": "60",
+      "acceptance_rate": 12.96,
+      "id_univ": "474"
+    },
+    {
+      "id": "474016",
+      "name": "MANAJEMEN PEMASARAN",
+      "type": "Sarjana Terapan",
+      "interest": "990",
+      "capacity": "84",
+      "acceptance_rate": 8.48,
+      "id_univ": "474"
+    },
+    {
+      "id": "474002",
+      "name": "MANAJEMEN REKAYASA KONSTRUKSI",
+      "type": "Sarjana Terapan",
+      "interest": "342",
+      "capacity": "52",
+      "acceptance_rate": 15.2,
+      "id_univ": "474"
+    },
+    {
+      "id": "474018",
+      "name": "PENGELOLAAN ARSIP DAN REKAMAN INFORMASI",
+      "type": "Sarjana Terapan",
+      "interest": "290",
+      "capacity": "24",
+      "acceptance_rate": 8.28,
+      "id_univ": "474"
+    },
+    {
+      "id": "474035",
+      "name": "SISTEM INFORMASI BISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "706",
+      "capacity": "72",
+      "acceptance_rate": 10.2,
+      "id_univ": "474"
+    },
+    {
+      "id": "474003",
+      "name": "SISTEM KELISTRIKAN",
+      "type": "Sarjana Terapan",
+      "interest": "186",
+      "capacity": "48",
+      "acceptance_rate": 25.81,
+      "id_univ": "474"
+    },
+    {
+      "id": "474004",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "489",
+      "capacity": "68",
+      "acceptance_rate": 13.91,
+      "id_univ": "474"
+    },
+    {
+      "id": "474038",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "518",
+      "capacity": "59",
+      "acceptance_rate": 11.39,
+      "id_univ": "474"
+    },
+    {
+      "id": "474010",
+      "name": "TEKNIK ELEKTRONIKA (PSDKU KEDIRI)",
+      "type": "Sarjana Terapan",
+      "interest": "108",
+      "capacity": "24",
+      "acceptance_rate": 22.22,
+      "id_univ": "474"
+    },
+    {
+      "id": "474005",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana Terapan",
+      "interest": "1740",
+      "capacity": "96",
+      "acceptance_rate": 5.52,
+      "id_univ": "474"
+    },
+    {
+      "id": "474001",
+      "name": "TEKNIK JARINGAN TELEKOMUNIKASI DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "302",
+      "capacity": "61",
+      "acceptance_rate": 20.2,
+      "id_univ": "474"
+    },
+    {
+      "id": "474023",
+      "name": "TEKNIK KIMIA",
+      "type": "Diploma Tiga",
+      "interest": "773",
+      "capacity": "48",
+      "acceptance_rate": 6.21,
+      "id_univ": "474"
+    },
+    {
+      "id": "474027",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "293",
+      "capacity": "40",
+      "acceptance_rate": 13.65,
+      "id_univ": "474"
+    },
+    {
+      "id": "474036",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "1000",
+      "capacity": "84",
+      "acceptance_rate": 8.4,
+      "id_univ": "474"
+    },
+    {
+      "id": "474007",
+      "name": "TEKNIK MESIN PRODUKSI DAN PERAWATAN",
+      "type": "Sarjana Terapan",
+      "interest": "567",
+      "capacity": "60",
+      "acceptance_rate": 10.58,
+      "id_univ": "474"
+    },
+    {
+      "id": "474011",
+      "name": "TEKNIK MESIN PRODUKSI DAN PERAWATAN (PSDKU KEDIRI)",
+      "type": "Sarjana Terapan",
+      "interest": "119",
+      "capacity": "36",
+      "acceptance_rate": 30.25,
+      "id_univ": "474"
+    },
+    {
+      "id": "474029",
+      "name": "TEKNIK MESIN, KAMPUS KEDIRI",
+      "type": "Diploma Tiga",
+      "interest": "185",
+      "capacity": "52",
+      "acceptance_rate": 28.11,
+      "id_univ": "474"
+    },
+    {
+      "id": "474008",
+      "name": "TEKNIK OTOMOTIF ELEKTRONIK",
+      "type": "Sarjana Terapan",
+      "interest": "159",
+      "capacity": "48",
+      "acceptance_rate": 30.19,
+      "id_univ": "474"
+    },
+    {
+      "id": "474013",
+      "name": "TEKNIK OTOMOTIF ELEKTRONIK (PSDKU PAMEKASAN)",
+      "type": "Sarjana Terapan",
+      "interest": "2",
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "474"
+    },
+    {
+      "id": "474037",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "1361",
+      "capacity": "32",
+      "acceptance_rate": 2.35,
+      "id_univ": "474"
+    },
+    {
+      "id": "474041",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Diploma Tiga",
+      "interest": "497",
+      "capacity": "40",
+      "acceptance_rate": 8.05,
+      "id_univ": "474"
+    },
+    {
+      "id": "474026",
+      "name": "TEKNOLOGI INFORMASI (KAMPUS KAB LUMAJANG)",
+      "type": "Diploma Tiga",
+      "interest": "107",
+      "capacity": "36",
+      "acceptance_rate": 33.64,
+      "id_univ": "474"
+    },
+    {
+      "id": "474006",
+      "name": "TEKNOLOGI KIMIA INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "662",
+      "capacity": "60",
+      "acceptance_rate": 9.06,
+      "id_univ": "474"
+    },
+    {
+      "id": "474024",
+      "name": "TEKNOLOGI KONSTRUKSI JALAN, JEMBATAN, DAN BANGUNAN AIR",
+      "type": "Diploma Tiga",
+      "interest": "352",
+      "capacity": "32",
+      "acceptance_rate": 9.09,
+      "id_univ": "474"
+    },
+    {
+      "id": "474022",
+      "name": "TEKNOLOGI PERTAMBANGAN",
+      "type": "Diploma Tiga",
+      "interest": "1540",
+      "capacity": "32",
+      "acceptance_rate": 2.08,
+      "id_univ": "474"
+    },
+    {
+      "id": "474009",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "216",
+      "capacity": "21",
+      "acceptance_rate": 9.72,
+      "id_univ": "474"
+    },
+    {
+      "id": "474012",
+      "name": "TEKNOLOGI REKAYASA OTOMOTIF (PSDKU LUMAJANG)",
+      "type": "Sarjana Terapan",
+      "interest": "22",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "474"
+    },
+    {
+      "id": "474025",
+      "name": "TEKNOLOGI SIPIL (KAMPUS KAB LUMAJANG)",
+      "type": "Diploma Tiga",
+      "interest": "48",
+      "capacity": "32",
+      "acceptance_rate": 66.67,
+      "id_univ": "474"
+    },
+    {
+      "id": "474019",
+      "name": "USAHA PERJALANAN WISATA",
+      "type": "Sarjana Terapan",
+      "interest": "298",
+      "capacity": "24",
+      "acceptance_rate": 8.05,
+      "id_univ": "474"
+    }
+  ]
+}

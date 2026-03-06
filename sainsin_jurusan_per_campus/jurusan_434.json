@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "id": "434001",
+      "name": "AGROINDUSTRI",
+      "type": "Diploma Tiga",
+      "interest": "148",
+      "capacity": "26",
+      "acceptance_rate": 17.57,
+      "id_univ": "434"
+    },
+    {
+      "id": "434004",
+      "name": "KEPERAWATAN",
+      "type": "Diploma Tiga",
+      "interest": "495",
+      "capacity": "64",
+      "acceptance_rate": 12.93,
+      "id_univ": "434"
+    },
+    {
+      "id": "434002",
+      "name": "PEMELIHARAAN MESIN",
+      "type": "Diploma Tiga",
+      "interest": "73",
+      "capacity": "26",
+      "acceptance_rate": 35.62,
+      "id_univ": "434"
+    },
+    {
+      "id": "434003",
+      "name": "SISTEM INFORMASI",
+      "type": "Diploma Tiga",
+      "interest": "196",
+      "capacity": "39",
+      "acceptance_rate": 19.9,
+      "id_univ": "434"
+    },
+    {
+      "id": "434007",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "86",
+      "capacity": "26",
+      "acceptance_rate": 30.23,
+      "id_univ": "434"
+    },
+    {
+      "id": "434006",
+      "name": "TEKNOLOGI REKAYASA MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "44",
+      "capacity": "26",
+      "acceptance_rate": 59.09,
+      "id_univ": "434"
+    },
+    {
+      "id": "434005",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "92",
+      "capacity": "26",
+      "acceptance_rate": 28.26,
+      "id_univ": "434"
+    }
+  ]
+}

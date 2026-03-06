@@ -1,0 +1,310 @@
+{
+  "data": [
+    {
+      "id": "515016",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "1001",
+      "capacity": "82",
+      "acceptance_rate": 8.19,
+      "id_univ": "515"
+    },
+    {
+      "id": "515008",
+      "name": "ADMINISTRASI BISNIS OTOMOTIF",
+      "type": "Sarjana Terapan",
+      "interest": "77",
+      "capacity": "41",
+      "acceptance_rate": 53.25,
+      "id_univ": "515"
+    },
+    {
+      "id": "515007",
+      "name": "ADMINISTRASI NEGARA",
+      "type": "Sarjana Terapan",
+      "interest": "982",
+      "capacity": "81",
+      "acceptance_rate": 8.25,
+      "id_univ": "515"
+    },
+    {
+      "id": "515020",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "610",
+      "capacity": "95",
+      "acceptance_rate": 15.57,
+      "id_univ": "515"
+    },
+    {
+      "id": "515019",
+      "name": "AKUNTANSI (KAMPUS KAB. SANGGAU)",
+      "type": "Diploma Tiga",
+      "interest": "23",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515034",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "361",
+      "capacity": "31",
+      "acceptance_rate": 8.59,
+      "id_univ": "515"
+    },
+    {
+      "id": "515009",
+      "name": "AKUNTANSI SEKTOR PUBLIK",
+      "type": "Sarjana Terapan",
+      "interest": "284",
+      "capacity": "94",
+      "acceptance_rate": 33.1,
+      "id_univ": "515"
+    },
+    {
+      "id": "515032",
+      "name": "AKUNTANSI SEKTOR PUBLIK (KAMPUS KAB.SUKAMARA)",
+      "type": "Sarjana Terapan",
+      "interest": "2",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515018",
+      "name": "ARSITEKTUR",
+      "type": "Diploma Tiga",
+      "interest": "146",
+      "capacity": "54",
+      "acceptance_rate": 36.99,
+      "id_univ": "515"
+    },
+    {
+      "id": "515006",
+      "name": "ARSITEKTUR BANGUNAN GEDUNG",
+      "type": "Sarjana Terapan",
+      "interest": "96",
+      "capacity": "41",
+      "acceptance_rate": 42.71,
+      "id_univ": "515"
+    },
+    {
+      "id": "515030",
+      "name": "BUDI DAYA IKAN (KAMPUS KAB.SUKAMARA)",
+      "type": "Diploma Tiga",
+      "interest": "1",
+      "capacity": "23",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515010",
+      "name": "BUDIDAYA PERIKANAN",
+      "type": "Diploma Tiga",
+      "interest": "62",
+      "capacity": "33",
+      "acceptance_rate": 53.23,
+      "id_univ": "515"
+    },
+    {
+      "id": "515004",
+      "name": "BUDIDAYA TANAMAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "82",
+      "capacity": "27",
+      "acceptance_rate": 32.93,
+      "id_univ": "515"
+    },
+    {
+      "id": "515005",
+      "name": "DESAIN KAWASAN BINAAN",
+      "type": "Sarjana Terapan",
+      "interest": "19",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515003",
+      "name": "MANAJEMEN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "128",
+      "capacity": "40",
+      "acceptance_rate": 31.25,
+      "id_univ": "515"
+    },
+    {
+      "id": "515012",
+      "name": "PENGELOLAAN HASIL PERKEBUNAN (KAMPUS KAB. SANGGAU)",
+      "type": "Diploma Tiga",
+      "interest": "21",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515028",
+      "name": "PENGELOLAAN USAHA REKREASI",
+      "type": "Sarjana Terapan",
+      "interest": "36",
+      "capacity": "27",
+      "acceptance_rate": 75,
+      "id_univ": "515"
+    },
+    {
+      "id": "515033",
+      "name": "PENGOLAHAN DAN PENYIMPANAN HASIL PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "19",
+      "capacity": "26",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515013",
+      "name": "PENGOLAHAN HASIL PERKEBUNAN TERPADU",
+      "type": "Sarjana Terapan",
+      "interest": "60",
+      "capacity": "54",
+      "acceptance_rate": 90,
+      "id_univ": "515"
+    },
+    {
+      "id": "515035",
+      "name": "PERBANKAN DAN KEUANGAN DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "223",
+      "capacity": "31",
+      "acceptance_rate": 13.9,
+      "id_univ": "515"
+    },
+    {
+      "id": "515001",
+      "name": "PERENCANAAN PERUMAHAN & PEMUKIMAN",
+      "type": "Sarjana Terapan",
+      "interest": "122",
+      "capacity": "69",
+      "acceptance_rate": 56.56,
+      "id_univ": "515"
+    },
+    {
+      "id": "515014",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "698",
+      "capacity": "68",
+      "acceptance_rate": 9.74,
+      "id_univ": "515"
+    },
+    {
+      "id": "515015",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "102",
+      "capacity": "36",
+      "acceptance_rate": 35.29,
+      "id_univ": "515"
+    },
+    {
+      "id": "515017",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "140",
+      "capacity": "41",
+      "acceptance_rate": 29.29,
+      "id_univ": "515"
+    },
+    {
+      "id": "515002",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana Terapan",
+      "interest": "157",
+      "capacity": "41",
+      "acceptance_rate": 26.11,
+      "id_univ": "515"
+    },
+    {
+      "id": "515021",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "414",
+      "capacity": "68",
+      "acceptance_rate": 16.43,
+      "id_univ": "515"
+    },
+    {
+      "id": "515022",
+      "name": "TEKNIK SIPIL K. KAB. KAPUAS HULU",
+      "type": "Diploma Tiga",
+      "interest": "12",
+      "capacity": "41",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515011",
+      "name": "TEKNOLOGI BUDIDAYA PERIKANAN K. KAB. KAPUAS HULU",
+      "type": "Diploma Tiga",
+      "interest": "7",
+      "capacity": "22",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515031",
+      "name": "TEKNOLOGI INFORMASI (KAMPUS KAB.SUKAMARA)",
+      "type": "Diploma Tiga",
+      "interest": "11",
+      "capacity": "18",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515026",
+      "name": "TEKNOLOGI MESIN (KAMPUS KAB. SANGGAU)",
+      "type": "Diploma Tiga",
+      "interest": "3",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515025",
+      "name": "TEKNOLOGI PENANGKAPAN IKAN",
+      "type": "Diploma Tiga",
+      "interest": "10",
+      "capacity": "22",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515023",
+      "name": "TEKNOLOGI PENGOLAHAN HASIL PERKEBUNAN K, KAB KAPUAS HULU",
+      "type": "Diploma Tiga",
+      "interest": "11",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "515"
+    },
+    {
+      "id": "515029",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "45",
+      "capacity": "27",
+      "acceptance_rate": 60,
+      "id_univ": "515"
+    },
+    {
+      "id": "515027",
+      "name": "TEKNOLOGI REKAYASA SISTEM ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "85",
+      "capacity": "37",
+      "acceptance_rate": 43.53,
+      "id_univ": "515"
+    }
+  ]
+}

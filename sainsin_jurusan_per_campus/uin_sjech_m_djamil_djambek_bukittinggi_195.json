@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "195002",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "30",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "195"
+    },
+    {
+      "id": "195004",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "53",
+      "capacity": "32",
+      "acceptance_rate": 60.38,
+      "id_univ": "195"
+    },
+    {
+      "id": "195003",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "195"
+    },
+    {
+      "id": "195001",
+      "name": "STATISTIKA",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "195"
+    }
+  ]
+}

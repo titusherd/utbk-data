@@ -1,0 +1,283 @@
+{
+  "data": [
+    {
+      "id": "753021",
+      "name": "ADMINISTRASI PUBLIK",
+      "type": "Sarjana",
+      "interest": "59",
+      "capacity": "45",
+      "acceptance_rate": 76.27,
+      "id_univ": "753"
+    },
+    {
+      "id": "753005",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "22",
+      "capacity": "16",
+      "acceptance_rate": 72.73,
+      "id_univ": "753"
+    },
+    {
+      "id": "753006",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "21",
+      "capacity": "13",
+      "acceptance_rate": 61.9,
+      "id_univ": "753"
+    },
+    {
+      "id": "753025",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "53",
+      "capacity": "40",
+      "acceptance_rate": 75.47,
+      "id_univ": "753"
+    },
+    {
+      "id": "753029",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "6",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753014",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "98",
+      "capacity": "49",
+      "acceptance_rate": 50,
+      "id_univ": "753"
+    },
+    {
+      "id": "753031",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "27",
+      "acceptance_rate": -1,
+      "id_univ": "753"
+    },
+    {
+      "id": "753020",
+      "name": "HUKUM",
+      "type": "Sarjana",
+      "interest": "56",
+      "capacity": "81",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753016",
+      "name": "ILMU KELAUTAN",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753013",
+      "name": "ILMU KOMPUTER",
+      "type": "Sarjana",
+      "interest": "108",
+      "capacity": "67",
+      "acceptance_rate": 62.04,
+      "id_univ": "753"
+    },
+    {
+      "id": "753008",
+      "name": "ILMU PERIKANAN",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753030",
+      "name": "KEPERAWATAN",
+      "type": "Diploma Tiga",
+      "interest": "190",
+      "capacity": "36",
+      "acceptance_rate": 18.95,
+      "id_univ": "753"
+    },
+    {
+      "id": "753012",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753027",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "82",
+      "capacity": "40",
+      "acceptance_rate": 48.78,
+      "id_univ": "753"
+    },
+    {
+      "id": "753019",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "18",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753022",
+      "name": "PENDIDIKAN BAHASA INDONESIA",
+      "type": "Sarjana",
+      "interest": "32",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753023",
+      "name": "PENDIDIKAN BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "28",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753009",
+      "name": "PENDIDIKAN BIOLOGI",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "31",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753015",
+      "name": "PENDIDIKAN FISIKA",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753024",
+      "name": "PENDIDIKAN GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "21",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753028",
+      "name": "PENDIDIKAN JASMANI",
+      "type": "Sarjana",
+      "interest": "29",
+      "capacity": "57",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753010",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753001",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "31",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753026",
+      "name": "PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753007",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "4",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753002",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "88",
+      "capacity": "67",
+      "acceptance_rate": 76.14,
+      "id_univ": "753"
+    },
+    {
+      "id": "753017",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "21",
+      "capacity": "22",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753018",
+      "name": "TEKNIK PERKAPALAN",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "22",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    },
+    {
+      "id": "753004",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Sarjana",
+      "interest": "161",
+      "capacity": "58",
+      "acceptance_rate": 36.02,
+      "id_univ": "753"
+    },
+    {
+      "id": "753003",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "52",
+      "capacity": "45",
+      "acceptance_rate": 86.54,
+      "id_univ": "753"
+    },
+    {
+      "id": "753011",
+      "name": "TEKNOLOGI HASIL PERTANIAN",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "13",
+      "acceptance_rate": 100,
+      "id_univ": "753"
+    }
+  ]
+}

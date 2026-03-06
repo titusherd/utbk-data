@@ -1,0 +1,202 @@
+{
+  "data": [
+    {
+      "id": "143020",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "77",
+      "capacity": "24",
+      "acceptance_rate": 31.17,
+      "id_univ": "143"
+    },
+    {
+      "id": "143010",
+      "name": "ANTROPOLOGI BUDAYA",
+      "type": "Sarjana",
+      "interest": "18",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "143"
+    },
+    {
+      "id": "143009",
+      "name": "DESAIN DAN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "197",
+      "capacity": "64",
+      "acceptance_rate": 32.49,
+      "id_univ": "143"
+    },
+    {
+      "id": "143012",
+      "name": "DESAIN MODE",
+      "type": "Sarjana Terapan",
+      "interest": "134",
+      "capacity": "48",
+      "acceptance_rate": 35.82,
+      "id_univ": "143"
+    },
+    {
+      "id": "143013",
+      "name": "DESAIN PRODUK",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "143"
+    },
+    {
+      "id": "143008",
+      "name": "FOTOGRAFI",
+      "type": "Sarjana",
+      "interest": "63",
+      "capacity": "36",
+      "acceptance_rate": 57.14,
+      "id_univ": "143"
+    },
+    {
+      "id": "143015",
+      "name": "HUMANITAS",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "12",
+      "acceptance_rate": 92.31,
+      "id_univ": "143"
+    },
+    {
+      "id": "143022",
+      "name": "KEWIRAUSAHAAN",
+      "type": "Sarjana",
+      "interest": "37",
+      "capacity": "16",
+      "acceptance_rate": 43.24,
+      "id_univ": "143"
+    },
+    {
+      "id": "143017",
+      "name": "MUSIK FILM",
+      "type": "Sarjana Terapan",
+      "interest": "65",
+      "capacity": "12",
+      "acceptance_rate": 18.46,
+      "id_univ": "143"
+    },
+    {
+      "id": "143014",
+      "name": "PARIWISATA",
+      "type": "Sarjana",
+      "interest": "82",
+      "capacity": "48",
+      "acceptance_rate": 58.54,
+      "id_univ": "143"
+    },
+    {
+      "id": "143011",
+      "name": "PENDIDIKAN KRIYA",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "143"
+    },
+    {
+      "id": "143016",
+      "name": "PENDIDIKAN VOKASIONAL TATA RIAS",
+      "type": "Sarjana",
+      "interest": "93",
+      "capacity": "24",
+      "acceptance_rate": 25.81,
+      "id_univ": "143"
+    },
+    {
+      "id": "143021",
+      "name": "PRODUKSI MEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "60",
+      "capacity": "12",
+      "acceptance_rate": 20,
+      "id_univ": "143"
+    },
+    {
+      "id": "143001",
+      "name": "SENI KARAWITAN",
+      "type": "Sarjana",
+      "interest": "37",
+      "capacity": "24",
+      "acceptance_rate": 64.86,
+      "id_univ": "143"
+    },
+    {
+      "id": "143005",
+      "name": "SENI KRIYA",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "143"
+    },
+    {
+      "id": "143007",
+      "name": "SENI MURNI",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "143"
+    },
+    {
+      "id": "143003",
+      "name": "SENI MUSIK",
+      "type": "Sarjana",
+      "interest": "77",
+      "capacity": "32",
+      "acceptance_rate": 41.56,
+      "id_univ": "143"
+    },
+    {
+      "id": "143002",
+      "name": "SENI TARI",
+      "type": "Sarjana",
+      "interest": "92",
+      "capacity": "46",
+      "acceptance_rate": 50,
+      "id_univ": "143"
+    },
+    {
+      "id": "143004",
+      "name": "SENI TEATER",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "143"
+    },
+    {
+      "id": "143018",
+      "name": "TARI MELAYU",
+      "type": "Sarjana Terapan",
+      "interest": "18",
+      "capacity": "12",
+      "acceptance_rate": 66.67,
+      "id_univ": "143"
+    },
+    {
+      "id": "143019",
+      "name": "TARI MINANG",
+      "type": "Sarjana Terapan",
+      "interest": "52",
+      "capacity": "8",
+      "acceptance_rate": 15.38,
+      "id_univ": "143"
+    },
+    {
+      "id": "143006",
+      "name": "TV DAN FILM",
+      "type": "Sarjana",
+      "interest": "87",
+      "capacity": "48",
+      "acceptance_rate": 55.17,
+      "id_univ": "143"
+    }
+  ]
+}

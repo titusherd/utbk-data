@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": "481011",
+      "name": "MANAJEMEN BISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "843",
+      "capacity": "96",
+      "acceptance_rate": 11.39,
+      "id_univ": "481"
+    },
+    {
+      "id": "481015",
+      "name": "TEKNIK BANGUNAN KAPAL",
+      "type": "Diploma Tiga",
+      "interest": "265",
+      "capacity": "36",
+      "acceptance_rate": 13.58,
+      "id_univ": "481"
+    },
+    {
+      "id": "481002",
+      "name": "TEKNIK DESAIN DAN MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "105",
+      "capacity": "48",
+      "acceptance_rate": 45.71,
+      "id_univ": "481"
+    },
+    {
+      "id": "481010",
+      "name": "TEKNIK KELISTRIKAN KAPAL",
+      "type": "Sarjana Terapan",
+      "interest": "158",
+      "capacity": "48",
+      "acceptance_rate": 30.38,
+      "id_univ": "481"
+    },
+    {
+      "id": "481012",
+      "name": "TEKNIK KELISTRIKAN KAPAL",
+      "type": "Diploma Tiga",
+      "interest": "252",
+      "capacity": "36",
+      "acceptance_rate": 14.29,
+      "id_univ": "481"
+    },
+    {
+      "id": "481001",
+      "name": "TEKNIK KESELAMATAN DAN KESEHATAN KERJA",
+      "type": "Sarjana Terapan",
+      "interest": "1716",
+      "capacity": "120",
+      "acceptance_rate": 6.99,
+      "id_univ": "481"
+    },
+    {
+      "id": "481005",
+      "name": "TEKNIK OTOMASI",
+      "type": "Sarjana Terapan",
+      "interest": "148",
+      "capacity": "60",
+      "acceptance_rate": 40.54,
+      "id_univ": "481"
+    },
+    {
+      "id": "481003",
+      "name": "TEKNIK PENGELASAN",
+      "type": "Sarjana Terapan",
+      "interest": "303",
+      "capacity": "48",
+      "acceptance_rate": 15.84,
+      "id_univ": "481"
+    },
+    {
+      "id": "481006",
+      "name": "TEKNIK PENGOLAHAN LIMBAH",
+      "type": "Sarjana Terapan",
+      "interest": "250",
+      "capacity": "60",
+      "acceptance_rate": 24,
+      "id_univ": "481"
+    },
+    {
+      "id": "481014",
+      "name": "TEKNIK PERANCANGAN DAN KONSTRUKSI KAPAL",
+      "type": "Diploma Tiga",
+      "interest": "535",
+      "capacity": "36",
+      "acceptance_rate": 6.73,
+      "id_univ": "481"
+    },
+    {
+      "id": "481008",
+      "name": "TEKNIK PERANCANGAN DAN KONSTRUKSI KAPAL",
+      "type": "Sarjana Terapan",
+      "interest": "208",
+      "capacity": "48",
+      "acceptance_rate": 23.08,
+      "id_univ": "481"
+    },
+    {
+      "id": "481009",
+      "name": "TEKNIK PERMESINAN KAPAL",
+      "type": "Sarjana Terapan",
+      "interest": "306",
+      "capacity": "48",
+      "acceptance_rate": 15.69,
+      "id_univ": "481"
+    },
+    {
+      "id": "481013",
+      "name": "TEKNIK PERMESINAN KAPAL",
+      "type": "Diploma Tiga",
+      "interest": "529",
+      "capacity": "36",
+      "acceptance_rate": 6.81,
+      "id_univ": "481"
+    },
+    {
+      "id": "481004",
+      "name": "TEKNIK PERPIPAAN",
+      "type": "Sarjana Terapan",
+      "interest": "147",
+      "capacity": "60",
+      "acceptance_rate": 40.82,
+      "id_univ": "481"
+    },
+    {
+      "id": "481016",
+      "name": "TEKNOLOGI REKAYASA ENERGI BERKELANJUTAN",
+      "type": "Sarjana Terapan",
+      "interest": "62",
+      "capacity": "24",
+      "acceptance_rate": 38.71,
+      "id_univ": "481"
+    },
+    {
+      "id": "481017",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI PERKAPALAN",
+      "type": "Sarjana Terapan",
+      "interest": "36",
+      "capacity": "24",
+      "acceptance_rate": 66.67,
+      "id_univ": "481"
+    }
+  ]
+}

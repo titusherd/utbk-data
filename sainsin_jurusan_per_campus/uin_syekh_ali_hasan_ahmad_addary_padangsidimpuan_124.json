@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "id": "124001",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "1",
+      "capacity": "52",
+      "acceptance_rate": 100,
+      "id_univ": "124"
+    },
+    {
+      "id": "124002",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "52",
+      "acceptance_rate": 100,
+      "id_univ": "124"
+    },
+    {
+      "id": "124003",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "52",
+      "acceptance_rate": 100,
+      "id_univ": "124"
+    }
+  ]
+}

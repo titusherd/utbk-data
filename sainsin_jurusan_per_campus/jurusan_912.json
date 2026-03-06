@@ -1,0 +1,283 @@
+{
+  "data": [
+    {
+      "id": "912006",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912007",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "6",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912018",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "60",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912004",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912016",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912019",
+      "name": "ILMU ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "43",
+      "capacity": "100",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912025",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "40",
+      "capacity": "108",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912030",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "4",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912005",
+      "name": "KETEKNIKAN PERTANIAN",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912017",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "74",
+      "capacity": "108",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912009",
+      "name": "MANAJEMEN SUMBERDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "1",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912031",
+      "name": "PEMBANGUNAN SOSIAL",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912021",
+      "name": "PENDIDIKAN BAHASA DAN SASTRA INDONESIA",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912022",
+      "name": "PENDIDIKAN BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "6",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912027",
+      "name": "PENDIDIKAN EKONOMI",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912013",
+      "name": "PENDIDIKAN FISIKA",
+      "type": "Sarjana",
+      "interest": "1",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912024",
+      "name": "PENDIDIKAN GURU PENDIDIKAN ANAK USIA DINI",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912023",
+      "name": "PENDIDIKAN GURU SEKOLAH DASAR",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "88",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912020",
+      "name": "PENDIDIKAN JASMANI, KESEHATAN DAN REKREASI",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "70",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912014",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "4",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912015",
+      "name": "PENDIDIKAN KOMPUTER",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "38",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912012",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "4",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912028",
+      "name": "PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912008",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912026",
+      "name": "SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "6",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912011",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "28",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912001",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912010",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "55",
+      "capacity": "68",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912002",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912003",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "29",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    },
+    {
+      "id": "912029",
+      "name": "TEKNIK SISTEM PERKAPALAN",
+      "type": "Sarjana",
+      "interest": "6",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "912"
+    }
+  ]
+}

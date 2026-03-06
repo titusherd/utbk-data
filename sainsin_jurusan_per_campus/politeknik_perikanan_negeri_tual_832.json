@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "id": "832007",
+      "name": "AGRIBISNIS PERIKANAN",
+      "type": "Diploma Tiga",
+      "interest": "3",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832006",
+      "name": "AGROWISATA BAHARI",
+      "type": "Sarjana Terapan",
+      "interest": "1",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832002",
+      "name": "BIOTEKNOLOGI PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "1",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832005",
+      "name": "MANAJEMEN REKAYASA PENGOLAHAN HASIL PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832003",
+      "name": "MANAJEMEN REKAYASA PERIKANAN TANGKAP",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832004",
+      "name": "REKAYASA BUDIDAYA LAUT",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832009",
+      "name": "TEKNOLOGI BUDIDAYA PERIKANAN",
+      "type": "Diploma Tiga",
+      "interest": "3",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832010",
+      "name": "TEKNOLOGI HASIL PERIKANAN",
+      "type": "Diploma Tiga",
+      "interest": "4",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832001",
+      "name": "TEKNOLOGI KELAUTAN",
+      "type": "Sarjana Terapan",
+      "interest": "2",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    },
+    {
+      "id": "832008",
+      "name": "TEKNOLOGI PENANGKAPAN IKAN",
+      "type": "Diploma Tiga",
+      "interest": "1",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "832"
+    }
+  ]
+}

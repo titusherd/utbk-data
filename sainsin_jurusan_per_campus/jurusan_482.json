@@ -1,0 +1,184 @@
+{
+  "data": [
+    {
+      "id": "482011",
+      "name": "SAINS DATA TERAPAN",
+      "type": "Sarjana Terapan",
+      "interest": "450",
+      "capacity": "36",
+      "acceptance_rate": 8,
+      "id_univ": "482"
+    },
+    {
+      "id": "482007",
+      "name": "SISTEM PEMBANGKIT ENERGI",
+      "type": "Sarjana Terapan",
+      "interest": "132",
+      "capacity": "48",
+      "acceptance_rate": 36.36,
+      "id_univ": "482"
+    },
+    {
+      "id": "482013",
+      "name": "TEKNIK ELEKTRO INDUSTRI",
+      "type": "Diploma Tiga",
+      "interest": "864",
+      "capacity": "24",
+      "acceptance_rate": 2.78,
+      "id_univ": "482"
+    },
+    {
+      "id": "482003",
+      "name": "TEKNIK ELEKTRO INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "546",
+      "capacity": "48",
+      "acceptance_rate": 8.79,
+      "id_univ": "482"
+    },
+    {
+      "id": "482001",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "488",
+      "capacity": "60",
+      "acceptance_rate": 12.3,
+      "id_univ": "482"
+    },
+    {
+      "id": "482016",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "585",
+      "capacity": "24",
+      "acceptance_rate": 4.1,
+      "id_univ": "482"
+    },
+    {
+      "id": "482004",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana Terapan",
+      "interest": "1324",
+      "capacity": "48",
+      "acceptance_rate": 3.63,
+      "id_univ": "482"
+    },
+    {
+      "id": "482020",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "1765",
+      "capacity": "24",
+      "acceptance_rate": 1.36,
+      "id_univ": "482"
+    },
+    {
+      "id": "482018",
+      "name": "TEKNIK INFORMATIKA (KAMPUS KAB LAMONGAN)",
+      "type": "Diploma Tiga",
+      "interest": "146",
+      "capacity": "24",
+      "acceptance_rate": 16.44,
+      "id_univ": "482"
+    },
+    {
+      "id": "482015",
+      "name": "TEKNIK INFORMATIKA (KAMPUS KAB SUMENEP)",
+      "type": "Diploma Tiga",
+      "interest": "14",
+      "capacity": "12",
+      "acceptance_rate": 85.71,
+      "id_univ": "482"
+    },
+    {
+      "id": "482005",
+      "name": "TEKNIK KOMPUTER",
+      "type": "Sarjana Terapan",
+      "interest": "374",
+      "capacity": "48",
+      "acceptance_rate": 12.83,
+      "id_univ": "482"
+    },
+    {
+      "id": "482006",
+      "name": "TEKNIK MEKATRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "243",
+      "capacity": "48",
+      "acceptance_rate": 19.75,
+      "id_univ": "482"
+    },
+    {
+      "id": "482002",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Sarjana Terapan",
+      "interest": "320",
+      "capacity": "48",
+      "acceptance_rate": 15,
+      "id_univ": "482"
+    },
+    {
+      "id": "482021",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Diploma Tiga",
+      "interest": "524",
+      "capacity": "24",
+      "acceptance_rate": 4.58,
+      "id_univ": "482"
+    },
+    {
+      "id": "482008",
+      "name": "TEKNOLOGI GAME",
+      "type": "Sarjana Terapan",
+      "interest": "329",
+      "capacity": "48",
+      "acceptance_rate": 14.59,
+      "id_univ": "482"
+    },
+    {
+      "id": "482012",
+      "name": "TEKNOLOGI MULTIMEDIA BROADCASTING (KAMPUS KAB LAMONGAN)",
+      "type": "Diploma Tiga",
+      "interest": "68",
+      "capacity": "12",
+      "acceptance_rate": 17.65,
+      "id_univ": "482"
+    },
+    {
+      "id": "482017",
+      "name": "TEKNOLOGI MULTIMEDIA BROADCASTING (KAMPUS KAB. SUMENEP)",
+      "type": "Diploma Tiga",
+      "interest": "18",
+      "capacity": "12",
+      "acceptance_rate": 66.67,
+      "id_univ": "482"
+    },
+    {
+      "id": "482019",
+      "name": "TEKNOLOGI MULTIMEDIA DAN BROADCASTING",
+      "type": "Diploma Tiga",
+      "interest": "709",
+      "capacity": "24",
+      "acceptance_rate": 3.39,
+      "id_univ": "482"
+    },
+    {
+      "id": "482009",
+      "name": "TEKNOLOGI REKAYASA INTERNET",
+      "type": "Sarjana Terapan",
+      "interest": "136",
+      "capacity": "36",
+      "acceptance_rate": 26.47,
+      "id_univ": "482"
+    },
+    {
+      "id": "482010",
+      "name": "TEKNOLOGI REKAYASA MULTIMEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "289",
+      "capacity": "36",
+      "acceptance_rate": 12.46,
+      "id_univ": "482"
+    }
+  ]
+}

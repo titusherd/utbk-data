@@ -1,0 +1,202 @@
+{
+  "data": [
+    {
+      "id": "386034",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "243",
+      "capacity": "102",
+      "acceptance_rate": 41.98,
+      "id_univ": "386"
+    },
+    {
+      "id": "386003",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "86",
+      "capacity": "63",
+      "acceptance_rate": 73.26,
+      "id_univ": "386"
+    },
+    {
+      "id": "386006",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "89",
+      "capacity": "52",
+      "acceptance_rate": 58.43,
+      "id_univ": "386"
+    },
+    {
+      "id": "386042",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "294",
+      "capacity": "81",
+      "acceptance_rate": 27.55,
+      "id_univ": "386"
+    },
+    {
+      "id": "386037",
+      "name": "HUBUNGAN INTERNASIONAL",
+      "type": "Sarjana",
+      "interest": "146",
+      "capacity": "90",
+      "acceptance_rate": 61.64,
+      "id_univ": "386"
+    },
+    {
+      "id": "386041",
+      "name": "HUKUM",
+      "type": "Sarjana",
+      "interest": "264",
+      "capacity": "114",
+      "acceptance_rate": 43.18,
+      "id_univ": "386"
+    },
+    {
+      "id": "386033",
+      "name": "ILMU EKONOMI",
+      "type": "Sarjana",
+      "interest": "159",
+      "capacity": "81",
+      "acceptance_rate": 50.94,
+      "id_univ": "386"
+    },
+    {
+      "id": "386005",
+      "name": "ILMU KELAUTAN",
+      "type": "Sarjana",
+      "interest": "75",
+      "capacity": "52",
+      "acceptance_rate": 69.33,
+      "id_univ": "386"
+    },
+    {
+      "id": "386015",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "353",
+      "capacity": "120",
+      "acceptance_rate": 33.99,
+      "id_univ": "386"
+    },
+    {
+      "id": "386036",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "118",
+      "capacity": "70",
+      "acceptance_rate": 59.32,
+      "id_univ": "386"
+    },
+    {
+      "id": "386035",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "428",
+      "capacity": "111",
+      "acceptance_rate": 25.93,
+      "id_univ": "386"
+    },
+    {
+      "id": "386007",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "34",
+      "capacity": "52",
+      "acceptance_rate": 100,
+      "id_univ": "386"
+    },
+    {
+      "id": "386010",
+      "name": "PENDIDIKAN BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "150",
+      "capacity": "63",
+      "acceptance_rate": 42,
+      "id_univ": "386"
+    },
+    {
+      "id": "386008",
+      "name": "PENDIDIKAN ILMU PENGETAHUAN ALAM",
+      "type": "Sarjana",
+      "interest": "97",
+      "capacity": "42",
+      "acceptance_rate": 43.3,
+      "id_univ": "386"
+    },
+    {
+      "id": "386001",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "79",
+      "capacity": "52",
+      "acceptance_rate": 65.82,
+      "id_univ": "386"
+    },
+    {
+      "id": "386016",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "471",
+      "capacity": "144",
+      "acceptance_rate": 30.57,
+      "id_univ": "386"
+    },
+    {
+      "id": "386040",
+      "name": "SASTRA INDONESIA",
+      "type": "Sarjana",
+      "interest": "101",
+      "capacity": "75",
+      "acceptance_rate": 74.26,
+      "id_univ": "386"
+    },
+    {
+      "id": "386032",
+      "name": "SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "91",
+      "capacity": "84",
+      "acceptance_rate": 92.31,
+      "id_univ": "386"
+    },
+    {
+      "id": "386004",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "194",
+      "capacity": "63",
+      "acceptance_rate": 32.47,
+      "id_univ": "386"
+    },
+    {
+      "id": "386014",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "140",
+      "capacity": "114",
+      "acceptance_rate": 81.43,
+      "id_univ": "386"
+    },
+    {
+      "id": "386002",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "157",
+      "capacity": "63",
+      "acceptance_rate": 40.13,
+      "id_univ": "386"
+    },
+    {
+      "id": "386009",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "116",
+      "capacity": "63",
+      "acceptance_rate": 54.31,
+      "id_univ": "386"
+    }
+  ]
+}

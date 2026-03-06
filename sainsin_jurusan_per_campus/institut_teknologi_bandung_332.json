@@ -1,0 +1,247 @@
+{
+  "data": [
+    {
+      "id": "332036",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "28",
+      "acceptance_rate": -1,
+      "id_univ": "332"
+    },
+    {
+      "id": "332001",
+      "name": "FAKULTAS ILMU DAN TEKNOLOGI KEBUMIAN (FITB)",
+      "type": "Sarjana",
+      "interest": "2703",
+      "capacity": "130",
+      "acceptance_rate": 4.81,
+      "id_univ": "332"
+    },
+    {
+      "id": "332018",
+      "name": "FAKULTAS ILMU DAN TEKNOLOGI KEBUMIAN - KAMPUS CIREBON (FITB-C)",
+      "type": "Sarjana",
+      "interest": "373",
+      "capacity": "30",
+      "acceptance_rate": 8.04,
+      "id_univ": "332"
+    },
+    {
+      "id": "332020",
+      "name": "FAKULTAS MATEMATIKA DAN ILMU PENGETAHUAN ALAM - IPA (FMIPA-IPA)",
+      "type": "Sarjana",
+      "interest": "901",
+      "capacity": "98",
+      "acceptance_rate": 10.88,
+      "id_univ": "332"
+    },
+    {
+      "id": "332019",
+      "name": "FAKULTAS MATEMATIKA DAN ILMU PENGETAHUAN ALAM - MATEMATIKA (FMIPA-M)",
+      "type": "Sarjana",
+      "interest": "609",
+      "capacity": "60",
+      "acceptance_rate": 9.85,
+      "id_univ": "332"
+    },
+    {
+      "id": "332023",
+      "name": "FAKULTAS SENIRUPA DAN DESAIN (FSRD)",
+      "type": "Sarjana",
+      "interest": "1840",
+      "capacity": "110",
+      "acceptance_rate": 5.98,
+      "id_univ": "332"
+    },
+    {
+      "id": "332025",
+      "name": "FAKULTAS SENIRUPA DAN DESAIN - KAMPUS CIREBON (FSRD-C)",
+      "type": "Sarjana",
+      "interest": "369",
+      "capacity": "51",
+      "acceptance_rate": 13.82,
+      "id_univ": "332"
+    },
+    {
+      "id": "332009",
+      "name": "FAKULTAS TEKNIK MESIN DAN DIRGANTARA (FTMD)",
+      "type": "Sarjana",
+      "interest": "2586",
+      "capacity": "100",
+      "acceptance_rate": 3.87,
+      "id_univ": "332"
+    },
+    {
+      "id": "332002",
+      "name": "FAKULTAS TEKNIK PERTAMBANGAN DAN PERMINYAKAN (FTTM)",
+      "type": "Sarjana",
+      "interest": "4975",
+      "capacity": "115",
+      "acceptance_rate": 2.31,
+      "id_univ": "332"
+    },
+    {
+      "id": "332017",
+      "name": "FAKULTAS TEKNIK PERTAMBANGAN DAN PERMINYAKAN - KAMPUS CIREBON (FTTM-C)",
+      "type": "Sarjana",
+      "interest": "1584",
+      "capacity": "30",
+      "acceptance_rate": 1.89,
+      "id_univ": "332"
+    },
+    {
+      "id": "332026",
+      "name": "FAKULTAS TEKNIK SIPIL DAN LINGKUNGAN - INFRASTRUKTUR SIPIL, LINGKUNGAN, DAN KELAUTAN",
+      "type": "Sarjana",
+      "interest": "1554",
+      "capacity": "90",
+      "acceptance_rate": 5.79,
+      "id_univ": "332"
+    },
+    {
+      "id": "332027",
+      "name": "FAKULTAS TEKNIK SIPIL DAN LINGKUNGAN - INFRASTRUKTUR SUMBER DAYA AIR DAN SANITASI LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "1173",
+      "capacity": "40",
+      "acceptance_rate": 3.41,
+      "id_univ": "332"
+    },
+    {
+      "id": "332015",
+      "name": "FAKULTAS TEKNOLOGI INDUSTRI - KAMPUS CIREBON (FTI-C)",
+      "type": "Sarjana",
+      "interest": "567",
+      "capacity": "33",
+      "acceptance_rate": 5.82,
+      "id_univ": "332"
+    },
+    {
+      "id": "332029",
+      "name": "FAKULTAS TEKNOLOGI INDUSTRI - REKAYASA INDUSTRI (FTI-RI)",
+      "type": "Sarjana",
+      "interest": "1406",
+      "capacity": "55",
+      "acceptance_rate": 3.91,
+      "id_univ": "332"
+    },
+    {
+      "id": "332028",
+      "name": "FAKULTAS TEKNOLOGI INDUSTRI - SISTEM DAN PROSES (FTI-SP)",
+      "type": "Sarjana",
+      "interest": "1485",
+      "capacity": "105",
+      "acceptance_rate": 7.07,
+      "id_univ": "332"
+    },
+    {
+      "id": "332037",
+      "name": "PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "35",
+      "acceptance_rate": -1,
+      "id_univ": "332"
+    },
+    {
+      "id": "332038",
+      "name": "PERENCANAAN WILAYAH DAN KOTA - KAMPUS CIREBON",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "30",
+      "acceptance_rate": -1,
+      "id_univ": "332"
+    },
+    {
+      "id": "332010",
+      "name": "SEKOLAH ARSITEKTUR, PERENCANAAN DAN PENGEMBANGAN KEBIJAKAN (SAPPK)",
+      "type": "Sarjana",
+      "interest": "1197",
+      "capacity": "59",
+      "acceptance_rate": 4.93,
+      "id_univ": "332"
+    },
+    {
+      "id": "332016",
+      "name": "SEKOLAH ARSITEKTUR, PERENCANAAN DAN PENGEMBANGAN KEBIJAKAN - KAMPUS CIREBON (SAPPK-C)",
+      "type": "Sarjana",
+      "interest": "338",
+      "capacity": "25",
+      "acceptance_rate": 7.4,
+      "id_univ": "332"
+    },
+    {
+      "id": "332024",
+      "name": "SEKOLAH BISNIS DAN MANAJEMEN (SBM)",
+      "type": "Sarjana",
+      "interest": "2483",
+      "capacity": "55",
+      "acceptance_rate": 2.22,
+      "id_univ": "332"
+    },
+    {
+      "id": "332035",
+      "name": "SEKOLAH BISNIS DAN MANAJEMEN - KAMPUS CIREBON (SBM-C)",
+      "type": "Sarjana",
+      "interest": "330",
+      "capacity": "15",
+      "acceptance_rate": 4.55,
+      "id_univ": "332"
+    },
+    {
+      "id": "332005",
+      "name": "SEKOLAH FARMASI (SF)",
+      "type": "Sarjana",
+      "interest": "1138",
+      "capacity": "56",
+      "acceptance_rate": 4.92,
+      "id_univ": "332"
+    },
+    {
+      "id": "332034",
+      "name": "SEKOLAH ILMU DAN TEKNOLOGI HAYATI - KAMPUS CIREBON (SITH-C)",
+      "type": "Sarjana",
+      "interest": "176",
+      "capacity": "18",
+      "acceptance_rate": 10.23,
+      "id_univ": "332"
+    },
+    {
+      "id": "332012",
+      "name": "SEKOLAH ILMU DAN TEKNOLOGI HAYATI - REKAYASA (SITH-R)",
+      "type": "Sarjana",
+      "interest": "788",
+      "capacity": "75",
+      "acceptance_rate": 9.52,
+      "id_univ": "332"
+    },
+    {
+      "id": "332006",
+      "name": "SEKOLAH ILMU DAN TEKNOLOGI HAYATI - SAINS (SITH-S)",
+      "type": "Sarjana",
+      "interest": "413",
+      "capacity": "42",
+      "acceptance_rate": 10.17,
+      "id_univ": "332"
+    },
+    {
+      "id": "332021",
+      "name": "SEKOLAH TEKNIK ELEKTRO DAN INFORMATIKA - KOMPUTASI (STEI-K)",
+      "type": "Sarjana",
+      "interest": "3526",
+      "capacity": "67",
+      "acceptance_rate": 1.9,
+      "id_univ": "332"
+    },
+    {
+      "id": "332022",
+      "name": "SEKOLAH TEKNIK ELEKTRO DAN INFORMATIKA - REKAYASA (STEI-R)",
+      "type": "Sarjana",
+      "interest": "1802",
+      "capacity": "75",
+      "acceptance_rate": 4.16,
+      "id_univ": "332"
+    }
+  ]
+}

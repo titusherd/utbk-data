@@ -1,0 +1,49 @@
+{
+  "data": [
+    {
+      "id": "312002",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "36",
+      "capacity": "28",
+      "acceptance_rate": 77.78,
+      "id_univ": "312"
+    },
+    {
+      "id": "312001",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "312"
+    },
+    {
+      "id": "312003",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "141",
+      "capacity": "36",
+      "acceptance_rate": 25.53,
+      "id_univ": "312"
+    },
+    {
+      "id": "312005",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "312"
+    },
+    {
+      "id": "312004",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "312"
+    }
+  ]
+}

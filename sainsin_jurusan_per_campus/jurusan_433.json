@@ -1,0 +1,76 @@
+{
+  "data": [
+    {
+      "id": "433003",
+      "name": "KEPERAWATAN",
+      "type": "Diploma Tiga",
+      "interest": "392",
+      "capacity": "48",
+      "acceptance_rate": 12.24,
+      "id_univ": "433"
+    },
+    {
+      "id": "433001",
+      "name": "PERANCANGAN MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "58",
+      "capacity": "48",
+      "acceptance_rate": 82.76,
+      "id_univ": "433"
+    },
+    {
+      "id": "433002",
+      "name": "REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "87",
+      "capacity": "48",
+      "acceptance_rate": 55.17,
+      "id_univ": "433"
+    },
+    {
+      "id": "433007",
+      "name": "SISTEM INFORMASI KOTA CERDAS",
+      "type": "Sarjana Terapan",
+      "interest": "95",
+      "capacity": "48",
+      "acceptance_rate": 50.53,
+      "id_univ": "433"
+    },
+    {
+      "id": "433005",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "294",
+      "capacity": "48",
+      "acceptance_rate": 16.33,
+      "id_univ": "433"
+    },
+    {
+      "id": "433004",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "122",
+      "capacity": "48",
+      "acceptance_rate": 39.34,
+      "id_univ": "433"
+    },
+    {
+      "id": "433006",
+      "name": "TEKNIK PENDINGIN DAN TATA UDARA",
+      "type": "Diploma Tiga",
+      "interest": "69",
+      "capacity": "48",
+      "acceptance_rate": 69.57,
+      "id_univ": "433"
+    },
+    {
+      "id": "433008",
+      "name": "TEKNOLOGI REKAYASA INSTRUMENTASI DAN KONTROL",
+      "type": "Sarjana Terapan",
+      "interest": "44",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "433"
+    }
+  ]
+}

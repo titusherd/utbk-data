@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "id": "732002",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "732"
+    },
+    {
+      "id": "732001",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "40",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "732"
+    },
+    {
+      "id": "732003",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "732"
+    }
+  ]
+}

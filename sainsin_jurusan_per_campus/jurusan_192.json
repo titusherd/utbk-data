@@ -1,0 +1,373 @@
+{
+  "data": [
+    {
+      "id": "192008",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "486",
+      "capacity": "90",
+      "acceptance_rate": 18.52,
+      "id_univ": "192"
+    },
+    {
+      "id": "192027",
+      "name": "ARSITEKTUR LANSKAP",
+      "type": "Sarjana",
+      "interest": "98",
+      "capacity": "60",
+      "acceptance_rate": 61.22,
+      "id_univ": "192"
+    },
+    {
+      "id": "192013",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "159",
+      "capacity": "60",
+      "acceptance_rate": 37.74,
+      "id_univ": "192"
+    },
+    {
+      "id": "192028",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "213",
+      "capacity": "75",
+      "acceptance_rate": 35.21,
+      "id_univ": "192"
+    },
+    {
+      "id": "192015",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "1437",
+      "capacity": "105",
+      "acceptance_rate": 7.31,
+      "id_univ": "192"
+    },
+    {
+      "id": "192007",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "42",
+      "capacity": "45",
+      "acceptance_rate": 100,
+      "id_univ": "192"
+    },
+    {
+      "id": "192017",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "128",
+      "capacity": "60",
+      "acceptance_rate": 46.88,
+      "id_univ": "192"
+    },
+    {
+      "id": "192011",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "98",
+      "capacity": "60",
+      "acceptance_rate": 61.22,
+      "id_univ": "192"
+    },
+    {
+      "id": "192040",
+      "name": "PARIWISATA",
+      "type": "Sarjana",
+      "interest": "314",
+      "capacity": "54",
+      "acceptance_rate": 17.2,
+      "id_univ": "192"
+    },
+    {
+      "id": "192003",
+      "name": "PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "436",
+      "capacity": "126",
+      "acceptance_rate": 28.9,
+      "id_univ": "192"
+    },
+    {
+      "id": "192037",
+      "name": "REKAYASA INSTRUMENTASI DAN AUTOMASI",
+      "type": "Sarjana",
+      "interest": "111",
+      "capacity": "63",
+      "acceptance_rate": 56.76,
+      "id_univ": "192"
+    },
+    {
+      "id": "192031",
+      "name": "REKAYASA KEHUTANAN",
+      "type": "Sarjana",
+      "interest": "149",
+      "capacity": "78",
+      "acceptance_rate": 52.35,
+      "id_univ": "192"
+    },
+    {
+      "id": "192041",
+      "name": "REKAYASA KEOLAHRAGAAN",
+      "type": "Sarjana",
+      "interest": "79",
+      "capacity": "45",
+      "acceptance_rate": 56.96,
+      "id_univ": "192"
+    },
+    {
+      "id": "192039",
+      "name": "REKAYASA KOSMETIK",
+      "type": "Sarjana",
+      "interest": "421",
+      "capacity": "63",
+      "acceptance_rate": 14.96,
+      "id_univ": "192"
+    },
+    {
+      "id": "192038",
+      "name": "REKAYASA MINYAK DAN GAS",
+      "type": "Sarjana",
+      "interest": "466",
+      "capacity": "57",
+      "acceptance_rate": 12.23,
+      "id_univ": "192"
+    },
+    {
+      "id": "192036",
+      "name": "REKAYASA TATA KELOLA AIR TERPADU",
+      "type": "Sarjana",
+      "interest": "99",
+      "capacity": "54",
+      "acceptance_rate": 54.55,
+      "id_univ": "192"
+    },
+    {
+      "id": "192030",
+      "name": "SAINS AKTUARIA",
+      "type": "Sarjana",
+      "interest": "152",
+      "capacity": "78",
+      "acceptance_rate": 51.32,
+      "id_univ": "192"
+    },
+    {
+      "id": "192020",
+      "name": "SAINS ATMOSFIR DAN KEPLANETAN",
+      "type": "Sarjana",
+      "interest": "65",
+      "capacity": "69",
+      "acceptance_rate": 100,
+      "id_univ": "192"
+    },
+    {
+      "id": "192034",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "236",
+      "capacity": "78",
+      "acceptance_rate": 33.05,
+      "id_univ": "192"
+    },
+    {
+      "id": "192033",
+      "name": "SAINS LINGKUNGAN KELAUTAN",
+      "type": "Sarjana",
+      "interest": "57",
+      "capacity": "45",
+      "acceptance_rate": 78.95,
+      "id_univ": "192"
+    },
+    {
+      "id": "192032",
+      "name": "TEKNIK BIOMEDIS",
+      "type": "Sarjana",
+      "interest": "531",
+      "capacity": "87",
+      "acceptance_rate": 16.38,
+      "id_univ": "192"
+    },
+    {
+      "id": "192021",
+      "name": "TEKNIK BIOSISTEM",
+      "type": "Sarjana",
+      "interest": "122",
+      "capacity": "75",
+      "acceptance_rate": 61.48,
+      "id_univ": "192"
+    },
+    {
+      "id": "192002",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "567",
+      "capacity": "102",
+      "acceptance_rate": 17.99,
+      "id_univ": "192"
+    },
+    {
+      "id": "192018",
+      "name": "TEKNIK FISIKA",
+      "type": "Sarjana",
+      "interest": "68",
+      "capacity": "57",
+      "acceptance_rate": 83.82,
+      "id_univ": "192"
+    },
+    {
+      "id": "192004",
+      "name": "TEKNIK GEOFISIKA",
+      "type": "Sarjana",
+      "interest": "410",
+      "capacity": "120",
+      "acceptance_rate": 29.27,
+      "id_univ": "192"
+    },
+    {
+      "id": "192010",
+      "name": "TEKNIK GEOLOGI",
+      "type": "Sarjana",
+      "interest": "745",
+      "capacity": "75",
+      "acceptance_rate": 10.07,
+      "id_univ": "192"
+    },
+    {
+      "id": "192001",
+      "name": "TEKNIK GEOMATIKA",
+      "type": "Sarjana",
+      "interest": "157",
+      "capacity": "90",
+      "acceptance_rate": 57.32,
+      "id_univ": "192"
+    },
+    {
+      "id": "192014",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "1081",
+      "capacity": "102",
+      "acceptance_rate": 9.44,
+      "id_univ": "192"
+    },
+    {
+      "id": "192006",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "1195",
+      "capacity": "126",
+      "acceptance_rate": 10.54,
+      "id_univ": "192"
+    },
+    {
+      "id": "192019",
+      "name": "TEKNIK KELAUTAN",
+      "type": "Sarjana",
+      "interest": "170",
+      "capacity": "57",
+      "acceptance_rate": 33.53,
+      "id_univ": "192"
+    },
+    {
+      "id": "192016",
+      "name": "TEKNIK KIMIA",
+      "type": "Sarjana",
+      "interest": "319",
+      "capacity": "93",
+      "acceptance_rate": 29.15,
+      "id_univ": "192"
+    },
+    {
+      "id": "192009",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "625",
+      "capacity": "87",
+      "acceptance_rate": 13.92,
+      "id_univ": "192"
+    },
+    {
+      "id": "192025",
+      "name": "TEKNIK MATERIAL",
+      "type": "Sarjana",
+      "interest": "233",
+      "capacity": "75",
+      "acceptance_rate": 32.19,
+      "id_univ": "192"
+    },
+    {
+      "id": "192012",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "511",
+      "capacity": "72",
+      "acceptance_rate": 14.09,
+      "id_univ": "192"
+    },
+    {
+      "id": "192035",
+      "name": "TEKNIK PERKERETAAPIAN",
+      "type": "Sarjana",
+      "interest": "447",
+      "capacity": "54",
+      "acceptance_rate": 12.08,
+      "id_univ": "192"
+    },
+    {
+      "id": "192026",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Sarjana",
+      "interest": "1724",
+      "capacity": "111",
+      "acceptance_rate": 6.44,
+      "id_univ": "192"
+    },
+    {
+      "id": "192005",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "750",
+      "capacity": "117",
+      "acceptance_rate": 15.6,
+      "id_univ": "192"
+    },
+    {
+      "id": "192023",
+      "name": "TEKNIK SISTEM ENERGI",
+      "type": "Sarjana",
+      "interest": "191",
+      "capacity": "60",
+      "acceptance_rate": 31.41,
+      "id_univ": "192"
+    },
+    {
+      "id": "192029",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "219",
+      "capacity": "57",
+      "acceptance_rate": 26.03,
+      "id_univ": "192"
+    },
+    {
+      "id": "192022",
+      "name": "TEKNOLOGI INDUSTRI PERTANIAN",
+      "type": "Sarjana",
+      "interest": "315",
+      "capacity": "87",
+      "acceptance_rate": 27.62,
+      "id_univ": "192"
+    },
+    {
+      "id": "192024",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "552",
+      "capacity": "87",
+      "acceptance_rate": 15.76,
+      "id_univ": "192"
+    }
+  ]
+}

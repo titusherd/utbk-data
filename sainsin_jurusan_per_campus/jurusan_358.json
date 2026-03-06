@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "358004",
+      "name": "BIOTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "28",
+      "acceptance_rate": 90.32,
+      "id_univ": "358"
+    },
+    {
+      "id": "358001",
+      "name": "ILMU LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "70",
+      "capacity": "28",
+      "acceptance_rate": 40,
+      "id_univ": "358"
+    },
+    {
+      "id": "358003",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "57",
+      "capacity": "28",
+      "acceptance_rate": 49.12,
+      "id_univ": "358"
+    },
+    {
+      "id": "358002",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "101",
+      "capacity": "28",
+      "acceptance_rate": 27.72,
+      "id_univ": "358"
+    }
+  ]
+}

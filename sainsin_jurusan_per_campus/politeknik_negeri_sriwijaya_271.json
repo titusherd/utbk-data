@@ -1,0 +1,364 @@
+{
+  "data": [
+    {
+      "id": "271032",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "1407",
+      "capacity": "68",
+      "acceptance_rate": 4.83,
+      "id_univ": "271"
+    },
+    {
+      "id": "271023",
+      "name": "ADMINISTRASI BISNIS (KAMPUS KAB. OGAN KOMERING ULU)",
+      "type": "Diploma Tiga",
+      "interest": "38",
+      "capacity": "10",
+      "acceptance_rate": 26.32,
+      "id_univ": "271"
+    },
+    {
+      "id": "271033",
+      "name": "ADMINISTRASI BISNIS KAMPUS BANYUASIN",
+      "type": "Diploma Tiga",
+      "interest": "36",
+      "capacity": "10",
+      "acceptance_rate": 27.78,
+      "id_univ": "271"
+    },
+    {
+      "id": "271037",
+      "name": "AGRIBISNIS PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "271"
+    },
+    {
+      "id": "271024",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "890",
+      "capacity": "87",
+      "acceptance_rate": 9.78,
+      "id_univ": "271"
+    },
+    {
+      "id": "271013",
+      "name": "AKUNTANSI SEKTOR PUBLIK",
+      "type": "Sarjana Terapan",
+      "interest": "672",
+      "capacity": "68",
+      "acceptance_rate": 10.12,
+      "id_univ": "271"
+    },
+    {
+      "id": "271014",
+      "name": "AKUNTANSI SEKTOR PUBLIK KAMPUS BANYUASIN",
+      "type": "Sarjana Terapan",
+      "interest": "20",
+      "capacity": "10",
+      "acceptance_rate": 50,
+      "id_univ": "271"
+    },
+    {
+      "id": "271017",
+      "name": "AKUNTANSI SEKTOR PUBLIK PSDKU OKU",
+      "type": "Sarjana Terapan",
+      "interest": "16",
+      "capacity": "10",
+      "acceptance_rate": 62.5,
+      "id_univ": "271"
+    },
+    {
+      "id": "271018",
+      "name": "AKUNTANSI SEKTOR PUBLIK PSDKU SIAK",
+      "type": "Sarjana Terapan",
+      "interest": "17",
+      "capacity": "10",
+      "acceptance_rate": 58.82,
+      "id_univ": "271"
+    },
+    {
+      "id": "271035",
+      "name": "ARSITEKTUR BANGUNAN GEDUNG",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "271"
+    },
+    {
+      "id": "271028",
+      "name": "BAHASA INGGRIS",
+      "type": "Diploma Tiga",
+      "interest": "327",
+      "capacity": "39",
+      "acceptance_rate": 11.93,
+      "id_univ": "271"
+    },
+    {
+      "id": "271038",
+      "name": "BAHASA INGGRIS UNTUK KOMUNIKASI BISNIS DAN PROFESIONAL",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "271"
+    },
+    {
+      "id": "271034",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "334",
+      "capacity": "29",
+      "acceptance_rate": 8.68,
+      "id_univ": "271"
+    },
+    {
+      "id": "271036",
+      "name": "MANAJEMEN AGRIBISNIS",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "271"
+    },
+    {
+      "id": "271016",
+      "name": "MANAJEMEN BISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "1897",
+      "capacity": "48",
+      "acceptance_rate": 2.53,
+      "id_univ": "271"
+    },
+    {
+      "id": "271011",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Sarjana Terapan",
+      "interest": "803",
+      "capacity": "68",
+      "acceptance_rate": 8.47,
+      "id_univ": "271"
+    },
+    {
+      "id": "271029",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "781",
+      "capacity": "87",
+      "acceptance_rate": 11.14,
+      "id_univ": "271"
+    },
+    {
+      "id": "271012",
+      "name": "MANAJEMEN INFORMATIKA KAMPUS BANYUASIN",
+      "type": "Sarjana Terapan",
+      "interest": "18",
+      "capacity": "10",
+      "acceptance_rate": 55.56,
+      "id_univ": "271"
+    },
+    {
+      "id": "271040",
+      "name": "PEMELIHARAAN ALAT BERAT",
+      "type": "Diploma Tiga",
+      "interest": null,
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "271"
+    },
+    {
+      "id": "271001",
+      "name": "PERANCANGAN JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "446",
+      "capacity": "68",
+      "acceptance_rate": 15.25,
+      "id_univ": "271"
+    },
+    {
+      "id": "271008",
+      "name": "PERANCANGAN JALAN DAN JEMBATAN PSDKU OKU",
+      "type": "Sarjana Terapan",
+      "interest": "11",
+      "capacity": "10",
+      "acceptance_rate": 90.91,
+      "id_univ": "271"
+    },
+    {
+      "id": "271003",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana Terapan",
+      "interest": "832",
+      "capacity": "39",
+      "acceptance_rate": 4.69,
+      "id_univ": "271"
+    },
+    {
+      "id": "271020",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "252",
+      "capacity": "58",
+      "acceptance_rate": 23.02,
+      "id_univ": "271"
+    },
+    {
+      "id": "271005",
+      "name": "TEKNIK ENERGI",
+      "type": "Sarjana Terapan",
+      "interest": "233",
+      "capacity": "58",
+      "acceptance_rate": 24.89,
+      "id_univ": "271"
+    },
+    {
+      "id": "271031",
+      "name": "TEKNIK KIMIA",
+      "type": "Diploma Tiga",
+      "interest": "503",
+      "capacity": "58",
+      "acceptance_rate": 11.53,
+      "id_univ": "271"
+    },
+    {
+      "id": "271021",
+      "name": "TEKNIK KIMIA (KAMPUS KAB SIAK)",
+      "type": "Diploma Tiga",
+      "interest": "7",
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "271"
+    },
+    {
+      "id": "271019",
+      "name": "TEKNIK KOMPUTER",
+      "type": "Diploma Tiga",
+      "interest": "906",
+      "capacity": "77",
+      "acceptance_rate": 8.5,
+      "id_univ": "271"
+    },
+    {
+      "id": "271026",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "344",
+      "capacity": "58",
+      "acceptance_rate": 16.86,
+      "id_univ": "271"
+    },
+    {
+      "id": "271022",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "729",
+      "capacity": "77",
+      "acceptance_rate": 10.56,
+      "id_univ": "271"
+    },
+    {
+      "id": "271002",
+      "name": "TEKNIK MESIN PRODUKSI DAN PERAWATAN",
+      "type": "Sarjana Terapan",
+      "interest": "291",
+      "capacity": "58",
+      "acceptance_rate": 19.93,
+      "id_univ": "271"
+    },
+    {
+      "id": "271009",
+      "name": "TEKNIK MESIN PRODUKSI DAN PERAWATAN PSDKU SIAK",
+      "type": "Sarjana Terapan",
+      "interest": "12",
+      "capacity": "10",
+      "acceptance_rate": 83.33,
+      "id_univ": "271"
+    },
+    {
+      "id": "271030",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "1232",
+      "capacity": "87",
+      "acceptance_rate": 7.06,
+      "id_univ": "271"
+    },
+    {
+      "id": "271025",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Diploma Tiga",
+      "interest": "293",
+      "capacity": "58",
+      "acceptance_rate": 19.8,
+      "id_univ": "271"
+    },
+    {
+      "id": "271004",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Sarjana Terapan",
+      "interest": "204",
+      "capacity": "39",
+      "acceptance_rate": 19.12,
+      "id_univ": "271"
+    },
+    {
+      "id": "271007",
+      "name": "TEKNOLOGI INFORMATIKA MULTIMEDIA DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "558",
+      "capacity": "48",
+      "acceptance_rate": 8.6,
+      "id_univ": "271"
+    },
+    {
+      "id": "271006",
+      "name": "TEKNOLOGI KIMIA INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "491",
+      "capacity": "58",
+      "acceptance_rate": 11.81,
+      "id_univ": "271"
+    },
+    {
+      "id": "271027",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Diploma Tiga",
+      "interest": "383",
+      "capacity": "20",
+      "acceptance_rate": 5.22,
+      "id_univ": "271"
+    },
+    {
+      "id": "271010",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "134",
+      "capacity": "29",
+      "acceptance_rate": 21.64,
+      "id_univ": "271"
+    },
+    {
+      "id": "271039",
+      "name": "TEKNOLOGI REKAYASA INSTALASI LISTRIK",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "29",
+      "acceptance_rate": 100,
+      "id_univ": "271"
+    },
+    {
+      "id": "271015",
+      "name": "USAHA PERJALANAN WISATA",
+      "type": "Sarjana Terapan",
+      "interest": "282",
+      "capacity": "29",
+      "acceptance_rate": 10.28,
+      "id_univ": "271"
+    }
+  ]
+}

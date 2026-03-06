@@ -1,0 +1,85 @@
+{
+  "data": [
+    {
+      "id": "281009",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "145",
+      "capacity": "36",
+      "acceptance_rate": 24.83,
+      "id_univ": "281"
+    },
+    {
+      "id": "281008",
+      "name": "PERTANIAN PRESISI",
+      "type": "Sarjana Terapan",
+      "interest": "48",
+      "capacity": "24",
+      "acceptance_rate": 50,
+      "id_univ": "281"
+    },
+    {
+      "id": "281002",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "74",
+      "capacity": "24",
+      "acceptance_rate": 32.43,
+      "id_univ": "281"
+    },
+    {
+      "id": "281005",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "107",
+      "capacity": "24",
+      "acceptance_rate": 22.43,
+      "id_univ": "281"
+    },
+    {
+      "id": "281001",
+      "name": "TEKNIK MESIN DAN MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "82",
+      "capacity": "24",
+      "acceptance_rate": 29.27,
+      "id_univ": "281"
+    },
+    {
+      "id": "281006",
+      "name": "TEKNIK PERANCANGAN MEKANIK",
+      "type": "Diploma Tiga",
+      "interest": "30",
+      "capacity": "24",
+      "acceptance_rate": 80,
+      "id_univ": "281"
+    },
+    {
+      "id": "281004",
+      "name": "TEKNIK PERAWATAN DAN PERBAIKAN MESIN",
+      "type": "Diploma Tiga",
+      "interest": "50",
+      "capacity": "24",
+      "acceptance_rate": 48,
+      "id_univ": "281"
+    },
+    {
+      "id": "281007",
+      "name": "TEKNOLOGI REKAYASA PERANCANGAN MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "26",
+      "capacity": "12",
+      "acceptance_rate": 46.15,
+      "id_univ": "281"
+    },
+    {
+      "id": "281003",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "117",
+      "capacity": "36",
+      "acceptance_rate": 30.77,
+      "id_univ": "281"
+    }
+  ]
+}

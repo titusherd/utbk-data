@@ -1,0 +1,211 @@
+{
+  "data": [
+    {
+      "id": "422005",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "222",
+      "capacity": "64",
+      "acceptance_rate": 28.83,
+      "id_univ": "422"
+    },
+    {
+      "id": "422015",
+      "name": "DESAIN GRAFIS",
+      "type": "Diploma Tiga",
+      "interest": "363",
+      "capacity": "80",
+      "acceptance_rate": 22.04,
+      "id_univ": "422"
+    },
+    {
+      "id": "422013",
+      "name": "DESAIN GRAFIS (PSDKU MAKASSAR)",
+      "type": "Diploma Tiga",
+      "interest": "35",
+      "capacity": "41",
+      "acceptance_rate": 100,
+      "id_univ": "422"
+    },
+    {
+      "id": "422008",
+      "name": "DESAIN GRAFIS (PSDKU MEDAN)",
+      "type": "Diploma Tiga",
+      "interest": "117",
+      "capacity": "48",
+      "acceptance_rate": 41.03,
+      "id_univ": "422"
+    },
+    {
+      "id": "422003",
+      "name": "DESAIN MODE",
+      "type": "Sarjana Terapan",
+      "interest": "53",
+      "capacity": "32",
+      "acceptance_rate": 60.38,
+      "id_univ": "422"
+    },
+    {
+      "id": "422019",
+      "name": "FILM DAN TELEVISI",
+      "type": "Sarjana Terapan",
+      "interest": "220",
+      "capacity": "48",
+      "acceptance_rate": 21.82,
+      "id_univ": "422"
+    },
+    {
+      "id": "422009",
+      "name": "FOTOGRAFI",
+      "type": "Diploma Tiga",
+      "interest": "378",
+      "capacity": "48",
+      "acceptance_rate": 12.7,
+      "id_univ": "422"
+    },
+    {
+      "id": "422010",
+      "name": "PEMELIHARAAN MESIN",
+      "type": "Diploma Tiga",
+      "interest": "70",
+      "capacity": "16",
+      "acceptance_rate": 22.86,
+      "id_univ": "422"
+    },
+    {
+      "id": "422012",
+      "name": "PENERBITAN",
+      "type": "Diploma Tiga",
+      "interest": "223",
+      "capacity": "48",
+      "acceptance_rate": 21.52,
+      "id_univ": "422"
+    },
+    {
+      "id": "422020",
+      "name": "PENERBITAN (PSDKU MAKASSAR)",
+      "type": "Diploma Tiga",
+      "interest": "3",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "422"
+    },
+    {
+      "id": "422022",
+      "name": "PENERBITAN (PSDKU MEDAN)",
+      "type": "Diploma Tiga",
+      "interest": "13",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "422"
+    },
+    {
+      "id": "422004",
+      "name": "PENGELOLAAN PERHOTELAN",
+      "type": "Sarjana Terapan",
+      "interest": "346",
+      "capacity": "48",
+      "acceptance_rate": 13.87,
+      "id_univ": "422"
+    },
+    {
+      "id": "422007",
+      "name": "PENYIARAN",
+      "type": "Diploma Tiga",
+      "interest": "744",
+      "capacity": "80",
+      "acceptance_rate": 10.75,
+      "id_univ": "422"
+    },
+    {
+      "id": "422017",
+      "name": "PERIKLANAN",
+      "type": "Diploma Tiga",
+      "interest": "510",
+      "capacity": "64",
+      "acceptance_rate": 12.55,
+      "id_univ": "422"
+    },
+    {
+      "id": "422021",
+      "name": "PERIKLANAN (PSDKU MAKASSAR)",
+      "type": "Diploma Tiga",
+      "interest": "9",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "422"
+    },
+    {
+      "id": "422023",
+      "name": "PERIKLANAN (PSDKU MEDAN)",
+      "type": "Diploma Tiga",
+      "interest": "24",
+      "capacity": "16",
+      "acceptance_rate": 66.67,
+      "id_univ": "422"
+    },
+    {
+      "id": "422016",
+      "name": "SENI KULINER",
+      "type": "Diploma Tiga",
+      "interest": "471",
+      "capacity": "32",
+      "acceptance_rate": 6.79,
+      "id_univ": "422"
+    },
+    {
+      "id": "422011",
+      "name": "TEKNIK GRAFIKA",
+      "type": "Diploma Tiga",
+      "interest": "114",
+      "capacity": "48",
+      "acceptance_rate": 42.11,
+      "id_univ": "422"
+    },
+    {
+      "id": "422014",
+      "name": "TEKNIK GRAFIKA (PSDKU MAKASSAR)",
+      "type": "Diploma Tiga",
+      "interest": "4",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "422"
+    },
+    {
+      "id": "422006",
+      "name": "TEKNIK GRAFIKA (PSDKU MEDAN)",
+      "type": "Diploma Tiga",
+      "interest": "10",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "422"
+    },
+    {
+      "id": "422002",
+      "name": "TEKNOLOGI PERMAINAN",
+      "type": "Sarjana Terapan",
+      "interest": "187",
+      "capacity": "48",
+      "acceptance_rate": 25.67,
+      "id_univ": "422"
+    },
+    {
+      "id": "422001",
+      "name": "TEKNOLOGI REKAYASA MULTIMEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "526",
+      "capacity": "80",
+      "acceptance_rate": 15.21,
+      "id_univ": "422"
+    },
+    {
+      "id": "422024",
+      "name": "TEKNOLOGI REKAYASA PENGEMASAN",
+      "type": "Sarjana Terapan",
+      "interest": "67",
+      "capacity": "32",
+      "acceptance_rate": 47.76,
+      "id_univ": "422"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "data": [
+    {
+      "id": "561004",
+      "name": "BUDIDAYA TANAMAN PERKEBUNAN",
+      "type": "Diploma Tiga",
+      "interest": "62",
+      "capacity": "24",
+      "acceptance_rate": 38.71,
+      "id_univ": "561"
+    },
+    {
+      "id": "561009",
+      "name": "PENGELOLAAN HUTAN",
+      "type": "Diploma Tiga",
+      "interest": "30",
+      "capacity": "24",
+      "acceptance_rate": 80,
+      "id_univ": "561"
+    },
+    {
+      "id": "561008",
+      "name": "PENGELOLAAN LINGKUNGAN",
+      "type": "Diploma Tiga",
+      "interest": "27",
+      "capacity": "24",
+      "acceptance_rate": 88.89,
+      "id_univ": "561"
+    },
+    {
+      "id": "561001",
+      "name": "PENGELOLAAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "36",
+      "capacity": "39",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    },
+    {
+      "id": "561006",
+      "name": "PENGOLAHAN HASIL HUTAN",
+      "type": "Diploma Tiga",
+      "interest": "7",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    },
+    {
+      "id": "561003",
+      "name": "REKAYASA KAYU",
+      "type": "Sarjana Terapan",
+      "interest": "1",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    },
+    {
+      "id": "561011",
+      "name": "SISTEM INFORMASI AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "17",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    },
+    {
+      "id": "561007",
+      "name": "TEKNOLOGI GEOMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "34",
+      "capacity": "20",
+      "acceptance_rate": 58.82,
+      "id_univ": "561"
+    },
+    {
+      "id": "561005",
+      "name": "TEKNOLOGI HASIL PERKEBUNAN",
+      "type": "Diploma Tiga",
+      "interest": "12",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    },
+    {
+      "id": "561012",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "25",
+      "capacity": "12",
+      "acceptance_rate": 48,
+      "id_univ": "561"
+    },
+    {
+      "id": "561010",
+      "name": "TEKNOLOGI REKAYASA GEOMATIKA DAN SURVEI",
+      "type": "Sarjana Terapan",
+      "interest": "38",
+      "capacity": "28",
+      "acceptance_rate": 73.68,
+      "id_univ": "561"
+    },
+    {
+      "id": "561014",
+      "name": "TEKNOLOGI REKAYASA PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    },
+    {
+      "id": "561013",
+      "name": "TEKNOLOGI REKAYASA PENGENDALIAN PENCEMARAN LINGKUNGAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    },
+    {
+      "id": "561002",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "16",
+      "capacity": "31",
+      "acceptance_rate": 100,
+      "id_univ": "561"
+    }
+  ]
+}

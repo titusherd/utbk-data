@@ -1,0 +1,49 @@
+{
+  "data": [
+    {
+      "id": "728001",
+      "name": "KEPERAWATAN",
+      "type": "Diploma Tiga",
+      "interest": "11",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "728"
+    },
+    {
+      "id": "728007",
+      "name": "PENGOLAHAN DAN PENYIMPANAN HASIL PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "2",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "728"
+    },
+    {
+      "id": "728004",
+      "name": "SISTEM INFORMASI",
+      "type": "Diploma Tiga",
+      "interest": "6",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "728"
+    },
+    {
+      "id": "728003",
+      "name": "TEKNOLOGI BUDIDAYA IKAN",
+      "type": "Diploma Tiga",
+      "interest": null,
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "728"
+    },
+    {
+      "id": "728002",
+      "name": "TEKNOLOGI PENANGKAPAN IKAN",
+      "type": "Diploma Tiga",
+      "interest": "1",
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "728"
+    }
+  ]
+}

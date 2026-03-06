@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": "144001",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "144"
+    },
+    {
+      "id": "144002",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "113",
+      "capacity": "60",
+      "acceptance_rate": 53.1,
+      "id_univ": "144"
+    }
+  ]
+}

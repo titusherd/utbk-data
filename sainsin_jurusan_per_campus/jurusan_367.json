@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "367001",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "113",
+      "capacity": "40",
+      "acceptance_rate": 35.4,
+      "id_univ": "367"
+    },
+    {
+      "id": "367004",
+      "name": "PERPUSTAKAAN DAN SAINS INFORMASI",
+      "type": "Sarjana",
+      "interest": "27",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "367"
+    },
+    {
+      "id": "367003",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "367"
+    },
+    {
+      "id": "367002",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "68",
+      "capacity": "36",
+      "acceptance_rate": 52.94,
+      "id_univ": "367"
+    }
+  ]
+}

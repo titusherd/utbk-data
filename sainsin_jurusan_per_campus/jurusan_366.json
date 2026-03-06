@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "366001",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "29",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "366"
+    },
+    {
+      "id": "366004",
+      "name": "ILMU LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "35",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "366"
+    },
+    {
+      "id": "366002",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "77",
+      "capacity": "66",
+      "acceptance_rate": 85.71,
+      "id_univ": "366"
+    },
+    {
+      "id": "366003",
+      "name": "PERPUSTAKAAN DAN SAINS INFORMASI",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "30",
+      "acceptance_rate": 96.77,
+      "id_univ": "366"
+    }
+  ]
+}

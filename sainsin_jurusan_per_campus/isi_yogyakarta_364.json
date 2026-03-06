@@ -1,0 +1,220 @@
+{
+  "data": [
+    {
+      "id": "364022",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "619",
+      "capacity": "48",
+      "acceptance_rate": 7.75,
+      "id_univ": "364"
+    },
+    {
+      "id": "364009",
+      "name": "DESAIN INTERIOR",
+      "type": "Sarjana",
+      "interest": "329",
+      "capacity": "58",
+      "acceptance_rate": 17.63,
+      "id_univ": "364"
+    },
+    {
+      "id": "364010",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "1421",
+      "capacity": "48",
+      "acceptance_rate": 3.38,
+      "id_univ": "364"
+    },
+    {
+      "id": "364024",
+      "name": "DESAIN MEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "489",
+      "capacity": "30",
+      "acceptance_rate": 6.13,
+      "id_univ": "364"
+    },
+    {
+      "id": "364023",
+      "name": "DESAIN MODE KRIYA BATIK",
+      "type": "Sarjana Terapan",
+      "interest": "96",
+      "capacity": "30",
+      "acceptance_rate": 31.25,
+      "id_univ": "364"
+    },
+    {
+      "id": "364011",
+      "name": "DESAIN PRODUK",
+      "type": "Sarjana",
+      "interest": "189",
+      "capacity": "32",
+      "acceptance_rate": 16.93,
+      "id_univ": "364"
+    },
+    {
+      "id": "364015",
+      "name": "ETNOMUSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "20",
+      "acceptance_rate": 80,
+      "id_univ": "364"
+    },
+    {
+      "id": "364013",
+      "name": "FOTOGRAFI",
+      "type": "Sarjana",
+      "interest": "228",
+      "capacity": "48",
+      "acceptance_rate": 21.05,
+      "id_univ": "364"
+    },
+    {
+      "id": "364021",
+      "name": "KONSERVASI SENI",
+      "type": "Sarjana",
+      "interest": "28",
+      "capacity": "14",
+      "acceptance_rate": 50,
+      "id_univ": "364"
+    },
+    {
+      "id": "364008",
+      "name": "KRIYA SENI",
+      "type": "Sarjana",
+      "interest": "76",
+      "capacity": "48",
+      "acceptance_rate": 63.16,
+      "id_univ": "364"
+    },
+    {
+      "id": "364004",
+      "name": "PENCIPTAAN MUSIK",
+      "type": "Sarjana",
+      "interest": "100",
+      "capacity": "18",
+      "acceptance_rate": 18,
+      "id_univ": "364"
+    },
+    {
+      "id": "364003",
+      "name": "PENDIDIKAN MUSIK",
+      "type": "Sarjana",
+      "interest": "160",
+      "capacity": "36",
+      "acceptance_rate": 22.5,
+      "id_univ": "364"
+    },
+    {
+      "id": "364006",
+      "name": "PENDIDIKAN SENI DRAMA, TARI, DAN MUSIK",
+      "type": "Sarjana",
+      "interest": "51",
+      "capacity": "18",
+      "acceptance_rate": 35.29,
+      "id_univ": "364"
+    },
+    {
+      "id": "364018",
+      "name": "PENYAJIAN MUSIK",
+      "type": "Sarjana Terapan",
+      "interest": "208",
+      "capacity": "18",
+      "acceptance_rate": 8.65,
+      "id_univ": "364"
+    },
+    {
+      "id": "364025",
+      "name": "PRODUKSI FILM DAN TELEVISI",
+      "type": "Sarjana Terapan",
+      "interest": "389",
+      "capacity": "14",
+      "acceptance_rate": 3.6,
+      "id_univ": "364"
+    },
+    {
+      "id": "364014",
+      "name": "SENI KARAWITAN",
+      "type": "Sarjana",
+      "interest": "26",
+      "capacity": "20",
+      "acceptance_rate": 76.92,
+      "id_univ": "364"
+    },
+    {
+      "id": "364002",
+      "name": "SENI MUSIK",
+      "type": "Sarjana",
+      "interest": "182",
+      "capacity": "50",
+      "acceptance_rate": 27.47,
+      "id_univ": "364"
+    },
+    {
+      "id": "364016",
+      "name": "SENI PEDALANGAN",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "6",
+      "acceptance_rate": 46.15,
+      "id_univ": "364"
+    },
+    {
+      "id": "364007",
+      "name": "SENI RUPA MURNI",
+      "type": "Sarjana",
+      "interest": "263",
+      "capacity": "48",
+      "acceptance_rate": 18.25,
+      "id_univ": "364"
+    },
+    {
+      "id": "364001",
+      "name": "SENI TARI",
+      "type": "Sarjana",
+      "interest": "181",
+      "capacity": "32",
+      "acceptance_rate": 17.68,
+      "id_univ": "364"
+    },
+    {
+      "id": "364005",
+      "name": "SENI TEATER",
+      "type": "Sarjana",
+      "interest": "66",
+      "capacity": "28",
+      "acceptance_rate": 42.42,
+      "id_univ": "364"
+    },
+    {
+      "id": "364017",
+      "name": "TATA KELOLA SENI",
+      "type": "Sarjana",
+      "interest": "140",
+      "capacity": "30",
+      "acceptance_rate": 21.43,
+      "id_univ": "364"
+    },
+    {
+      "id": "364026",
+      "name": "TEATER MUSIKAL",
+      "type": "Sarjana Terapan",
+      "interest": "19",
+      "capacity": "10",
+      "acceptance_rate": 52.63,
+      "id_univ": "364"
+    },
+    {
+      "id": "364012",
+      "name": "TELEVISI DAN FILM",
+      "type": "Sarjana",
+      "interest": "519",
+      "capacity": "40",
+      "acceptance_rate": 7.71,
+      "id_univ": "364"
+    }
+  ]
+}

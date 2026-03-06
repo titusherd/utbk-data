@@ -1,0 +1,166 @@
+{
+  "data": [
+    {
+      "id": "374019",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "231",
+      "capacity": "176",
+      "acceptance_rate": 76.19,
+      "id_univ": "374"
+    },
+    {
+      "id": "374015",
+      "name": "BAHASA DAN SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "134",
+      "capacity": "190",
+      "acceptance_rate": 100,
+      "id_univ": "374"
+    },
+    {
+      "id": "374002",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "99",
+      "capacity": "110",
+      "acceptance_rate": 100,
+      "id_univ": "374"
+    },
+    {
+      "id": "374007",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "838",
+      "capacity": "160",
+      "acceptance_rate": 19.09,
+      "id_univ": "374"
+    },
+    {
+      "id": "374004",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "18",
+      "capacity": "80",
+      "acceptance_rate": 100,
+      "id_univ": "374"
+    },
+    {
+      "id": "374003",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "47",
+      "capacity": "80",
+      "acceptance_rate": 100,
+      "id_univ": "374"
+    },
+    {
+      "id": "374018",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "432",
+      "capacity": "176",
+      "acceptance_rate": 40.74,
+      "id_univ": "374"
+    },
+    {
+      "id": "374001",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "44",
+      "capacity": "80",
+      "acceptance_rate": 100,
+      "id_univ": "374"
+    },
+    {
+      "id": "374008",
+      "name": "PENDIDIKAN DOKTER",
+      "type": "Sarjana",
+      "interest": "1084",
+      "capacity": "50",
+      "acceptance_rate": 4.61,
+      "id_univ": "374"
+    },
+    {
+      "id": "374010",
+      "name": "PENDIDIKAN IPS",
+      "type": "Sarjana",
+      "interest": "138",
+      "capacity": "142",
+      "acceptance_rate": 100,
+      "id_univ": "374"
+    },
+    {
+      "id": "374021",
+      "name": "PERPUSTAKAAN DAN ILMU INFORMASI",
+      "type": "Sarjana",
+      "interest": "98",
+      "capacity": "84",
+      "acceptance_rate": 85.71,
+      "id_univ": "374"
+    },
+    {
+      "id": "374017",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "548",
+      "capacity": "196",
+      "acceptance_rate": 35.77,
+      "id_univ": "374"
+    },
+    {
+      "id": "374006",
+      "name": "TEKNIK ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "137",
+      "capacity": "114",
+      "acceptance_rate": 83.21,
+      "id_univ": "374"
+    },
+    {
+      "id": "374025",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "44",
+      "capacity": "30",
+      "acceptance_rate": 68.18,
+      "id_univ": "374"
+    },
+    {
+      "id": "374005",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "350",
+      "capacity": "166",
+      "acceptance_rate": 47.43,
+      "id_univ": "374"
+    },
+    {
+      "id": "374023",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "64",
+      "capacity": "30",
+      "acceptance_rate": 46.88,
+      "id_univ": "374"
+    },
+    {
+      "id": "374024",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "40",
+      "capacity": "30",
+      "acceptance_rate": 75,
+      "id_univ": "374"
+    },
+    {
+      "id": "374022",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "76",
+      "capacity": "30",
+      "acceptance_rate": 39.47,
+      "id_univ": "374"
+    }
+  ]
+}

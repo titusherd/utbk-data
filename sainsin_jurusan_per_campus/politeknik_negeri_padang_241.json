@@ -1,0 +1,301 @@
+{
+  "data": [
+    {
+      "id": "241020",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "1924",
+      "capacity": "72",
+      "acceptance_rate": 3.74,
+      "id_univ": "241"
+    },
+    {
+      "id": "241010",
+      "name": "AKUNTANSI",
+      "type": "Sarjana Terapan",
+      "interest": "1319",
+      "capacity": "36",
+      "acceptance_rate": 2.73,
+      "id_univ": "241"
+    },
+    {
+      "id": "241027",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "719",
+      "capacity": "36",
+      "acceptance_rate": 5.01,
+      "id_univ": "241"
+    },
+    {
+      "id": "241017",
+      "name": "AKUNTANSI (KAMPUS KAB SOLOK SELATAN)",
+      "type": "Diploma Tiga",
+      "interest": "10",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "241"
+    },
+    {
+      "id": "241033",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "96",
+      "capacity": "23",
+      "acceptance_rate": 23.96,
+      "id_univ": "241"
+    },
+    {
+      "id": "241023",
+      "name": "BAHASA INGGRIS",
+      "type": "Diploma Tiga",
+      "interest": "254",
+      "capacity": "36",
+      "acceptance_rate": 14.17,
+      "id_univ": "241"
+    },
+    {
+      "id": "241011",
+      "name": "BAHASA INGGRIS UNTUK KOMUNIKASI BISNIS DAN PROFESIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "220",
+      "capacity": "24",
+      "acceptance_rate": 10.91,
+      "id_univ": "241"
+    },
+    {
+      "id": "241032",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "751",
+      "capacity": "24",
+      "acceptance_rate": 3.2,
+      "id_univ": "241"
+    },
+    {
+      "id": "241012",
+      "name": "DESTINASI PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "314",
+      "capacity": "24",
+      "acceptance_rate": 7.64,
+      "id_univ": "241"
+    },
+    {
+      "id": "241034",
+      "name": "LOGISTIK PERDAGANGAN INTERNASIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "368",
+      "capacity": "24",
+      "acceptance_rate": 6.52,
+      "id_univ": "241"
+    },
+    {
+      "id": "241028",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "908",
+      "capacity": "34",
+      "acceptance_rate": 3.74,
+      "id_univ": "241"
+    },
+    {
+      "id": "241019",
+      "name": "MANAJEMEN INFORMATIKA (KAMPUS KAB PELALAWAN)",
+      "type": "Diploma Tiga",
+      "interest": "20",
+      "capacity": "12",
+      "acceptance_rate": 60,
+      "id_univ": "241"
+    },
+    {
+      "id": "241006",
+      "name": "MANAJEMEN REKAYASA KONSTRUKSI",
+      "type": "Sarjana Terapan",
+      "interest": "259",
+      "capacity": "23",
+      "acceptance_rate": 8.88,
+      "id_univ": "241"
+    },
+    {
+      "id": "241005",
+      "name": "PERANCANGAN JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "381",
+      "capacity": "23",
+      "acceptance_rate": 6.04,
+      "id_univ": "241"
+    },
+    {
+      "id": "241009",
+      "name": "REKAYASA PERANCANGAN MEKANIK",
+      "type": "Sarjana Terapan",
+      "interest": "67",
+      "capacity": "23",
+      "acceptance_rate": 34.33,
+      "id_univ": "241"
+    },
+    {
+      "id": "241014",
+      "name": "SISTEM INFORMASI (KAMPUS KAB. TANAH DATAR)",
+      "type": "Diploma Tiga",
+      "interest": "152",
+      "capacity": "23",
+      "acceptance_rate": 15.13,
+      "id_univ": "241"
+    },
+    {
+      "id": "241018",
+      "name": "TEKNIK ALAT BERAT",
+      "type": "Diploma Tiga",
+      "interest": "1210",
+      "capacity": "34",
+      "acceptance_rate": 2.81,
+      "id_univ": "241"
+    },
+    {
+      "id": "241031",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "393",
+      "capacity": "45",
+      "acceptance_rate": 11.45,
+      "id_univ": "241"
+    },
+    {
+      "id": "241001",
+      "name": "TEKNIK ELEKTRONIKA INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "447",
+      "capacity": "34",
+      "acceptance_rate": 7.61,
+      "id_univ": "241"
+    },
+    {
+      "id": "241029",
+      "name": "TEKNIK KOMPUTER",
+      "type": "Diploma Tiga",
+      "interest": "934",
+      "capacity": "23",
+      "acceptance_rate": 2.46,
+      "id_univ": "241"
+    },
+    {
+      "id": "241016",
+      "name": "TEKNIK KOMPUTER (KAMPUS KAB SOLOK SELATAN)",
+      "type": "Diploma Tiga",
+      "interest": "25",
+      "capacity": "12",
+      "acceptance_rate": 48,
+      "id_univ": "241"
+    },
+    {
+      "id": "241024",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "357",
+      "capacity": "45",
+      "acceptance_rate": 12.61,
+      "id_univ": "241"
+    },
+    {
+      "id": "241021",
+      "name": "TEKNIK LISTRIK (KAMPUS KAB PELALAWAN)",
+      "type": "Diploma Tiga",
+      "interest": "9",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "241"
+    },
+    {
+      "id": "241003",
+      "name": "TEKNIK MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "199",
+      "capacity": "23",
+      "acceptance_rate": 11.56,
+      "id_univ": "241"
+    },
+    {
+      "id": "241026",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "771",
+      "capacity": "68",
+      "acceptance_rate": 8.82,
+      "id_univ": "241"
+    },
+    {
+      "id": "241004",
+      "name": "TEKNIK PERENCANAAN IRIGASI DAN RAWA",
+      "type": "Sarjana Terapan",
+      "interest": "108",
+      "capacity": "23",
+      "acceptance_rate": 21.3,
+      "id_univ": "241"
+    },
+    {
+      "id": "241030",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "1502",
+      "capacity": "34",
+      "acceptance_rate": 2.26,
+      "id_univ": "241"
+    },
+    {
+      "id": "241002",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Sarjana Terapan",
+      "interest": "435",
+      "capacity": "34",
+      "acceptance_rate": 7.82,
+      "id_univ": "241"
+    },
+    {
+      "id": "241025",
+      "name": "TEKNIK TELEKOMUNIKASI",
+      "type": "Diploma Tiga",
+      "interest": "448",
+      "capacity": "45",
+      "acceptance_rate": 10.04,
+      "id_univ": "241"
+    },
+    {
+      "id": "241008",
+      "name": "TEKNOLOGI REKAYASA INSTALASI LISTRIK",
+      "type": "Sarjana Terapan",
+      "interest": "145",
+      "capacity": "34",
+      "acceptance_rate": 23.45,
+      "id_univ": "241"
+    },
+    {
+      "id": "241007",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "499",
+      "capacity": "45",
+      "acceptance_rate": 9.02,
+      "id_univ": "241"
+    },
+    {
+      "id": "241022",
+      "name": "TEKNOLOGI SIPIL (KAMPUS KAB. TANAH DATAR)",
+      "type": "Diploma Tiga",
+      "interest": "22",
+      "capacity": "12",
+      "acceptance_rate": 54.55,
+      "id_univ": "241"
+    },
+    {
+      "id": "241013",
+      "name": "USAHA PERJALANAN WISATA",
+      "type": "Sarjana Terapan",
+      "interest": "181",
+      "capacity": "36",
+      "acceptance_rate": 19.89,
+      "id_univ": "241"
+    }
+  ]
+}

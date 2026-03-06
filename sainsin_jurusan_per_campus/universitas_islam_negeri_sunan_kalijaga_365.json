@@ -1,0 +1,175 @@
+{
+  "data": [
+    {
+      "id": "365040",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "81",
+      "capacity": "25",
+      "acceptance_rate": 30.86,
+      "id_univ": "365"
+    },
+    {
+      "id": "365004",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "57",
+      "capacity": "50",
+      "acceptance_rate": 87.72,
+      "id_univ": "365"
+    },
+    {
+      "id": "365002",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "24",
+      "capacity": "35",
+      "acceptance_rate": 100,
+      "id_univ": "365"
+    },
+    {
+      "id": "365029",
+      "name": "ILMU HUKUM (IH)",
+      "type": "Sarjana",
+      "interest": "532",
+      "capacity": "100",
+      "acceptance_rate": 18.8,
+      "id_univ": "365"
+    },
+    {
+      "id": "365030",
+      "name": "ILMU KESEJAHTERAAN SOSIAL (IKS)",
+      "type": "Sarjana",
+      "interest": "218",
+      "capacity": "48",
+      "acceptance_rate": 22.02,
+      "id_univ": "365"
+    },
+    {
+      "id": "365024",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "558",
+      "capacity": "80",
+      "acceptance_rate": 14.34,
+      "id_univ": "365"
+    },
+    {
+      "id": "365013",
+      "name": "ILMU PERPUSTAKAAN (IP)",
+      "type": "Sarjana",
+      "interest": "217",
+      "capacity": "80",
+      "acceptance_rate": 36.87,
+      "id_univ": "365"
+    },
+    {
+      "id": "365003",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "45",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "365"
+    },
+    {
+      "id": "365001",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "30",
+      "capacity": "65",
+      "acceptance_rate": 100,
+      "id_univ": "365"
+    },
+    {
+      "id": "365010",
+      "name": "PENDIDIKAN BIOLOGI",
+      "type": "Sarjana",
+      "interest": "89",
+      "capacity": "60",
+      "acceptance_rate": 67.42,
+      "id_univ": "365"
+    },
+    {
+      "id": "365008",
+      "name": "PENDIDIKAN FISIKA",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "45",
+      "acceptance_rate": 100,
+      "id_univ": "365"
+    },
+    {
+      "id": "365009",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "32",
+      "capacity": "45",
+      "acceptance_rate": 100,
+      "id_univ": "365"
+    },
+    {
+      "id": "365007",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "100",
+      "capacity": "60",
+      "acceptance_rate": 60,
+      "id_univ": "365"
+    },
+    {
+      "id": "365022",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "632",
+      "capacity": "95",
+      "acceptance_rate": 15.03,
+      "id_univ": "365"
+    },
+    {
+      "id": "365041",
+      "name": "SAINS BIOMEDIS",
+      "type": "Sarjana",
+      "interest": "71",
+      "capacity": "25",
+      "acceptance_rate": 35.21,
+      "id_univ": "365"
+    },
+    {
+      "id": "365026",
+      "name": "SASTRA INGGRIS (SI)",
+      "type": "Sarjana",
+      "interest": "156",
+      "capacity": "68",
+      "acceptance_rate": 43.59,
+      "id_univ": "365"
+    },
+    {
+      "id": "365023",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "141",
+      "capacity": "60",
+      "acceptance_rate": 42.55,
+      "id_univ": "365"
+    },
+    {
+      "id": "365006",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "236",
+      "capacity": "50",
+      "acceptance_rate": 21.19,
+      "id_univ": "365"
+    },
+    {
+      "id": "365005",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "442",
+      "capacity": "65",
+      "acceptance_rate": 14.71,
+      "id_univ": "365"
+    }
+  ]
+}

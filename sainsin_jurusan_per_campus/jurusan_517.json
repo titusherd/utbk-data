@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "id": "517004",
+      "name": "AGRIBISNIS PERIKANAN DAN KELAUTAN",
+      "type": "Sarjana Terapan",
+      "interest": "27",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "517"
+    },
+    {
+      "id": "517007",
+      "name": "AGROBISNIS",
+      "type": "Diploma Tiga",
+      "interest": "73",
+      "capacity": "33",
+      "acceptance_rate": 45.21,
+      "id_univ": "517"
+    },
+    {
+      "id": "517001",
+      "name": "AGROINDUSTRI PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "61",
+      "capacity": "45",
+      "acceptance_rate": 73.77,
+      "id_univ": "517"
+    },
+    {
+      "id": "517006",
+      "name": "AKUNTANSI KEUANGAN PERUSAHAAN",
+      "type": "Sarjana Terapan",
+      "interest": "155",
+      "capacity": "45",
+      "acceptance_rate": 29.03,
+      "id_univ": "517"
+    },
+    {
+      "id": "517010",
+      "name": "AKUNTANSI SEKTOR PUBLIK",
+      "type": "Sarjana Terapan",
+      "interest": "48",
+      "capacity": "45",
+      "acceptance_rate": 93.75,
+      "id_univ": "517"
+    },
+    {
+      "id": "517005",
+      "name": "MANAJEMEN BISNIS PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "109",
+      "capacity": "45",
+      "acceptance_rate": 41.28,
+      "id_univ": "517"
+    },
+    {
+      "id": "517008",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "143",
+      "capacity": "45",
+      "acceptance_rate": 31.47,
+      "id_univ": "517"
+    },
+    {
+      "id": "517011",
+      "name": "PENGELOLAAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "517"
+    },
+    {
+      "id": "517009",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "39",
+      "capacity": "30",
+      "acceptance_rate": 76.92,
+      "id_univ": "517"
+    },
+    {
+      "id": "517003",
+      "name": "TEKNIK MESIN PERTANIAN",
+      "type": "Sarjana Terapan",
+      "interest": "20",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "517"
+    },
+    {
+      "id": "517002",
+      "name": "TEKNIK MULTIMEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "123",
+      "capacity": "45",
+      "acceptance_rate": 36.59,
+      "id_univ": "517"
+    }
+  ]
+}

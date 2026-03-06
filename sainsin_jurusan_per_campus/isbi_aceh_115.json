@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "id": "115008",
+      "name": "BAHASA ACEH",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "115"
+    },
+    {
+      "id": "115010",
+      "name": "BAHASA MANDARIN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "16",
+      "acceptance_rate": -1,
+      "id_univ": "115"
+    },
+    {
+      "id": "115009",
+      "name": "DESAIN INTERIOR",
+      "type": "Sarjana",
+      "interest": "19",
+      "capacity": "16",
+      "acceptance_rate": 84.21,
+      "id_univ": "115"
+    },
+    {
+      "id": "115006",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "49",
+      "capacity": "32",
+      "acceptance_rate": 65.31,
+      "id_univ": "115"
+    },
+    {
+      "id": "115007",
+      "name": "KAJIAN SASTRA BUDAYA",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "115"
+    },
+    {
+      "id": "115005",
+      "name": "KRIYA SENI",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "115"
+    },
+    {
+      "id": "115011",
+      "name": "SEJARAH",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "16",
+      "acceptance_rate": -1,
+      "id_univ": "115"
+    },
+    {
+      "id": "115001",
+      "name": "SENI KARAWITAN",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "115"
+    },
+    {
+      "id": "115004",
+      "name": "SENI RUPA MURNI",
+      "type": "Sarjana",
+      "interest": "5",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "115"
+    },
+    {
+      "id": "115002",
+      "name": "SENI TARI",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "30",
+      "acceptance_rate": 96.77,
+      "id_univ": "115"
+    },
+    {
+      "id": "115003",
+      "name": "SENI TEATER",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "115"
+    }
+  ]
+}

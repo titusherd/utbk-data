@@ -1,0 +1,130 @@
+{
+  "data": [
+    {
+      "id": "432014",
+      "name": "MANAJEMEN TEKNOLOGI REKAYASA",
+      "type": "Sarjana Terapan",
+      "interest": "237",
+      "capacity": "26",
+      "acceptance_rate": 10.97,
+      "id_univ": "432"
+    },
+    {
+      "id": "432007",
+      "name": "PEMELIHARAAN MESIN",
+      "type": "Diploma Tiga",
+      "interest": "350",
+      "capacity": "21",
+      "acceptance_rate": 6,
+      "id_univ": "432"
+    },
+    {
+      "id": "432005",
+      "name": "REKAYASA PERANCANGAN MEKANIK",
+      "type": "Sarjana Terapan",
+      "interest": "125",
+      "capacity": "20",
+      "acceptance_rate": 16,
+      "id_univ": "432"
+    },
+    {
+      "id": "432008",
+      "name": "TEKNOLOGI MANUFAKTUR",
+      "type": "Diploma Tiga",
+      "interest": "601",
+      "capacity": "21",
+      "acceptance_rate": 3.49,
+      "id_univ": "432"
+    },
+    {
+      "id": "432010",
+      "name": "TEKNOLOGI PEMBUATAN PERKAKAS PRESISI",
+      "type": "Diploma Tiga",
+      "interest": "130",
+      "capacity": "21",
+      "acceptance_rate": 16.15,
+      "id_univ": "432"
+    },
+    {
+      "id": "432012",
+      "name": "TEKNOLOGI PENGECORAN LOGAM",
+      "type": "Diploma Tiga",
+      "interest": "210",
+      "capacity": "29",
+      "acceptance_rate": 13.81,
+      "id_univ": "432"
+    },
+    {
+      "id": "432011",
+      "name": "TEKNOLOGI PERANCANGAN PERKAKAS PRESISI",
+      "type": "Diploma Tiga",
+      "interest": "131",
+      "capacity": "20",
+      "acceptance_rate": 15.27,
+      "id_univ": "432"
+    },
+    {
+      "id": "432015",
+      "name": "TEKNOLOGI REKAYASA INFORMATIKA INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "381",
+      "capacity": "21",
+      "acceptance_rate": 5.51,
+      "id_univ": "432"
+    },
+    {
+      "id": "432001",
+      "name": "TEKNOLOGI REKAYASA MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "339",
+      "capacity": "21",
+      "acceptance_rate": 6.19,
+      "id_univ": "432"
+    },
+    {
+      "id": "432004",
+      "name": "TEKNOLOGI REKAYASA MATERIAL MAJU",
+      "type": "Sarjana Terapan",
+      "interest": "66",
+      "capacity": "20",
+      "acceptance_rate": 30.3,
+      "id_univ": "432"
+    },
+    {
+      "id": "432006",
+      "name": "TEKNOLOGI REKAYASA MEKATRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "289",
+      "capacity": "21",
+      "acceptance_rate": 7.27,
+      "id_univ": "432"
+    },
+    {
+      "id": "432003",
+      "name": "TEKNOLOGI REKAYASA OTOMASI",
+      "type": "Sarjana Terapan",
+      "interest": "177",
+      "capacity": "21",
+      "acceptance_rate": 11.86,
+      "id_univ": "432"
+    },
+    {
+      "id": "432002",
+      "name": "TEKNOLOGI REKAYASA PERANCANGAN MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "167",
+      "capacity": "20",
+      "acceptance_rate": 11.98,
+      "id_univ": "432"
+    },
+    {
+      "id": "432016",
+      "name": "TEKNOLOGI REKAYASA SISTEM AERIAL NIRAWAK",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "432"
+    }
+  ]
+}

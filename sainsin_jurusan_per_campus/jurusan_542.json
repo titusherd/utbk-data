@@ -1,0 +1,229 @@
+{
+  "data": [
+    {
+      "id": "542015",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "126",
+      "capacity": "50",
+      "acceptance_rate": 39.68,
+      "id_univ": "542"
+    },
+    {
+      "id": "542018",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "332",
+      "capacity": "65",
+      "acceptance_rate": 19.58,
+      "id_univ": "542"
+    },
+    {
+      "id": "542022",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "69",
+      "capacity": "45",
+      "acceptance_rate": 65.22,
+      "id_univ": "542"
+    },
+    {
+      "id": "542001",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "19",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "542"
+    },
+    {
+      "id": "542017",
+      "name": "ILMU AKTUARIA",
+      "type": "Sarjana",
+      "interest": "73",
+      "capacity": "45",
+      "acceptance_rate": 61.64,
+      "id_univ": "542"
+    },
+    {
+      "id": "542012",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "362",
+      "capacity": "79",
+      "acceptance_rate": 21.82,
+      "id_univ": "542"
+    },
+    {
+      "id": "542002",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "26",
+      "capacity": "24",
+      "acceptance_rate": 92.31,
+      "id_univ": "542"
+    },
+    {
+      "id": "542008",
+      "name": "PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "224",
+      "capacity": "75",
+      "acceptance_rate": 33.48,
+      "id_univ": "542"
+    },
+    {
+      "id": "542019",
+      "name": "REKAYASA KESELAMATAN",
+      "type": "Sarjana",
+      "interest": "516",
+      "capacity": "50",
+      "acceptance_rate": 9.69,
+      "id_univ": "542"
+    },
+    {
+      "id": "542010",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "289",
+      "capacity": "75",
+      "acceptance_rate": 25.95,
+      "id_univ": "542"
+    },
+    {
+      "id": "542016",
+      "name": "STATISTIKA",
+      "type": "Sarjana",
+      "interest": "49",
+      "capacity": "40",
+      "acceptance_rate": 81.63,
+      "id_univ": "542"
+    },
+    {
+      "id": "542025",
+      "name": "TEKNIK BIOMEDIS",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "542"
+    },
+    {
+      "id": "542004",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "275",
+      "capacity": "75",
+      "acceptance_rate": 27.27,
+      "id_univ": "542"
+    },
+    {
+      "id": "542011",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "446",
+      "capacity": "50",
+      "acceptance_rate": 11.21,
+      "id_univ": "542"
+    },
+    {
+      "id": "542014",
+      "name": "TEKNIK KELAUTAN",
+      "type": "Sarjana",
+      "interest": "121",
+      "capacity": "40",
+      "acceptance_rate": 33.06,
+      "id_univ": "542"
+    },
+    {
+      "id": "542005",
+      "name": "TEKNIK KIMIA",
+      "type": "Sarjana",
+      "interest": "137",
+      "capacity": "70",
+      "acceptance_rate": 51.09,
+      "id_univ": "542"
+    },
+    {
+      "id": "542013",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "317",
+      "capacity": "55",
+      "acceptance_rate": 17.35,
+      "id_univ": "542"
+    },
+    {
+      "id": "542021",
+      "name": "TEKNIK LOGISTIK",
+      "type": "Sarjana",
+      "interest": "115",
+      "capacity": "60",
+      "acceptance_rate": 52.17,
+      "id_univ": "542"
+    },
+    {
+      "id": "542006",
+      "name": "TEKNIK MATERIAL DAN METALURGI",
+      "type": "Sarjana",
+      "interest": "257",
+      "capacity": "65",
+      "acceptance_rate": 25.29,
+      "id_univ": "542"
+    },
+    {
+      "id": "542003",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "430",
+      "capacity": "70",
+      "acceptance_rate": 16.28,
+      "id_univ": "542"
+    },
+    {
+      "id": "542009",
+      "name": "TEKNIK PERKAPALAN",
+      "type": "Sarjana",
+      "interest": "141",
+      "capacity": "50",
+      "acceptance_rate": 35.46,
+      "id_univ": "542"
+    },
+    {
+      "id": "542007",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "307",
+      "capacity": "85",
+      "acceptance_rate": 27.69,
+      "id_univ": "542"
+    },
+    {
+      "id": "542023",
+      "name": "TEKNIK SISTEM PERKAPALAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "542"
+    },
+    {
+      "id": "542024",
+      "name": "TEKNIK TRANSPORTASI LAUT",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "542"
+    },
+    {
+      "id": "542020",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "135",
+      "capacity": "55",
+      "acceptance_rate": 40.74,
+      "id_univ": "542"
+    }
+  ]
+}

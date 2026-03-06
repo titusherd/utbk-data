@@ -1,0 +1,312 @@
+[
+  {
+    "jurusan_id": "341001",
+    "jurusan_name": "AGRIBISNIS",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341002",
+    "jurusan_name": "AGRONOMI DAN HORTIKULTURA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341039",
+    "jurusan_name": "AKTUARIA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341059",
+    "jurusan_name": "AKUNTANSI",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341057",
+    "jurusan_name": "ANALISIS KIMIA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341003",
+    "jurusan_name": "ARSITEKTUR LANSKAP",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341071",
+    "jurusan_name": "BIOINFORMATIKA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341004",
+    "jurusan_name": "BIOKIMIA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341005",
+    "jurusan_name": "BIOLOGI",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341037",
+    "jurusan_name": "BISNIS",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341023",
+    "jurusan_name": "EKONOMI PEMBANGUNAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341006",
+    "jurusan_name": "EKONOMI SUMBERDAYA DAN LINGKUNGAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341044",
+    "jurusan_name": "EKOWISATA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341045",
+    "jurusan_name": "EKOWISATA (KAMPUS SUKABUMI)",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341035",
+    "jurusan_name": "FISIKA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341007",
+    "jurusan_name": "ILMU DAN TEKNOLOGI KELAUTAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341026",
+    "jurusan_name": "ILMU EKONOMI SYARIAH",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341025",
+    "jurusan_name": "ILMU GIZI",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341036",
+    "jurusan_name": "ILMU KELUARGA DAN KONSUMEN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341008",
+    "jurusan_name": "ILMU KOMPUTER",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341072",
+    "jurusan_name": "KECERDASAN BUATAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341063",
+    "jurusan_name": "KEDOKTERAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341009",
+    "jurusan_name": "KEDOKTERAN HEWAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341010",
+    "jurusan_name": "KIMIA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341011",
+    "jurusan_name": "KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341042",
+    "jurusan_name": "KOMUNIKASI DIGITAL DAN MEDIA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341043",
+    "jurusan_name": "KOMUNIKASI DIGITAL DAN MEDIA (KAMPUS SUKABUMI)",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341012",
+    "jurusan_name": "KONSERVASI SUMBERDAYA HUTAN DAN EKOWISATA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341024",
+    "jurusan_name": "MANAJEMEN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341054",
+    "jurusan_name": "MANAJEMEN AGRIBISNIS",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341055",
+    "jurusan_name": "MANAJEMEN AGRIBISNIS (KAMPUS SUKABUMI)",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341013",
+    "jurusan_name": "MANAJEMEN HUTAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341056",
+    "jurusan_name": "MANAJEMEN INDUSTRI",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341049",
+    "jurusan_name": "MANAJEMEN INDUSTRI JASA MAKANAN DAN GIZI",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341027",
+    "jurusan_name": "MANAJEMEN SUMBERDAYA LAHAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341029",
+    "jurusan_name": "MANAJEMEN SUMBERDAYA PERAIRAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341034",
+    "jurusan_name": "MATEMATIKA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341033",
+    "jurusan_name": "METEOROLOGI TERAPAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341019",
+    "jurusan_name": "NUTRISI DAN TEKNOLOGI PAKAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341060",
+    "jurusan_name": "PARAMEDIK VETERINER",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341028",
+    "jurusan_name": "PROTEKSI TANAMAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341064",
+    "jurusan_name": "SAINS BIOMEDIS",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341032",
+    "jurusan_name": "SILVIKULTUR",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341070",
+    "jurusan_name": "SMART AGRICULTURE",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341014",
+    "jurusan_name": "STATISTIKA DAN SAINS DATA",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341048",
+    "jurusan_name": "SUPERVISOR JAMINAN MUTU PANGAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341058",
+    "jurusan_name": "TEKNIK DAN MANAJEMEN LINGKUNGAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341017",
+    "jurusan_name": "TEKNIK INDUSTRI PERTANIAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341015",
+    "jurusan_name": "TEKNIK PERTANIAN DAN BIOSISTEM",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341021",
+    "jurusan_name": "TEKNIK SIPIL DAN LINGKUNGAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341050",
+    "jurusan_name": "TEKNOLOGI DAN MANAJEMEN PEMBENIHAN IKAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341031",
+    "jurusan_name": "TEKNOLOGI DAN MANAJEMEN PERIKANAN TANGKAP",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341061",
+    "jurusan_name": "TEKNOLOGI DAN MANAJEMEN PRODUKSI PERKEBUNAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341052",
+    "jurusan_name": "TEKNOLOGI DAN MANAJEMEN TERNAK",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341016",
+    "jurusan_name": "TEKNOLOGI HASIL HUTAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341030",
+    "jurusan_name": "TEKNOLOGI HASIL PERAIRAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341038",
+    "jurusan_name": "TEKNOLOGI HASIL TERNAK",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341018",
+    "jurusan_name": "TEKNOLOGI PANGAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341062",
+    "jurusan_name": "TEKNOLOGI PRODUKSI DAN PENGEMBANGAN MASYARAKAT PERTANIAN",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341020",
+    "jurusan_name": "TEKNOLOGI PRODUKSI TERNAK",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341047",
+    "jurusan_name": "TEKNOLOGI REKAYASA KOMPUTER",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "jurusan_id": "341046",
+    "jurusan_name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+]

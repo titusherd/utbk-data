@@ -1,0 +1,904 @@
+{
+  "data": [
+    {
+      "id": "712028",
+      "name": "ADMINISTRASI KESEHATAN",
+      "type": "Sarjana",
+      "interest": "1150",
+      "capacity": "141",
+      "acceptance_rate": 12.26,
+      "id_univ": "712"
+    },
+    {
+      "id": "712062",
+      "name": "ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "612",
+      "capacity": "64",
+      "acceptance_rate": 10.46,
+      "id_univ": "712"
+    },
+    {
+      "id": "712041",
+      "name": "ADMINISTRASI PENDIDIKAN",
+      "type": "Sarjana",
+      "interest": "230",
+      "capacity": "74",
+      "acceptance_rate": 32.17,
+      "id_univ": "712"
+    },
+    {
+      "id": "712066",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "831",
+      "capacity": "96",
+      "acceptance_rate": 11.55,
+      "id_univ": "712"
+    },
+    {
+      "id": "712082",
+      "name": "AKUNTANSI",
+      "type": "Sarjana Terapan",
+      "interest": "1710",
+      "capacity": "60",
+      "acceptance_rate": 3.51,
+      "id_univ": "712"
+    },
+    {
+      "id": "712098",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "41",
+      "capacity": "19",
+      "acceptance_rate": 46.34,
+      "id_univ": "712"
+    },
+    {
+      "id": "712030",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "264",
+      "capacity": "43",
+      "acceptance_rate": 16.29,
+      "id_univ": "712"
+    },
+    {
+      "id": "712083",
+      "name": "BAHASA INGGRIS",
+      "type": "Sarjana Terapan",
+      "interest": "718",
+      "capacity": "47",
+      "acceptance_rate": 6.55,
+      "id_univ": "712"
+    },
+    {
+      "id": "712043",
+      "name": "BIMBINGAN DAN KONSELING",
+      "type": "Sarjana",
+      "interest": "1365",
+      "capacity": "80",
+      "acceptance_rate": 5.86,
+      "id_univ": "712"
+    },
+    {
+      "id": "712008",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "106",
+      "capacity": "32",
+      "acceptance_rate": 30.19,
+      "id_univ": "712"
+    },
+    {
+      "id": "712096",
+      "name": "BIOTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "101",
+      "capacity": "28",
+      "acceptance_rate": 27.72,
+      "id_univ": "712"
+    },
+    {
+      "id": "712080",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "462",
+      "capacity": "67",
+      "acceptance_rate": 14.5,
+      "id_univ": "712"
+    },
+    {
+      "id": "712019",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "150",
+      "capacity": "95",
+      "acceptance_rate": 63.33,
+      "id_univ": "712"
+    },
+    {
+      "id": "712065",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "229",
+      "capacity": "75",
+      "acceptance_rate": 32.75,
+      "id_univ": "712"
+    },
+    {
+      "id": "712006",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "35",
+      "capacity": "27",
+      "acceptance_rate": 77.14,
+      "id_univ": "712"
+    },
+    {
+      "id": "712036",
+      "name": "FISIOTERAPI",
+      "type": "Sarjana",
+      "interest": "478",
+      "capacity": "77",
+      "acceptance_rate": 16.11,
+      "id_univ": "712"
+    },
+    {
+      "id": "712009",
+      "name": "GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "91",
+      "capacity": "32",
+      "acceptance_rate": 35.16,
+      "id_univ": "712"
+    },
+    {
+      "id": "712029",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "1023",
+      "capacity": "141",
+      "acceptance_rate": 13.78,
+      "id_univ": "712"
+    },
+    {
+      "id": "712093",
+      "name": "HUKUM BISNIS",
+      "type": "Sarjana",
+      "interest": "365",
+      "capacity": "48",
+      "acceptance_rate": 13.15,
+      "id_univ": "712"
+    },
+    {
+      "id": "712077",
+      "name": "ILMU ADMINISTRASI BISNIS",
+      "type": "Sarjana",
+      "interest": "663",
+      "capacity": "48",
+      "acceptance_rate": 7.24,
+      "id_univ": "712"
+    },
+    {
+      "id": "712015",
+      "name": "ILMU KEOLAHRAGAAN",
+      "type": "Sarjana",
+      "interest": "179",
+      "capacity": "55",
+      "acceptance_rate": 30.73,
+      "id_univ": "712"
+    },
+    {
+      "id": "712100",
+      "name": "KEDOKTERAN",
+      "type": "Sarjana",
+      "interest": "590",
+      "capacity": "25",
+      "acceptance_rate": 4.24,
+      "id_univ": "712"
+    },
+    {
+      "id": "712079",
+      "name": "KEWIRAUSAHAAN",
+      "type": "Sarjana",
+      "interest": "235",
+      "capacity": "100",
+      "acceptance_rate": 42.55,
+      "id_univ": "712"
+    },
+    {
+      "id": "712007",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "99",
+      "capacity": "27",
+      "acceptance_rate": 27.27,
+      "id_univ": "712"
+    },
+    {
+      "id": "712054",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "1503",
+      "capacity": "149",
+      "acceptance_rate": 9.91,
+      "id_univ": "712"
+    },
+    {
+      "id": "712005",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "93",
+      "capacity": "32",
+      "acceptance_rate": 34.41,
+      "id_univ": "712"
+    },
+    {
+      "id": "712031",
+      "name": "MESIN OTOMOTIF",
+      "type": "Sarjana Terapan",
+      "interest": "238",
+      "capacity": "28",
+      "acceptance_rate": 11.76,
+      "id_univ": "712"
+    },
+    {
+      "id": "712069",
+      "name": "P. GURU SEK DASAR BILINGUAL (KAMP MAKASSAR)",
+      "type": "Sarjana",
+      "interest": "199",
+      "capacity": "54",
+      "acceptance_rate": 27.14,
+      "id_univ": "712"
+    },
+    {
+      "id": "712071",
+      "name": "PEND. ADMINISTRASI PERKANTORAN",
+      "type": "Sarjana",
+      "interest": "383",
+      "capacity": "48",
+      "acceptance_rate": 12.53,
+      "id_univ": "712"
+    },
+    {
+      "id": "712073",
+      "name": "PEND. AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "105",
+      "capacity": "60",
+      "acceptance_rate": 57.14,
+      "id_univ": "712"
+    },
+    {
+      "id": "712020",
+      "name": "PEND. BIOLOGI KLS INTERNASIONAL (BILINGUAL)",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "15",
+      "acceptance_rate": 45.45,
+      "id_univ": "712"
+    },
+    {
+      "id": "712021",
+      "name": "PEND. FISIKA KLS INTERNASIONAL (BILINGUAL)",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "712"
+    },
+    {
+      "id": "712064",
+      "name": "PEND. GEOGRAFI KLS INTERNAS. (BILINGUAL)",
+      "type": "Sarjana",
+      "interest": "28",
+      "capacity": "15",
+      "acceptance_rate": 53.57,
+      "id_univ": "712"
+    },
+    {
+      "id": "712057",
+      "name": "PEND. GURU SEK. DASAR (KAMPUS MAKASSAR)",
+      "type": "Sarjana",
+      "interest": "1569",
+      "capacity": "156",
+      "acceptance_rate": 9.94,
+      "id_univ": "712"
+    },
+    {
+      "id": "712060",
+      "name": "PEND. GURU SEK. DASAR (KAMPUS PARE-PARE)",
+      "type": "Sarjana",
+      "interest": "225",
+      "capacity": "78",
+      "acceptance_rate": 34.67,
+      "id_univ": "712"
+    },
+    {
+      "id": "712059",
+      "name": "PEND. GURU SEKOLAH DASAR (KAMPUS BONE)",
+      "type": "Sarjana",
+      "interest": "221",
+      "capacity": "98",
+      "acceptance_rate": 44.34,
+      "id_univ": "712"
+    },
+    {
+      "id": "712017",
+      "name": "PEND. KIMIA KLS INTERNASIONAL (BILINGUAL)",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "712"
+    },
+    {
+      "id": "712018",
+      "name": "PEND. MATEMATIKA KLS INTERNAS. (BILINGUAL)",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "15",
+      "acceptance_rate": 45.45,
+      "id_univ": "712"
+    },
+    {
+      "id": "712011",
+      "name": "PEND. TEKNIK ELEKTRONIKA",
+      "type": "Sarjana",
+      "interest": "69",
+      "capacity": "28",
+      "acceptance_rate": 40.58,
+      "id_univ": "712"
+    },
+    {
+      "id": "712013",
+      "name": "PEND. TEKNIK OTOMOTIF",
+      "type": "Sarjana",
+      "interest": "111",
+      "capacity": "43",
+      "acceptance_rate": 38.74,
+      "id_univ": "712"
+    },
+    {
+      "id": "712052",
+      "name": "PENDIDIKAAN SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "195",
+      "capacity": "35",
+      "acceptance_rate": 17.95,
+      "id_univ": "712"
+    },
+    {
+      "id": "712074",
+      "name": "PENDIDIKAN ANTROPOLOGI",
+      "type": "Sarjana",
+      "interest": "75",
+      "capacity": "35",
+      "acceptance_rate": 46.67,
+      "id_univ": "712"
+    },
+    {
+      "id": "712076",
+      "name": "PENDIDIKAN BAHASA ARAB",
+      "type": "Sarjana",
+      "interest": "213",
+      "capacity": "63",
+      "acceptance_rate": 29.58,
+      "id_univ": "712"
+    },
+    {
+      "id": "712103",
+      "name": "PENDIDIKAN BAHASA BUGIS",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "15",
+      "acceptance_rate": -1,
+      "id_univ": "712"
+    },
+    {
+      "id": "712075",
+      "name": "PENDIDIKAN BAHASA DAN SASTRA DAERAH",
+      "type": "Sarjana",
+      "interest": "87",
+      "capacity": "50",
+      "acceptance_rate": 57.47,
+      "id_univ": "712"
+    },
+    {
+      "id": "712046",
+      "name": "PENDIDIKAN BAHASA DAN SASTRA INDONESIA",
+      "type": "Sarjana",
+      "interest": "558",
+      "capacity": "110",
+      "acceptance_rate": 19.71,
+      "id_univ": "712"
+    },
+    {
+      "id": "712047",
+      "name": "PENDIDIKAN BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "504",
+      "capacity": "125",
+      "acceptance_rate": 24.8,
+      "id_univ": "712"
+    },
+    {
+      "id": "712050",
+      "name": "PENDIDIKAN BAHASA JERMAN",
+      "type": "Sarjana",
+      "interest": "30",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "712"
+    },
+    {
+      "id": "712104",
+      "name": "PENDIDIKAN BAHASA MAKASSAR",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "29",
+      "acceptance_rate": -1,
+      "id_univ": "712"
+    },
+    {
+      "id": "712078",
+      "name": "PENDIDIKAN BAHASA MANDARIN",
+      "type": "Sarjana",
+      "interest": "104",
+      "capacity": "34",
+      "acceptance_rate": 32.69,
+      "id_univ": "712"
+    },
+    {
+      "id": "712004",
+      "name": "PENDIDIKAN BIOLOGI",
+      "type": "Sarjana",
+      "interest": "268",
+      "capacity": "52",
+      "acceptance_rate": 19.4,
+      "id_univ": "712"
+    },
+    {
+      "id": "712063",
+      "name": "PENDIDIKAN EKONOMI",
+      "type": "Sarjana",
+      "interest": "242",
+      "capacity": "93",
+      "acceptance_rate": 38.43,
+      "id_univ": "712"
+    },
+    {
+      "id": "712002",
+      "name": "PENDIDIKAN FISIKA",
+      "type": "Sarjana",
+      "interest": "87",
+      "capacity": "32",
+      "acceptance_rate": 36.78,
+      "id_univ": "712"
+    },
+    {
+      "id": "712037",
+      "name": "PENDIDIKAN GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "174",
+      "capacity": "41",
+      "acceptance_rate": 23.56,
+      "id_univ": "712"
+    },
+    {
+      "id": "712058",
+      "name": "PENDIDIKAN GURU PAUD",
+      "type": "Sarjana",
+      "interest": "241",
+      "capacity": "74",
+      "acceptance_rate": 30.71,
+      "id_univ": "712"
+    },
+    {
+      "id": "712023",
+      "name": "PENDIDIKAN IPA",
+      "type": "Sarjana",
+      "interest": "129",
+      "capacity": "32",
+      "acceptance_rate": 24.81,
+      "id_univ": "712"
+    },
+    {
+      "id": "712024",
+      "name": "PENDIDIKAN IPA KLS INTERNASIONAL (BILINGUAL)",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "712"
+    },
+    {
+      "id": "712061",
+      "name": "PENDIDIKAN IPS",
+      "type": "Sarjana",
+      "interest": "122",
+      "capacity": "35",
+      "acceptance_rate": 28.69,
+      "id_univ": "712"
+    },
+    {
+      "id": "712039",
+      "name": "PENDIDIKAN JASMANI, KESEHATAN & REKREASI",
+      "type": "Sarjana",
+      "interest": "839",
+      "capacity": "251",
+      "acceptance_rate": 29.92,
+      "id_univ": "712"
+    },
+    {
+      "id": "712040",
+      "name": "PENDIDIKAN KEPELATIHAN OLAHRAGA",
+      "type": "Sarjana",
+      "interest": "439",
+      "capacity": "76",
+      "acceptance_rate": 17.31,
+      "id_univ": "712"
+    },
+    {
+      "id": "712038",
+      "name": "PENDIDIKAN KESEJAHTERAAN KELUARGA",
+      "type": "Sarjana",
+      "interest": "216",
+      "capacity": "15",
+      "acceptance_rate": 6.94,
+      "id_univ": "712"
+    },
+    {
+      "id": "712003",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "107",
+      "capacity": "32",
+      "acceptance_rate": 29.91,
+      "id_univ": "712"
+    },
+    {
+      "id": "712045",
+      "name": "PENDIDIKAN LUAR BIASA",
+      "type": "Sarjana",
+      "interest": "81",
+      "capacity": "59",
+      "acceptance_rate": 72.84,
+      "id_univ": "712"
+    },
+    {
+      "id": "712044",
+      "name": "PENDIDIKAN LUAR SEKOLAH",
+      "type": "Sarjana",
+      "interest": "34",
+      "capacity": "39",
+      "acceptance_rate": 100,
+      "id_univ": "712"
+    },
+    {
+      "id": "712001",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "304",
+      "capacity": "52",
+      "acceptance_rate": 17.11,
+      "id_univ": "712"
+    },
+    {
+      "id": "712051",
+      "name": "PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN",
+      "type": "Sarjana",
+      "interest": "288",
+      "capacity": "35",
+      "acceptance_rate": 12.15,
+      "id_univ": "712"
+    },
+    {
+      "id": "712053",
+      "name": "PENDIDIKAN SEJARAH",
+      "type": "Sarjana",
+      "interest": "246",
+      "capacity": "35",
+      "acceptance_rate": 14.23,
+      "id_univ": "712"
+    },
+    {
+      "id": "712067",
+      "name": "PENDIDIKAN SENI DRAMA,  TARI, DAN MUSIK",
+      "type": "Sarjana",
+      "interest": "153",
+      "capacity": "76",
+      "acceptance_rate": 49.67,
+      "id_univ": "712"
+    },
+    {
+      "id": "712068",
+      "name": "PENDIDIKAN SENI RUPA",
+      "type": "Sarjana",
+      "interest": "65",
+      "capacity": "38",
+      "acceptance_rate": 58.46,
+      "id_univ": "712"
+    },
+    {
+      "id": "712014",
+      "name": "PENDIDIKAN TEKNIK BANGUNAN",
+      "type": "Sarjana",
+      "interest": "58",
+      "capacity": "28",
+      "acceptance_rate": 48.28,
+      "id_univ": "712"
+    },
+    {
+      "id": "712010",
+      "name": "PENDIDIKAN TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "100",
+      "capacity": "45",
+      "acceptance_rate": 45,
+      "id_univ": "712"
+    },
+    {
+      "id": "712016",
+      "name": "PENDIDIKAN TEKNIK INFORMATIKA & KOMPUTER",
+      "type": "Sarjana",
+      "interest": "1067",
+      "capacity": "76",
+      "acceptance_rate": 7.12,
+      "id_univ": "712"
+    },
+    {
+      "id": "712012",
+      "name": "PENDIDIKAN TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "134",
+      "capacity": "28",
+      "acceptance_rate": 20.9,
+      "id_univ": "712"
+    },
+    {
+      "id": "712022",
+      "name": "PENDIDIKAN TEKNOLOGI PERTANIAN",
+      "type": "Sarjana",
+      "interest": "140",
+      "capacity": "30",
+      "acceptance_rate": 21.43,
+      "id_univ": "712"
+    },
+    {
+      "id": "712108",
+      "name": "PENDIDIKAN VOKASIONAL DESAIN FASHION",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "28",
+      "acceptance_rate": -1,
+      "id_univ": "712"
+    },
+    {
+      "id": "712026",
+      "name": "PENDIDIKAN VOKASIONAL MEKATRONIKA",
+      "type": "Sarjana",
+      "interest": "40",
+      "capacity": "28",
+      "acceptance_rate": 70,
+      "id_univ": "712"
+    },
+    {
+      "id": "712109",
+      "name": "PENDIDIKAN VOKASIONAL SENI KULINER",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "14",
+      "acceptance_rate": -1,
+      "id_univ": "712"
+    },
+    {
+      "id": "712102",
+      "name": "PROMOSI KESEHATAN",
+      "type": "Sarjana Terapan",
+      "interest": "646",
+      "capacity": "53",
+      "acceptance_rate": 8.2,
+      "id_univ": "712"
+    },
+    {
+      "id": "712056",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "1283",
+      "capacity": "149",
+      "acceptance_rate": 11.61,
+      "id_univ": "712"
+    },
+    {
+      "id": "712094",
+      "name": "REKAYASA ELEKTRO",
+      "type": "Sarjana",
+      "interest": "37",
+      "capacity": "28",
+      "acceptance_rate": 75.68,
+      "id_univ": "712"
+    },
+    {
+      "id": "712106",
+      "name": "REKAYASA INDUSTRI",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "15",
+      "acceptance_rate": -1,
+      "id_univ": "712"
+    },
+    {
+      "id": "712099",
+      "name": "SAINS AKTUARIA",
+      "type": "Sarjana",
+      "interest": "76",
+      "capacity": "30",
+      "acceptance_rate": 39.47,
+      "id_univ": "712"
+    },
+    {
+      "id": "712097",
+      "name": "SAINS INFORMASI GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "43",
+      "capacity": "28",
+      "acceptance_rate": 65.12,
+      "id_univ": "712"
+    },
+    {
+      "id": "712101",
+      "name": "SAINS LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "23",
+      "capacity": "15",
+      "acceptance_rate": 65.22,
+      "id_univ": "712"
+    },
+    {
+      "id": "712107",
+      "name": "SAINS PERIKANAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "24",
+      "acceptance_rate": -1,
+      "id_univ": "712"
+    },
+    {
+      "id": "712105",
+      "name": "SASTRA ARAB",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "15",
+      "acceptance_rate": -1,
+      "id_univ": "712"
+    },
+    {
+      "id": "712048",
+      "name": "SASTRA INDONESIA",
+      "type": "Sarjana",
+      "interest": "118",
+      "capacity": "63",
+      "acceptance_rate": 53.39,
+      "id_univ": "712"
+    },
+    {
+      "id": "712049",
+      "name": "SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "307",
+      "capacity": "78",
+      "acceptance_rate": 25.41,
+      "id_univ": "712"
+    },
+    {
+      "id": "712070",
+      "name": "SENI TARI",
+      "type": "Sarjana",
+      "interest": "47",
+      "capacity": "19",
+      "acceptance_rate": 40.43,
+      "id_univ": "712"
+    },
+    {
+      "id": "712055",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "135",
+      "capacity": "35",
+      "acceptance_rate": 25.93,
+      "id_univ": "712"
+    },
+    {
+      "id": "712025",
+      "name": "STATISTIKA",
+      "type": "Sarjana",
+      "interest": "174",
+      "capacity": "60",
+      "acceptance_rate": 34.48,
+      "id_univ": "712"
+    },
+    {
+      "id": "712081",
+      "name": "TATA BOGA",
+      "type": "Sarjana Terapan",
+      "interest": "549",
+      "capacity": "43",
+      "acceptance_rate": 7.83,
+      "id_univ": "712"
+    },
+    {
+      "id": "712092",
+      "name": "TATA BUSANA",
+      "type": "Diploma Tiga",
+      "interest": "1124",
+      "capacity": "28",
+      "acceptance_rate": 2.49,
+      "id_univ": "712"
+    },
+    {
+      "id": "712034",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana Terapan",
+      "interest": "626",
+      "capacity": "60",
+      "acceptance_rate": 9.58,
+      "id_univ": "712"
+    },
+    {
+      "id": "712032",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "153",
+      "capacity": "28",
+      "acceptance_rate": 18.3,
+      "id_univ": "712"
+    },
+    {
+      "id": "712027",
+      "name": "TEKNIK KOMPUTER",
+      "type": "Sarjana",
+      "interest": "861",
+      "capacity": "60",
+      "acceptance_rate": 6.97,
+      "id_univ": "712"
+    },
+    {
+      "id": "712033",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana Terapan",
+      "interest": "465",
+      "capacity": "45",
+      "acceptance_rate": 9.68,
+      "id_univ": "712"
+    },
+    {
+      "id": "712035",
+      "name": "TEKNIK SIPIL BANGUNAN GEDUNG",
+      "type": "Sarjana Terapan",
+      "interest": "769",
+      "capacity": "76",
+      "acceptance_rate": 9.88,
+      "id_univ": "712"
+    },
+    {
+      "id": "712095",
+      "name": "TEKNOLOGI INDUSTRI PERTANIAN",
+      "type": "Sarjana",
+      "interest": "214",
+      "capacity": "30",
+      "acceptance_rate": 14.02,
+      "id_univ": "712"
+    },
+    {
+      "id": "712042",
+      "name": "TEKNOLOGI PENDIDIKAN",
+      "type": "Sarjana",
+      "interest": "105",
+      "capacity": "54",
+      "acceptance_rate": 51.43,
+      "id_univ": "712"
+    }
+  ]
+}

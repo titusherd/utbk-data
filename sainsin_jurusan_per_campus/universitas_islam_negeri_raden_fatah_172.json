@@ -1,0 +1,85 @@
+{
+  "data": [
+    {
+      "id": "172005",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "60",
+      "acceptance_rate": 100,
+      "id_univ": "172"
+    },
+    {
+      "id": "172029",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "270",
+      "capacity": "135",
+      "acceptance_rate": 50,
+      "id_univ": "172"
+    },
+    {
+      "id": "172028",
+      "name": "ILMU PERPUSTAKAAN",
+      "type": "Sarjana",
+      "interest": "72",
+      "capacity": "105",
+      "acceptance_rate": 100,
+      "id_univ": "172"
+    },
+    {
+      "id": "172027",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "65",
+      "capacity": "105",
+      "acceptance_rate": 100,
+      "id_univ": "172"
+    },
+    {
+      "id": "172004",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "45",
+      "acceptance_rate": 100,
+      "id_univ": "172"
+    },
+    {
+      "id": "172002",
+      "name": "PENDIDIKAN BIOLOGI",
+      "type": "Sarjana",
+      "interest": "90",
+      "capacity": "90",
+      "acceptance_rate": 100,
+      "id_univ": "172"
+    },
+    {
+      "id": "172006",
+      "name": "PENDIDIKAN FISIKA",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "90",
+      "acceptance_rate": 100,
+      "id_univ": "172"
+    },
+    {
+      "id": "172007",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "90",
+      "acceptance_rate": 100,
+      "id_univ": "172"
+    },
+    {
+      "id": "172001",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "61",
+      "capacity": "60",
+      "acceptance_rate": 98.36,
+      "id_univ": "172"
+    }
+  ]
+}

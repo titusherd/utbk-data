@@ -1,0 +1,130 @@
+{
+  "data": [
+    {
+      "id": "242011",
+      "name": "AGRIBISNIS",
+      "type": "Diploma Tiga",
+      "interest": "192",
+      "capacity": "30",
+      "acceptance_rate": 15.63,
+      "id_univ": "242"
+    },
+    {
+      "id": "242016",
+      "name": "BUDI DAYA TANAMAN HORTIKULTURA",
+      "type": "Diploma Tiga",
+      "interest": "82",
+      "capacity": "30",
+      "acceptance_rate": 36.59,
+      "id_univ": "242"
+    },
+    {
+      "id": "242015",
+      "name": "PARAMEDIK VETERINER",
+      "type": "Diploma Tiga",
+      "interest": "84",
+      "capacity": "30",
+      "acceptance_rate": 35.71,
+      "id_univ": "242"
+    },
+    {
+      "id": "242001",
+      "name": "PENGELOLAAN AGRIBISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "134",
+      "capacity": "30",
+      "acceptance_rate": 22.39,
+      "id_univ": "242"
+    },
+    {
+      "id": "242002",
+      "name": "PENGELOLAAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "155",
+      "capacity": "30",
+      "acceptance_rate": 19.35,
+      "id_univ": "242"
+    },
+    {
+      "id": "242013",
+      "name": "TATA AIR PERTANIAN",
+      "type": "Diploma Tiga",
+      "interest": "20",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "242"
+    },
+    {
+      "id": "242003",
+      "name": "TEKNOLOGI BENIH",
+      "type": "Sarjana Terapan",
+      "interest": "36",
+      "capacity": "30",
+      "acceptance_rate": 83.33,
+      "id_univ": "242"
+    },
+    {
+      "id": "242008",
+      "name": "TEKNOLOGI MEKANISASI PERTANIAN",
+      "type": "Diploma Tiga",
+      "interest": "53",
+      "capacity": "30",
+      "acceptance_rate": 56.6,
+      "id_univ": "242"
+    },
+    {
+      "id": "242010",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Diploma Tiga",
+      "interest": "104",
+      "capacity": "30",
+      "acceptance_rate": 28.85,
+      "id_univ": "242"
+    },
+    {
+      "id": "242007",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "58",
+      "capacity": "30",
+      "acceptance_rate": 51.72,
+      "id_univ": "242"
+    },
+    {
+      "id": "242017",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "73",
+      "capacity": "30",
+      "acceptance_rate": 41.1,
+      "id_univ": "242"
+    },
+    {
+      "id": "242006",
+      "name": "TEKNOLOGI PRODUKSI TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "71",
+      "capacity": "46",
+      "acceptance_rate": 64.79,
+      "id_univ": "242"
+    },
+    {
+      "id": "242005",
+      "name": "TEKNOLOGI REKAYASA KOMPUTER",
+      "type": "Sarjana Terapan",
+      "interest": "67",
+      "capacity": "30",
+      "acceptance_rate": 44.78,
+      "id_univ": "242"
+    },
+    {
+      "id": "242004",
+      "name": "TEKNOLOGI REKAYASA PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "43",
+      "capacity": "30",
+      "acceptance_rate": 69.77,
+      "id_univ": "242"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "data": [
+    {
+      "id": "516008",
+      "name": "AGROINDUSTRI",
+      "type": "Diploma Tiga",
+      "interest": "28",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "516"
+    },
+    {
+      "id": "516009",
+      "name": "MANAJEMEN AGRIBISNIS",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "516"
+    },
+    {
+      "id": "516004",
+      "name": "PEMELIHARAAN MESIN",
+      "type": "Diploma Tiga",
+      "interest": "16",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "516"
+    },
+    {
+      "id": "516003",
+      "name": "TEKNOLOGI HASIL PERKEBUNAN",
+      "type": "Diploma Tiga",
+      "interest": "34",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "516"
+    },
+    {
+      "id": "516007",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Diploma Tiga",
+      "interest": "98",
+      "capacity": "40",
+      "acceptance_rate": 40.82,
+      "id_univ": "516"
+    },
+    {
+      "id": "516005",
+      "name": "TEKNOLOGI LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "29",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "516"
+    },
+    {
+      "id": "516006",
+      "name": "TEKNOLOGI PERTAMBANGAN",
+      "type": "Diploma Tiga",
+      "interest": "65",
+      "capacity": "40",
+      "acceptance_rate": 61.54,
+      "id_univ": "516"
+    },
+    {
+      "id": "516001",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "44",
+      "capacity": "40",
+      "acceptance_rate": 90.91,
+      "id_univ": "516"
+    },
+    {
+      "id": "516002",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "48",
+      "capacity": "40",
+      "acceptance_rate": 83.33,
+      "id_univ": "516"
+    }
+  ]
+}

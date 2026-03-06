@@ -1,0 +1,202 @@
+{
+  "data": [
+    {
+      "id": "363010",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "1083",
+      "capacity": "133",
+      "acceptance_rate": 12.28,
+      "id_univ": "363"
+    },
+    {
+      "id": "363009",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "1065",
+      "capacity": "173",
+      "acceptance_rate": 16.24,
+      "id_univ": "363"
+    },
+    {
+      "id": "363016",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "2005",
+      "capacity": "216",
+      "acceptance_rate": 10.77,
+      "id_univ": "363"
+    },
+    {
+      "id": "363017",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "1191",
+      "capacity": "192",
+      "acceptance_rate": 16.12,
+      "id_univ": "363"
+    },
+    {
+      "id": "363021",
+      "name": "HUBUNGAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "1241",
+      "capacity": "111",
+      "acceptance_rate": 8.94,
+      "id_univ": "363"
+    },
+    {
+      "id": "363019",
+      "name": "ILMU ADMINISTRASI BISNIS",
+      "type": "Sarjana",
+      "interest": "1641",
+      "capacity": "138",
+      "acceptance_rate": 8.41,
+      "id_univ": "363"
+    },
+    {
+      "id": "363018",
+      "name": "ILMU HUBUNGAN INTERNASIONAL",
+      "type": "Sarjana",
+      "interest": "868",
+      "capacity": "137",
+      "acceptance_rate": 15.78,
+      "id_univ": "363"
+    },
+    {
+      "id": "363020",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "1928",
+      "capacity": "139",
+      "acceptance_rate": 7.21,
+      "id_univ": "363"
+    },
+    {
+      "id": "363012",
+      "name": "ILMU TANAH",
+      "type": "Sarjana",
+      "interest": "595",
+      "capacity": "86",
+      "acceptance_rate": 14.45,
+      "id_univ": "363"
+    },
+    {
+      "id": "363015",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "2832",
+      "capacity": "354",
+      "acceptance_rate": 12.5,
+      "id_univ": "363"
+    },
+    {
+      "id": "363011",
+      "name": "METALURGI",
+      "type": "Sarjana",
+      "interest": "1334",
+      "capacity": "68",
+      "acceptance_rate": 5.1,
+      "id_univ": "363"
+    },
+    {
+      "id": "363013",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "1140",
+      "capacity": "101",
+      "acceptance_rate": 8.86,
+      "id_univ": "363"
+    },
+    {
+      "id": "363005",
+      "name": "TEKNIK GEOFISIKA",
+      "type": "Sarjana",
+      "interest": "784",
+      "capacity": "66",
+      "acceptance_rate": 8.42,
+      "id_univ": "363"
+    },
+    {
+      "id": "363001",
+      "name": "TEKNIK GEOLOGI",
+      "type": "Sarjana",
+      "interest": "2777",
+      "capacity": "161",
+      "acceptance_rate": 5.8,
+      "id_univ": "363"
+    },
+    {
+      "id": "363014",
+      "name": "TEKNIK GEOMATIKA",
+      "type": "Sarjana",
+      "interest": "457",
+      "capacity": "62",
+      "acceptance_rate": 13.57,
+      "id_univ": "363"
+    },
+    {
+      "id": "363007",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "2377",
+      "capacity": "139",
+      "acceptance_rate": 5.85,
+      "id_univ": "363"
+    },
+    {
+      "id": "363008",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "1589",
+      "capacity": "130",
+      "acceptance_rate": 8.18,
+      "id_univ": "363"
+    },
+    {
+      "id": "363006",
+      "name": "TEKNIK KIMIA",
+      "type": "Sarjana",
+      "interest": "1087",
+      "capacity": "137",
+      "acceptance_rate": 12.6,
+      "id_univ": "363"
+    },
+    {
+      "id": "363022",
+      "name": "TEKNIK KIMIA",
+      "type": "Diploma Tiga",
+      "interest": "2615",
+      "capacity": "60",
+      "acceptance_rate": 2.29,
+      "id_univ": "363"
+    },
+    {
+      "id": "363004",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "1619",
+      "capacity": "99",
+      "acceptance_rate": 6.11,
+      "id_univ": "363"
+    },
+    {
+      "id": "363003",
+      "name": "TEKNIK PERMINYAKAN",
+      "type": "Sarjana",
+      "interest": "2734",
+      "capacity": "106",
+      "acceptance_rate": 3.88,
+      "id_univ": "363"
+    },
+    {
+      "id": "363002",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Sarjana",
+      "interest": "4322",
+      "capacity": "129",
+      "acceptance_rate": 2.98,
+      "id_univ": "363"
+    }
+  ]
+}

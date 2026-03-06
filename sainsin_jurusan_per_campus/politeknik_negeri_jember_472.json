@@ -1,0 +1,328 @@
+{
+  "data": [
+    {
+      "id": "472020",
+      "name": "AKUNTANSI SEKTOR PUBLIK",
+      "type": "Sarjana Terapan",
+      "interest": "282",
+      "capacity": "60",
+      "acceptance_rate": 21.28,
+      "id_univ": "472"
+    },
+    {
+      "id": "472027",
+      "name": "BAHASA INGGRIS",
+      "type": "Diploma Tiga",
+      "interest": "215",
+      "capacity": "36",
+      "acceptance_rate": 16.74,
+      "id_univ": "472"
+    },
+    {
+      "id": "472019",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "222",
+      "capacity": "48",
+      "acceptance_rate": 21.62,
+      "id_univ": "472"
+    },
+    {
+      "id": "472010",
+      "name": "BUDIDAYA TANAMAN PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "97",
+      "capacity": "36",
+      "acceptance_rate": 37.11,
+      "id_univ": "472"
+    },
+    {
+      "id": "472022",
+      "name": "DESTINASI PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "181",
+      "capacity": "48",
+      "acceptance_rate": 26.52,
+      "id_univ": "472"
+    },
+    {
+      "id": "472001",
+      "name": "GIZI KLINIK",
+      "type": "Sarjana Terapan",
+      "interest": "811",
+      "capacity": "60",
+      "acceptance_rate": 7.4,
+      "id_univ": "472"
+    },
+    {
+      "id": "472031",
+      "name": "KETEKNIKAN PERTANIAN",
+      "type": "Diploma Tiga",
+      "interest": "176",
+      "capacity": "36",
+      "acceptance_rate": 20.45,
+      "id_univ": "472"
+    },
+    {
+      "id": "472005",
+      "name": "MANAGEMEN BISNIS UNGGAS",
+      "type": "Sarjana Terapan",
+      "interest": "50",
+      "capacity": "48",
+      "acceptance_rate": 96,
+      "id_univ": "472"
+    },
+    {
+      "id": "472023",
+      "name": "MANAJEMEN AGRIBISNIS",
+      "type": "Diploma Tiga",
+      "interest": "464",
+      "capacity": "48",
+      "acceptance_rate": 10.34,
+      "id_univ": "472"
+    },
+    {
+      "id": "472030",
+      "name": "MANAJEMEN AGRIBISNIS (KAMPUS KAB. NGANJUK)",
+      "type": "Diploma Tiga",
+      "interest": "60",
+      "capacity": "24",
+      "acceptance_rate": 40,
+      "id_univ": "472"
+    },
+    {
+      "id": "472002",
+      "name": "MANAJEMEN AGROINDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "220",
+      "capacity": "72",
+      "acceptance_rate": 32.73,
+      "id_univ": "472"
+    },
+    {
+      "id": "472008",
+      "name": "MANAJEMEN INFORMASI KESEHATAN",
+      "type": "Sarjana Terapan",
+      "interest": "598",
+      "capacity": "72",
+      "acceptance_rate": 12.04,
+      "id_univ": "472"
+    },
+    {
+      "id": "472029",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "380",
+      "capacity": "60",
+      "acceptance_rate": 15.79,
+      "id_univ": "472"
+    },
+    {
+      "id": "472021",
+      "name": "MANAJEMEN PEMASARAN INTERNASIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "220",
+      "capacity": "60",
+      "acceptance_rate": 27.27,
+      "id_univ": "472"
+    },
+    {
+      "id": "472009",
+      "name": "MESIN OTOMOTIF",
+      "type": "Sarjana Terapan",
+      "interest": "181",
+      "capacity": "48",
+      "acceptance_rate": 26.52,
+      "id_univ": "472"
+    },
+    {
+      "id": "472012",
+      "name": "PENGELOLAAN PERKEBUNAN KOPI",
+      "type": "Sarjana Terapan",
+      "interest": "23",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "472"
+    },
+    {
+      "id": "472035",
+      "name": "PRODUKSI MEDIA KAMPUS BONDOWOSO",
+      "type": "Sarjana Terapan",
+      "interest": "25",
+      "capacity": "24",
+      "acceptance_rate": 96,
+      "id_univ": "472"
+    },
+    {
+      "id": "472024",
+      "name": "PRODUKSI TANAMAN HORTIKULTURA",
+      "type": "Diploma Tiga",
+      "interest": "75",
+      "capacity": "24",
+      "acceptance_rate": 32,
+      "id_univ": "472"
+    },
+    {
+      "id": "472025",
+      "name": "PRODUKSI TANAMAN PERKEBUNAN",
+      "type": "Diploma Tiga",
+      "interest": "137",
+      "capacity": "24",
+      "acceptance_rate": 17.52,
+      "id_univ": "472"
+    },
+    {
+      "id": "472028",
+      "name": "PRODUKSI TERNAK",
+      "type": "Diploma Tiga",
+      "interest": "167",
+      "capacity": "36",
+      "acceptance_rate": 21.56,
+      "id_univ": "472"
+    },
+    {
+      "id": "472018",
+      "name": "PROMOSI KESEHATAN",
+      "type": "Sarjana Terapan",
+      "interest": "149",
+      "capacity": "48",
+      "acceptance_rate": 32.21,
+      "id_univ": "472"
+    },
+    {
+      "id": "472033",
+      "name": "PSDKU MANAJEMEN AGRIBISNIS KAB. NGAWI",
+      "type": "Sarjana Terapan",
+      "interest": "23",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "472"
+    },
+    {
+      "id": "472016",
+      "name": "PSDKU MANAJEMEN AGROINDUSTRI KAB. SIDOARJO",
+      "type": "Sarjana Terapan",
+      "interest": "28",
+      "capacity": "24",
+      "acceptance_rate": 85.71,
+      "id_univ": "472"
+    },
+    {
+      "id": "472034",
+      "name": "PSDKU MANAJEMEN INFORMASI KESEHATAN KAB. NGAWI",
+      "type": "Sarjana Terapan",
+      "interest": "51",
+      "capacity": "24",
+      "acceptance_rate": 47.06,
+      "id_univ": "472"
+    },
+    {
+      "id": "472014",
+      "name": "PSDKU TEKNIK INFORMATIKA KAB. NGANJUK",
+      "type": "Sarjana Terapan",
+      "interest": "49",
+      "capacity": "36",
+      "acceptance_rate": 73.47,
+      "id_univ": "472"
+    },
+    {
+      "id": "472017",
+      "name": "PSDKU TEKNIK INFORMATIKA KAB. SIDOARJO",
+      "type": "Sarjana Terapan",
+      "interest": "56",
+      "capacity": "36",
+      "acceptance_rate": 64.29,
+      "id_univ": "472"
+    },
+    {
+      "id": "472036",
+      "name": "PSDKU TEKNOLOGI REKAYASA PERANGKAT LUNAK KAB. SABU RAIJUA",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "472"
+    },
+    {
+      "id": "472003",
+      "name": "TEKNIK ENERGI TERBARUKAN",
+      "type": "Sarjana Terapan",
+      "interest": "119",
+      "capacity": "48",
+      "acceptance_rate": 40.34,
+      "id_univ": "472"
+    },
+    {
+      "id": "472006",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana Terapan",
+      "interest": "706",
+      "capacity": "84",
+      "acceptance_rate": 11.9,
+      "id_univ": "472"
+    },
+    {
+      "id": "472032",
+      "name": "TEKNIK KOMPUTER",
+      "type": "Diploma Tiga",
+      "interest": "395",
+      "capacity": "60",
+      "acceptance_rate": 15.19,
+      "id_univ": "472"
+    },
+    {
+      "id": "472007",
+      "name": "TEKNIK PRODUKSI BENIH",
+      "type": "Sarjana Terapan",
+      "interest": "83",
+      "capacity": "36",
+      "acceptance_rate": 43.37,
+      "id_univ": "472"
+    },
+    {
+      "id": "472004",
+      "name": "TEKNIK PRODUKSI TANAMAN PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "98",
+      "capacity": "36",
+      "acceptance_rate": 36.73,
+      "id_univ": "472"
+    },
+    {
+      "id": "472026",
+      "name": "TEKNOLOGI INDUSTRI PANGAN",
+      "type": "Diploma Tiga",
+      "interest": "438",
+      "capacity": "48",
+      "acceptance_rate": 10.96,
+      "id_univ": "472"
+    },
+    {
+      "id": "472015",
+      "name": "TEKNOLOGI PAKAN TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "67",
+      "capacity": "36",
+      "acceptance_rate": 53.73,
+      "id_univ": "472"
+    },
+    {
+      "id": "472013",
+      "name": "TEKNOLOGI REKAYASA MEKATRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "56",
+      "capacity": "48",
+      "acceptance_rate": 85.71,
+      "id_univ": "472"
+    },
+    {
+      "id": "472011",
+      "name": "TEKNOLOGI REKAYASA PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "182",
+      "capacity": "48",
+      "acceptance_rate": 26.37,
+      "id_univ": "472"
+    }
+  ]
+}

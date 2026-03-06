@@ -1,0 +1,193 @@
+{
+  "data": [
+    {
+      "id": "354016",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "221",
+      "capacity": "16",
+      "acceptance_rate": 7.24,
+      "id_univ": "354"
+    },
+    {
+      "id": "354020",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "129",
+      "capacity": "10",
+      "acceptance_rate": 7.75,
+      "id_univ": "354"
+    },
+    {
+      "id": "354021",
+      "name": "BISNIS MUSIK",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "10",
+      "acceptance_rate": -1,
+      "id_univ": "354"
+    },
+    {
+      "id": "354006",
+      "name": "DESAIN INTERIOR",
+      "type": "Sarjana",
+      "interest": "162",
+      "capacity": "44",
+      "acceptance_rate": 27.16,
+      "id_univ": "354"
+    },
+    {
+      "id": "354007",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "737",
+      "capacity": "72",
+      "acceptance_rate": 9.77,
+      "id_univ": "354"
+    },
+    {
+      "id": "354013",
+      "name": "DESAIN MODE BATIK",
+      "type": "Sarjana Terapan",
+      "interest": "55",
+      "capacity": "36",
+      "acceptance_rate": 65.45,
+      "id_univ": "354"
+    },
+    {
+      "id": "354017",
+      "name": "DESAIN PRODUK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "52",
+      "capacity": "12",
+      "acceptance_rate": 23.08,
+      "id_univ": "354"
+    },
+    {
+      "id": "354019",
+      "name": "DESTINASI PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "25",
+      "capacity": "10",
+      "acceptance_rate": 40,
+      "id_univ": "354"
+    },
+    {
+      "id": "354002",
+      "name": "ETNOMUSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "18",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "354"
+    },
+    {
+      "id": "354008",
+      "name": "FILM DAN TELEVISI",
+      "type": "Sarjana",
+      "interest": "319",
+      "capacity": "60",
+      "acceptance_rate": 18.81,
+      "id_univ": "354"
+    },
+    {
+      "id": "354009",
+      "name": "FOTOGRAFI",
+      "type": "Sarjana",
+      "interest": "139",
+      "capacity": "48",
+      "acceptance_rate": 34.53,
+      "id_univ": "354"
+    },
+    {
+      "id": "354015",
+      "name": "KOREOGRAFI INKUIRI",
+      "type": "Sarjana",
+      "interest": "18",
+      "capacity": "10",
+      "acceptance_rate": 55.56,
+      "id_univ": "354"
+    },
+    {
+      "id": "354004",
+      "name": "KRIYA",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "28",
+      "acceptance_rate": 90.32,
+      "id_univ": "354"
+    },
+    {
+      "id": "354014",
+      "name": "SENI INTERMEDIA",
+      "type": "Sarjana",
+      "interest": "46",
+      "capacity": "10",
+      "acceptance_rate": 21.74,
+      "id_univ": "354"
+    },
+    {
+      "id": "354010",
+      "name": "SENI KARAWITAN",
+      "type": "Sarjana",
+      "interest": "71",
+      "capacity": "44",
+      "acceptance_rate": 61.97,
+      "id_univ": "354"
+    },
+    {
+      "id": "354005",
+      "name": "SENI MURNI",
+      "type": "Sarjana",
+      "interest": "101",
+      "capacity": "32",
+      "acceptance_rate": 31.68,
+      "id_univ": "354"
+    },
+    {
+      "id": "354011",
+      "name": "SENI PEDALANGAN",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "20",
+      "acceptance_rate": 80,
+      "id_univ": "354"
+    },
+    {
+      "id": "354012",
+      "name": "SENJATA TRADISIONAL KERIS",
+      "type": "Sarjana Terapan",
+      "interest": "5",
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "354"
+    },
+    {
+      "id": "354001",
+      "name": "TARI",
+      "type": "Sarjana",
+      "interest": "148",
+      "capacity": "52",
+      "acceptance_rate": 35.14,
+      "id_univ": "354"
+    },
+    {
+      "id": "354018",
+      "name": "TATA KELOLA SENI",
+      "type": "Sarjana Terapan",
+      "interest": "137",
+      "capacity": "10",
+      "acceptance_rate": 7.3,
+      "id_univ": "354"
+    },
+    {
+      "id": "354003",
+      "name": "TEATER",
+      "type": "Sarjana",
+      "interest": "27",
+      "capacity": "16",
+      "acceptance_rate": 59.26,
+      "id_univ": "354"
+    }
+  ]
+}

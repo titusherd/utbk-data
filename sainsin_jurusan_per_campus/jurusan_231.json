@@ -1,0 +1,202 @@
+{
+  "data": [
+    {
+      "id": "231007",
+      "name": "ADMINISTRASI BISNIS TERAPAN",
+      "type": "Sarjana Terapan",
+      "interest": "755",
+      "capacity": "54",
+      "acceptance_rate": 7.15,
+      "id_univ": "231"
+    },
+    {
+      "id": "231014",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "411",
+      "capacity": "41",
+      "acceptance_rate": 9.98,
+      "id_univ": "231"
+    },
+    {
+      "id": "231008",
+      "name": "AKUNTANSI MANAJERIAL",
+      "type": "Sarjana Terapan",
+      "interest": "413",
+      "capacity": "54",
+      "acceptance_rate": 13.08,
+      "id_univ": "231"
+    },
+    {
+      "id": "231005",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "84",
+      "capacity": "27",
+      "acceptance_rate": 32.14,
+      "id_univ": "231"
+    },
+    {
+      "id": "231009",
+      "name": "LOGISTIK PERDAGANGAN INTERNASIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "599",
+      "capacity": "54",
+      "acceptance_rate": 9.02,
+      "id_univ": "231"
+    },
+    {
+      "id": "231006",
+      "name": "REKAYASA KEAMANAN SIBER",
+      "type": "Sarjana Terapan",
+      "interest": "190",
+      "capacity": "27",
+      "acceptance_rate": 14.21,
+      "id_univ": "231"
+    },
+    {
+      "id": "231012",
+      "name": "TEKNIK ELEKTRONIKA MANUFAKTUR",
+      "type": "Diploma Tiga",
+      "interest": "123",
+      "capacity": "27",
+      "acceptance_rate": 21.95,
+      "id_univ": "231"
+    },
+    {
+      "id": "231011",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "650",
+      "capacity": "54",
+      "acceptance_rate": 8.31,
+      "id_univ": "231"
+    },
+    {
+      "id": "231015",
+      "name": "TEKNIK INSTRUMENTASI",
+      "type": "Diploma Tiga",
+      "interest": "46",
+      "capacity": "27",
+      "acceptance_rate": 58.7,
+      "id_univ": "231"
+    },
+    {
+      "id": "231001",
+      "name": "TEKNIK MEKATRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "191",
+      "capacity": "41",
+      "acceptance_rate": 21.47,
+      "id_univ": "231"
+    },
+    {
+      "id": "231018",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "308",
+      "capacity": "41",
+      "acceptance_rate": 13.31,
+      "id_univ": "231"
+    },
+    {
+      "id": "231021",
+      "name": "TEKNIK PERAWATAN PESAWAT UDARA",
+      "type": "Diploma Tiga",
+      "interest": "209",
+      "capacity": "43",
+      "acceptance_rate": 20.57,
+      "id_univ": "231"
+    },
+    {
+      "id": "231002",
+      "name": "TEKNIK ROBOTIKA",
+      "type": "Sarjana Terapan",
+      "interest": "77",
+      "capacity": "41",
+      "acceptance_rate": 53.25,
+      "id_univ": "231"
+    },
+    {
+      "id": "231017",
+      "name": "TEKNOLOGI GEOMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "90",
+      "capacity": "41",
+      "acceptance_rate": 45.56,
+      "id_univ": "231"
+    },
+    {
+      "id": "231023",
+      "name": "TEKNOLOGI PERMAINAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "231"
+    },
+    {
+      "id": "231010",
+      "name": "TEKNOLOGI REKAYASA ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "118",
+      "capacity": "27",
+      "acceptance_rate": 22.88,
+      "id_univ": "231"
+    },
+    {
+      "id": "231013",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI PERKAPALAN",
+      "type": "Sarjana Terapan",
+      "interest": "212",
+      "capacity": "41",
+      "acceptance_rate": 19.34,
+      "id_univ": "231"
+    },
+    {
+      "id": "231022",
+      "name": "TEKNOLOGI REKAYASA METALURGI",
+      "type": "Sarjana Terapan",
+      "interest": "100",
+      "capacity": "14",
+      "acceptance_rate": 14,
+      "id_univ": "231"
+    },
+    {
+      "id": "231004",
+      "name": "TEKNOLOGI REKAYASA MULTIMEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "190",
+      "capacity": "54",
+      "acceptance_rate": 28.42,
+      "id_univ": "231"
+    },
+    {
+      "id": "231003",
+      "name": "TEKNOLOGI REKAYASA PEMBANGKIT ENERGI",
+      "type": "Sarjana Terapan",
+      "interest": "61",
+      "capacity": "27",
+      "acceptance_rate": 44.26,
+      "id_univ": "231"
+    },
+    {
+      "id": "231019",
+      "name": "TEKNOLOGI REKAYASA PENGELASAN DAN FABRIKASI",
+      "type": "Sarjana Terapan",
+      "interest": "109",
+      "capacity": "27",
+      "acceptance_rate": 24.77,
+      "id_univ": "231"
+    },
+    {
+      "id": "231020",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "196",
+      "capacity": "41",
+      "acceptance_rate": 20.92,
+      "id_univ": "231"
+    }
+  ]
+}

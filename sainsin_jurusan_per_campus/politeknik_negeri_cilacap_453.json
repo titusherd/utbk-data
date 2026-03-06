@@ -1,0 +1,121 @@
+{
+  "data": [
+    {
+      "id": "453008",
+      "name": "AKUNTANSI LEMBAGA KEUANGAN SYARIAH",
+      "type": "Sarjana Terapan",
+      "interest": "141",
+      "capacity": "39",
+      "acceptance_rate": 27.66,
+      "id_univ": "453"
+    },
+    {
+      "id": "453002",
+      "name": "PENGEMBANGAN PRODUK AGROINDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "100",
+      "capacity": "39",
+      "acceptance_rate": 39,
+      "id_univ": "453"
+    },
+    {
+      "id": "453007",
+      "name": "REKAYASA KEAMANAN SIBER",
+      "type": "Sarjana Terapan",
+      "interest": "154",
+      "capacity": "39",
+      "acceptance_rate": 25.32,
+      "id_univ": "453"
+    },
+    {
+      "id": "453005",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "103",
+      "capacity": "39",
+      "acceptance_rate": 37.86,
+      "id_univ": "453"
+    },
+    {
+      "id": "453004",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "424",
+      "capacity": "52",
+      "acceptance_rate": 12.26,
+      "id_univ": "453"
+    },
+    {
+      "id": "453003",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "68",
+      "capacity": "39",
+      "acceptance_rate": 57.35,
+      "id_univ": "453"
+    },
+    {
+      "id": "453006",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "217",
+      "capacity": "39",
+      "acceptance_rate": 17.97,
+      "id_univ": "453"
+    },
+    {
+      "id": "453001",
+      "name": "TEKNIK PENGENDALIAN PENCEMARAN LINGKUNGAN",
+      "type": "Sarjana Terapan",
+      "interest": "178",
+      "capacity": "52",
+      "acceptance_rate": 29.21,
+      "id_univ": "453"
+    },
+    {
+      "id": "453011",
+      "name": "TEKNOLOGI REKAYASA ENERGI TERBARUKAN",
+      "type": "Sarjana Terapan",
+      "interest": "36",
+      "capacity": "20",
+      "acceptance_rate": 55.56,
+      "id_univ": "453"
+    },
+    {
+      "id": "453012",
+      "name": "TEKNOLOGI REKAYASA KIMIA INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "13",
+      "acceptance_rate": 100,
+      "id_univ": "453"
+    },
+    {
+      "id": "453009",
+      "name": "TEKNOLOGI REKAYASA MEKATRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "36",
+      "capacity": "29",
+      "acceptance_rate": 80.56,
+      "id_univ": "453"
+    },
+    {
+      "id": "453010",
+      "name": "TEKNOLOGI REKAYASA MULTIMEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "96",
+      "capacity": "39",
+      "acceptance_rate": 40.63,
+      "id_univ": "453"
+    },
+    {
+      "id": "453013",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "26",
+      "acceptance_rate": 100,
+      "id_univ": "453"
+    }
+  ]
+}

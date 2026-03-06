@@ -1,0 +1,256 @@
+{
+  "data": [
+    {
+      "id": "352025",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "398",
+      "capacity": "50",
+      "acceptance_rate": 12.56,
+      "id_univ": "352"
+    },
+    {
+      "id": "352001",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "408",
+      "capacity": "75",
+      "acceptance_rate": 18.38,
+      "id_univ": "352"
+    },
+    {
+      "id": "352009",
+      "name": "AKUAKULTUR",
+      "type": "Sarjana",
+      "interest": "169",
+      "capacity": "75",
+      "acceptance_rate": 44.38,
+      "id_univ": "352"
+    },
+    {
+      "id": "352017",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "596",
+      "capacity": "120",
+      "acceptance_rate": 20.13,
+      "id_univ": "352"
+    },
+    {
+      "id": "352018",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "1647",
+      "capacity": "70",
+      "acceptance_rate": 4.25,
+      "id_univ": "352"
+    },
+    {
+      "id": "352027",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "1269",
+      "capacity": "60",
+      "acceptance_rate": 4.73,
+      "id_univ": "352"
+    },
+    {
+      "id": "352010",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "537",
+      "capacity": "120",
+      "acceptance_rate": 22.35,
+      "id_univ": "352"
+    },
+    {
+      "id": "352028",
+      "name": "FARMASI",
+      "type": "Diploma Tiga",
+      "interest": "2155",
+      "capacity": "40",
+      "acceptance_rate": 1.86,
+      "id_univ": "352"
+    },
+    {
+      "id": "352026",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "669",
+      "capacity": "50",
+      "acceptance_rate": 7.47,
+      "id_univ": "352"
+    },
+    {
+      "id": "352014",
+      "name": "HUKUM",
+      "type": "Sarjana",
+      "interest": "552",
+      "capacity": "138",
+      "acceptance_rate": 25,
+      "id_univ": "352"
+    },
+    {
+      "id": "352011",
+      "name": "ILMU ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "591",
+      "capacity": "138",
+      "acceptance_rate": 23.35,
+      "id_univ": "352"
+    },
+    {
+      "id": "352016",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "772",
+      "capacity": "127",
+      "acceptance_rate": 16.45,
+      "id_univ": "352"
+    },
+    {
+      "id": "352015",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "802",
+      "capacity": "120",
+      "acceptance_rate": 14.96,
+      "id_univ": "352"
+    },
+    {
+      "id": "352020",
+      "name": "PARIWISATA",
+      "type": "Sarjana",
+      "interest": "535",
+      "capacity": "69",
+      "acceptance_rate": 12.9,
+      "id_univ": "352"
+    },
+    {
+      "id": "352013",
+      "name": "PENDIDIKAN BAHASA DAN SASTRA INDONESIA",
+      "type": "Sarjana",
+      "interest": "533",
+      "capacity": "120",
+      "acceptance_rate": 22.51,
+      "id_univ": "352"
+    },
+    {
+      "id": "352012",
+      "name": "PENDIDIKAN BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "342",
+      "capacity": "120",
+      "acceptance_rate": 35.09,
+      "id_univ": "352"
+    },
+    {
+      "id": "352007",
+      "name": "PENDIDIKAN BIOLOGI",
+      "type": "Sarjana",
+      "interest": "211",
+      "capacity": "72",
+      "acceptance_rate": 34.12,
+      "id_univ": "352"
+    },
+    {
+      "id": "352006",
+      "name": "PENDIDIKAN ILMU PENGETAHUAN ALAM",
+      "type": "Sarjana",
+      "interest": "191",
+      "capacity": "96",
+      "acceptance_rate": 50.26,
+      "id_univ": "352"
+    },
+    {
+      "id": "352008",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "209",
+      "capacity": "96",
+      "acceptance_rate": 45.93,
+      "id_univ": "352"
+    },
+    {
+      "id": "352005",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "365",
+      "capacity": "75",
+      "acceptance_rate": 20.55,
+      "id_univ": "352"
+    },
+    {
+      "id": "352004",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "270",
+      "capacity": "66",
+      "acceptance_rate": 24.44,
+      "id_univ": "352"
+    },
+    {
+      "id": "352024",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "473",
+      "capacity": "44",
+      "acceptance_rate": 9.3,
+      "id_univ": "352"
+    },
+    {
+      "id": "352023",
+      "name": "TEKNIK MEKATRONIKA",
+      "type": "Sarjana",
+      "interest": "121",
+      "capacity": "44",
+      "acceptance_rate": 36.36,
+      "id_univ": "352"
+    },
+    {
+      "id": "352003",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "442",
+      "capacity": "88",
+      "acceptance_rate": 19.91,
+      "id_univ": "352"
+    },
+    {
+      "id": "352002",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "493",
+      "capacity": "88",
+      "acceptance_rate": 17.85,
+      "id_univ": "352"
+    },
+    {
+      "id": "352022",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "437",
+      "capacity": "44",
+      "acceptance_rate": 10.07,
+      "id_univ": "352"
+    },
+    {
+      "id": "352021",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "481",
+      "capacity": "50",
+      "acceptance_rate": 10.4,
+      "id_univ": "352"
+    },
+    {
+      "id": "352019",
+      "name": "TEKNOLOGI REKAYASA PERANCANGAN MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "494",
+      "capacity": "33",
+      "acceptance_rate": 6.68,
+      "id_univ": "352"
+    }
+  ]
+}

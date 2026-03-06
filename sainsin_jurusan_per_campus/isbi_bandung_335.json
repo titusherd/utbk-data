@@ -1,0 +1,121 @@
+{
+  "data": [
+    {
+      "id": "335006",
+      "name": "ANGKLUNG DAN MUSIK BAMBU",
+      "type": "Sarjana Terapan",
+      "interest": "28",
+      "capacity": "23",
+      "acceptance_rate": 82.14,
+      "id_univ": "335"
+    },
+    {
+      "id": "335005",
+      "name": "ANTROPOLOGI BUDAYA",
+      "type": "Sarjana",
+      "interest": "163",
+      "capacity": "50",
+      "acceptance_rate": 30.67,
+      "id_univ": "335"
+    },
+    {
+      "id": "335013",
+      "name": "DESAIN INTERIOR",
+      "type": "Sarjana",
+      "interest": "71",
+      "capacity": "12",
+      "acceptance_rate": 16.9,
+      "id_univ": "335"
+    },
+    {
+      "id": "335012",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "312",
+      "capacity": "12",
+      "acceptance_rate": 3.85,
+      "id_univ": "335"
+    },
+    {
+      "id": "335002",
+      "name": "KARAWITAN",
+      "type": "Sarjana",
+      "interest": "65",
+      "capacity": "40",
+      "acceptance_rate": 61.54,
+      "id_univ": "335"
+    },
+    {
+      "id": "335011",
+      "name": "KRIYA",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "12",
+      "acceptance_rate": 75,
+      "id_univ": "335"
+    },
+    {
+      "id": "335010",
+      "name": "KRIYA SENI",
+      "type": "Diploma Tiga",
+      "interest": "125",
+      "capacity": "12",
+      "acceptance_rate": 9.6,
+      "id_univ": "335"
+    },
+    {
+      "id": "335004",
+      "name": "SENI MURNI",
+      "type": "Sarjana",
+      "interest": "89",
+      "capacity": "24",
+      "acceptance_rate": 26.97,
+      "id_univ": "335"
+    },
+    {
+      "id": "335001",
+      "name": "TARI",
+      "type": "Sarjana",
+      "interest": "116",
+      "capacity": "40",
+      "acceptance_rate": 34.48,
+      "id_univ": "335"
+    },
+    {
+      "id": "335007",
+      "name": "TARI SUNDA",
+      "type": "Sarjana Terapan",
+      "interest": "70",
+      "capacity": "18",
+      "acceptance_rate": 25.71,
+      "id_univ": "335"
+    },
+    {
+      "id": "335009",
+      "name": "TATA RIAS DAN BUSANA",
+      "type": "Sarjana Terapan",
+      "interest": "138",
+      "capacity": "18",
+      "acceptance_rate": 13.04,
+      "id_univ": "335"
+    },
+    {
+      "id": "335003",
+      "name": "TEATER",
+      "type": "Sarjana",
+      "interest": "36",
+      "capacity": "32",
+      "acceptance_rate": 88.89,
+      "id_univ": "335"
+    },
+    {
+      "id": "335008",
+      "name": "TELEVISI DAN FILM",
+      "type": "Sarjana Terapan",
+      "interest": "345",
+      "capacity": "40",
+      "acceptance_rate": 11.59,
+      "id_univ": "335"
+    }
+  ]
+}

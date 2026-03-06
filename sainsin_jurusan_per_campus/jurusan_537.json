@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "id": "537007",
+      "name": "AGROINDUSTRI",
+      "type": "Diploma Tiga",
+      "interest": "38",
+      "capacity": "56",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    },
+    {
+      "id": "537006",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "69",
+      "capacity": "70",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    },
+    {
+      "id": "537009",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "43",
+      "capacity": "42",
+      "acceptance_rate": 97.67,
+      "id_univ": "537"
+    },
+    {
+      "id": "537010",
+      "name": "PENGEMBANGAN PRODUK AGROINDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "22",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    },
+    {
+      "id": "537004",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Diploma Tiga",
+      "interest": "90",
+      "capacity": "70",
+      "acceptance_rate": 77.78,
+      "id_univ": "537"
+    },
+    {
+      "id": "537005",
+      "name": "TEKNOLOGI OTOMOTIF",
+      "type": "Diploma Tiga",
+      "interest": "21",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    },
+    {
+      "id": "537003",
+      "name": "TEKNOLOGI PAKAN TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "13",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    },
+    {
+      "id": "537001",
+      "name": "TEKNOLOGI REKAYASA KOMPUTER JARINGAN",
+      "type": "Sarjana Terapan",
+      "interest": "31",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    },
+    {
+      "id": "537002",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "16",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    },
+    {
+      "id": "537008",
+      "name": "TEKNOLOGI REKAYASA PEMELIHARAAN ALAT BERAT",
+      "type": "Sarjana Terapan",
+      "interest": "27",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "537"
+    }
+  ]
+}

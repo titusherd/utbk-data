@@ -1,0 +1,364 @@
+{
+  "data": [
+    {
+      "id": "821019",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821015",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821032",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "206",
+      "capacity": "96",
+      "acceptance_rate": 46.6,
+      "id_univ": "821"
+    },
+    {
+      "id": "821035",
+      "name": "ANTROPOLOGI SOSIAL",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821004",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "47",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821010",
+      "name": "BUDIDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "12",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821024",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "69",
+      "capacity": "80",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821022",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "266",
+      "capacity": "40",
+      "acceptance_rate": 15.04,
+      "id_univ": "821"
+    },
+    {
+      "id": "821023",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "216",
+      "capacity": "160",
+      "acceptance_rate": 74.07,
+      "id_univ": "821"
+    },
+    {
+      "id": "821008",
+      "name": "ILMU KELAUTAN",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821026",
+      "name": "ILMU SEJARAH",
+      "type": "Sarjana",
+      "interest": "17",
+      "capacity": "16",
+      "acceptance_rate": 94.12,
+      "id_univ": "821"
+    },
+    {
+      "id": "821021",
+      "name": "ILMU TANAH",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821017",
+      "name": "KEHUTANAN",
+      "type": "Sarjana",
+      "interest": "22",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821025",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "312",
+      "capacity": "116",
+      "acceptance_rate": 37.18,
+      "id_univ": "821"
+    },
+    {
+      "id": "821007",
+      "name": "MANAJEMEN SUMBERDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821009",
+      "name": "PEMANFAATAN SUMBERDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821030",
+      "name": "PEND. BAHASA INDONESIA",
+      "type": "Sarjana",
+      "interest": "92",
+      "capacity": "42",
+      "acceptance_rate": 45.65,
+      "id_univ": "821"
+    },
+    {
+      "id": "821031",
+      "name": "PEND. BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "72",
+      "capacity": "54",
+      "acceptance_rate": 75,
+      "id_univ": "821"
+    },
+    {
+      "id": "821012",
+      "name": "PEND. BIOLOGI",
+      "type": "Sarjana",
+      "interest": "35",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821013",
+      "name": "PEND. FISIKA",
+      "type": "Sarjana",
+      "interest": "21",
+      "capacity": "20",
+      "acceptance_rate": 95.24,
+      "id_univ": "821"
+    },
+    {
+      "id": "821033",
+      "name": "PEND. GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821014",
+      "name": "PEND. KIMIA",
+      "type": "Sarjana",
+      "interest": "18",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821011",
+      "name": "PEND. MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "34",
+      "capacity": "38",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821020",
+      "name": "PENDIDIKAN DOKTER",
+      "type": "Sarjana",
+      "interest": "340",
+      "capacity": "38",
+      "acceptance_rate": 11.18,
+      "id_univ": "821"
+    },
+    {
+      "id": "821040",
+      "name": "PENDIDIKAN ILMU PENGETAHUAN ALAM",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821006",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "4",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821036",
+      "name": "PG PAUD",
+      "type": "Sarjana",
+      "interest": "94",
+      "capacity": "78",
+      "acceptance_rate": 82.98,
+      "id_univ": "821"
+    },
+    {
+      "id": "821034",
+      "name": "PGSD S1",
+      "type": "Sarjana",
+      "interest": "185",
+      "capacity": "82",
+      "acceptance_rate": 44.32,
+      "id_univ": "821"
+    },
+    {
+      "id": "821029",
+      "name": "PPKN",
+      "type": "Sarjana",
+      "interest": "68",
+      "capacity": "36",
+      "acceptance_rate": 52.94,
+      "id_univ": "821"
+    },
+    {
+      "id": "821038",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "125",
+      "capacity": "32",
+      "acceptance_rate": 25.6,
+      "id_univ": "821"
+    },
+    {
+      "id": "821027",
+      "name": "SASTRA INDONESIA",
+      "type": "Sarjana",
+      "interest": "14",
+      "capacity": "12",
+      "acceptance_rate": 85.71,
+      "id_univ": "821"
+    },
+    {
+      "id": "821028",
+      "name": "SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "37",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821003",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "36",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821039",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "60",
+      "capacity": "38",
+      "acceptance_rate": 63.33,
+      "id_univ": "821"
+    },
+    {
+      "id": "821016",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "318",
+      "capacity": "78",
+      "acceptance_rate": 24.53,
+      "id_univ": "821"
+    },
+    {
+      "id": "821002",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "38",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821018",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Sarjana",
+      "interest": "246",
+      "capacity": "58",
+      "acceptance_rate": 23.58,
+      "id_univ": "821"
+    },
+    {
+      "id": "821001",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "170",
+      "capacity": "78",
+      "acceptance_rate": 45.88,
+      "id_univ": "821"
+    },
+    {
+      "id": "821005",
+      "name": "TEKNOLOGI PERTANIAN",
+      "type": "Sarjana",
+      "interest": "17",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "821"
+    },
+    {
+      "id": "821037",
+      "name": "USAHA PERJALANAN WISATA",
+      "type": "Diploma Tiga",
+      "interest": "106",
+      "capacity": "12",
+      "acceptance_rate": 11.32,
+      "id_univ": "821"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "data": [
+    {
+      "id": "718011",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "24",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "718"
+    },
+    {
+      "id": "718009",
+      "name": "BIOTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "39",
+      "capacity": "24",
+      "acceptance_rate": 61.54,
+      "id_univ": "718"
+    },
+    {
+      "id": "718018",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "24",
+      "acceptance_rate": -1,
+      "id_univ": "718"
+    },
+    {
+      "id": "718001",
+      "name": "ILMU KOMPUTER",
+      "type": "Sarjana",
+      "interest": "191",
+      "capacity": "64",
+      "acceptance_rate": 33.51,
+      "id_univ": "718"
+    },
+    {
+      "id": "718003",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "718"
+    },
+    {
+      "id": "718006",
+      "name": "SAINS AKTUARIA",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "718"
+    },
+    {
+      "id": "718005",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "24",
+      "acceptance_rate": 72.73,
+      "id_univ": "718"
+    },
+    {
+      "id": "718002",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "132",
+      "capacity": "64",
+      "acceptance_rate": 48.48,
+      "id_univ": "718"
+    },
+    {
+      "id": "718017",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "24",
+      "acceptance_rate": -1,
+      "id_univ": "718"
+    },
+    {
+      "id": "718014",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "24",
+      "acceptance_rate": -1,
+      "id_univ": "718"
+    },
+    {
+      "id": "718015",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "24",
+      "acceptance_rate": -1,
+      "id_univ": "718"
+    },
+    {
+      "id": "718016",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "24",
+      "acceptance_rate": -1,
+      "id_univ": "718"
+    },
+    {
+      "id": "718008",
+      "name": "TEKNIK METALURGI",
+      "type": "Sarjana",
+      "interest": "52",
+      "capacity": "24",
+      "acceptance_rate": 46.15,
+      "id_univ": "718"
+    },
+    {
+      "id": "718012",
+      "name": "TEKNIK PERKAPALAN",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "718"
+    },
+    {
+      "id": "718013",
+      "name": "TEKNIK ROBOTIKA DAN KECERDASAN BUATAN",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "718"
+    },
+    {
+      "id": "718010",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "85",
+      "capacity": "32",
+      "acceptance_rate": 37.65,
+      "id_univ": "718"
+    },
+    {
+      "id": "718007",
+      "name": "TEKNIK SISTEM ENERGI",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "718"
+    },
+    {
+      "id": "718004",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "35",
+      "capacity": "32",
+      "acceptance_rate": 91.43,
+      "id_univ": "718"
+    }
+  ]
+}

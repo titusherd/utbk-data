@@ -1,0 +1,301 @@
+{
+  "data": [
+    {
+      "id": "291009",
+      "name": "AGRIBISNIS PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "187",
+      "capacity": "70",
+      "acceptance_rate": 37.43,
+      "id_univ": "291"
+    },
+    {
+      "id": "291035",
+      "name": "AGRIBISNIS PETERNAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "72",
+      "capacity": "54",
+      "acceptance_rate": 75,
+      "id_univ": "291"
+    },
+    {
+      "id": "291015",
+      "name": "AKUNTANSI BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "351",
+      "capacity": "70",
+      "acceptance_rate": 19.94,
+      "id_univ": "291"
+    },
+    {
+      "id": "291012",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "483",
+      "capacity": "70",
+      "acceptance_rate": 14.49,
+      "id_univ": "291"
+    },
+    {
+      "id": "291026",
+      "name": "BUDIDAYA PERIKANAN",
+      "type": "Diploma Tiga",
+      "interest": "101",
+      "capacity": "42",
+      "acceptance_rate": 41.58,
+      "id_univ": "291"
+    },
+    {
+      "id": "291023",
+      "name": "HORTIKULTURA",
+      "type": "Diploma Tiga",
+      "interest": "72",
+      "capacity": "42",
+      "acceptance_rate": 58.33,
+      "id_univ": "291"
+    },
+    {
+      "id": "291037",
+      "name": "KIMIA TERAPAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291024",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "501",
+      "capacity": "70",
+      "acceptance_rate": 13.97,
+      "id_univ": "291"
+    },
+    {
+      "id": "291020",
+      "name": "MEKANISASI PERTANIAN",
+      "type": "Diploma Tiga",
+      "interest": "91",
+      "capacity": "28",
+      "acceptance_rate": 30.77,
+      "id_univ": "291"
+    },
+    {
+      "id": "291011",
+      "name": "PENGELOLAAN AGRIBISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "168",
+      "capacity": "70",
+      "acceptance_rate": 41.67,
+      "id_univ": "291"
+    },
+    {
+      "id": "291036",
+      "name": "PENGELOLAAN KONVENSI DAN ACARA",
+      "type": "Sarjana Terapan",
+      "interest": "17",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291014",
+      "name": "PENGELOLAAN PERHOTELAN",
+      "type": "Sarjana Terapan",
+      "interest": "156",
+      "capacity": "70",
+      "acceptance_rate": 44.87,
+      "id_univ": "291"
+    },
+    {
+      "id": "291010",
+      "name": "PENGELOLAAN PERKEBUNAN KOPI",
+      "type": "Sarjana Terapan",
+      "interest": "23",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291006",
+      "name": "PENGEMBANGAN PRODUK AGRO INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "64",
+      "capacity": "56",
+      "acceptance_rate": 87.5,
+      "id_univ": "291"
+    },
+    {
+      "id": "291022",
+      "name": "PERIKANAN TANGKAP",
+      "type": "Diploma Tiga",
+      "interest": "9",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291016",
+      "name": "PERJALANAN WISATA",
+      "type": "Diploma Tiga",
+      "interest": "240",
+      "capacity": "70",
+      "acceptance_rate": 29.17,
+      "id_univ": "291"
+    },
+    {
+      "id": "291003",
+      "name": "PRODUKSI DAN MANAJEMEN INDUSTRI PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "124",
+      "capacity": "70",
+      "acceptance_rate": 56.45,
+      "id_univ": "291"
+    },
+    {
+      "id": "291038",
+      "name": "PRODUKSI MEDIA",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291025",
+      "name": "PRODUKSI TANAMAN PERKEBUNAN",
+      "type": "Diploma Tiga",
+      "interest": "122",
+      "capacity": "56",
+      "acceptance_rate": 45.9,
+      "id_univ": "291"
+    },
+    {
+      "id": "291018",
+      "name": "TEKNIK SUMBERDAYA LAHAN DAN LINGKUNGAN",
+      "type": "Diploma Tiga",
+      "interest": "89",
+      "capacity": "28",
+      "acceptance_rate": 31.46,
+      "id_univ": "291"
+    },
+    {
+      "id": "291029",
+      "name": "TEKNOLOGI PAKAN TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "41",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291017",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Diploma Tiga",
+      "interest": "343",
+      "capacity": "42",
+      "acceptance_rate": 12.24,
+      "id_univ": "291"
+    },
+    {
+      "id": "291008",
+      "name": "TEKNOLOGI PEMBENIHAN IKAN",
+      "type": "Sarjana Terapan",
+      "interest": "31",
+      "capacity": "56",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291001",
+      "name": "TEKNOLOGI PERBENIHAN",
+      "type": "Sarjana Terapan",
+      "interest": "20",
+      "capacity": "56",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291002",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN HORTIKULTURA",
+      "type": "Sarjana Terapan",
+      "interest": "52",
+      "capacity": "56",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291034",
+      "name": "TEKNOLOGI PRODUKSI TANAMAN PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "60",
+      "capacity": "42",
+      "acceptance_rate": 70,
+      "id_univ": "291"
+    },
+    {
+      "id": "291007",
+      "name": "TEKNOLOGI PRODUKSI TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "56",
+      "capacity": "56",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291004",
+      "name": "TEKNOLOGI REKASAYA KIMIA INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "121",
+      "capacity": "42",
+      "acceptance_rate": 34.71,
+      "id_univ": "291"
+    },
+    {
+      "id": "291033",
+      "name": "TEKNOLOGI REKAYASA ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "52",
+      "capacity": "28",
+      "acceptance_rate": 53.85,
+      "id_univ": "291"
+    },
+    {
+      "id": "291030",
+      "name": "TEKNOLOGI REKAYASA INTERNET",
+      "type": "Sarjana Terapan",
+      "interest": "99",
+      "capacity": "70",
+      "acceptance_rate": 70.71,
+      "id_univ": "291"
+    },
+    {
+      "id": "291005",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "75",
+      "capacity": "28",
+      "acceptance_rate": 37.33,
+      "id_univ": "291"
+    },
+    {
+      "id": "291039",
+      "name": "TEKNOLOGI REKAYASA OTOMOTIF",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "291"
+    },
+    {
+      "id": "291032",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "134",
+      "capacity": "70",
+      "acceptance_rate": 52.24,
+      "id_univ": "291"
+    }
+  ]
+}

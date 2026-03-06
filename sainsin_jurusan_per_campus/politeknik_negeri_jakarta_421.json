@@ -1,0 +1,319 @@
+{
+  "data": [
+    {
+      "id": "421025",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "3306",
+      "capacity": "60",
+      "acceptance_rate": 1.81,
+      "id_univ": "421"
+    },
+    {
+      "id": "421022",
+      "name": "ADMINISTRASI BISNIS TERAPAN",
+      "type": "Sarjana Terapan",
+      "interest": "1529",
+      "capacity": "45",
+      "acceptance_rate": 2.94,
+      "id_univ": "421"
+    },
+    {
+      "id": "421036",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "1590",
+      "capacity": "30",
+      "acceptance_rate": 1.89,
+      "id_univ": "421"
+    },
+    {
+      "id": "421017",
+      "name": "AKUNTANSI KEUANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "1179",
+      "capacity": "30",
+      "acceptance_rate": 2.54,
+      "id_univ": "421"
+    },
+    {
+      "id": "421023",
+      "name": "BAHASA INGGRIS UNTUK KOMUNIKASI BISNIS DAN PROFESIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "920",
+      "capacity": "45",
+      "acceptance_rate": 4.89,
+      "id_univ": "421"
+    },
+    {
+      "id": "421007",
+      "name": "BROADBAND MULTIMEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "268",
+      "capacity": "24",
+      "acceptance_rate": 8.96,
+      "id_univ": "421"
+    },
+    {
+      "id": "421011",
+      "name": "DESAIN GRAFIS",
+      "type": "Sarjana Terapan",
+      "interest": "1203",
+      "capacity": "41",
+      "acceptance_rate": 3.41,
+      "id_univ": "421"
+    },
+    {
+      "id": "421028",
+      "name": "ELEKTRONIKA INDUSTRI",
+      "type": "Diploma Tiga",
+      "interest": "673",
+      "capacity": "48",
+      "acceptance_rate": 7.13,
+      "id_univ": "421"
+    },
+    {
+      "id": "421006",
+      "name": "INSTRUMENTASI DAN KONTROL INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "235",
+      "capacity": "24",
+      "acceptance_rate": 10.21,
+      "id_univ": "421"
+    },
+    {
+      "id": "421019",
+      "name": "KEUANGAN DAN PEBANKAN SYARIAH",
+      "type": "Sarjana Terapan",
+      "interest": "731",
+      "capacity": "30",
+      "acceptance_rate": 4.1,
+      "id_univ": "421"
+    },
+    {
+      "id": "421035",
+      "name": "KEUANGAN DAN PERBANKAN",
+      "type": "Diploma Tiga",
+      "interest": "1609",
+      "capacity": "30",
+      "acceptance_rate": 1.86,
+      "id_univ": "421"
+    },
+    {
+      "id": "421018",
+      "name": "KEUANGAN DAN PERBANKAN",
+      "type": "Sarjana Terapan",
+      "interest": "1045",
+      "capacity": "30",
+      "acceptance_rate": 2.87,
+      "id_univ": "421"
+    },
+    {
+      "id": "421032",
+      "name": "KONSTRUKSI GEDUNG",
+      "type": "Diploma Tiga",
+      "interest": "520",
+      "capacity": "30",
+      "acceptance_rate": 5.77,
+      "id_univ": "421"
+    },
+    {
+      "id": "421039",
+      "name": "KONSTRUKSI SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "1068",
+      "capacity": "45",
+      "acceptance_rate": 4.21,
+      "id_univ": "421"
+    },
+    {
+      "id": "421020",
+      "name": "MANAJEMEN KEUANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "1124",
+      "capacity": "30",
+      "acceptance_rate": 2.67,
+      "id_univ": "421"
+    },
+    {
+      "id": "421029",
+      "name": "PENERBITAN",
+      "type": "Diploma Tiga",
+      "interest": "797",
+      "capacity": "63",
+      "acceptance_rate": 7.9,
+      "id_univ": "421"
+    },
+    {
+      "id": "421008",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana Terapan",
+      "interest": "3030",
+      "capacity": "45",
+      "acceptance_rate": 1.49,
+      "id_univ": "421"
+    },
+    {
+      "id": "421001",
+      "name": "TEKNIK KONSTRUKSI GEDUNG",
+      "type": "Sarjana Terapan",
+      "interest": "582",
+      "capacity": "45",
+      "acceptance_rate": 7.73,
+      "id_univ": "421"
+    },
+    {
+      "id": "421034",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "671",
+      "capacity": "48",
+      "acceptance_rate": 7.15,
+      "id_univ": "421"
+    },
+    {
+      "id": "421027",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "1575",
+      "capacity": "90",
+      "acceptance_rate": 5.71,
+      "id_univ": "421"
+    },
+    {
+      "id": "421026",
+      "name": "TEKNIK MESIN (KAMPUS KAB. DEMAK)",
+      "type": "Diploma Tiga",
+      "interest": "49",
+      "capacity": "15",
+      "acceptance_rate": 30.61,
+      "id_univ": "421"
+    },
+    {
+      "id": "421009",
+      "name": "TEKNIK MULTIMEDIA DAN JARINGAN",
+      "type": "Sarjana Terapan",
+      "interest": "607",
+      "capacity": "45",
+      "acceptance_rate": 7.41,
+      "id_univ": "421"
+    },
+    {
+      "id": "421010",
+      "name": "TEKNIK MULTIMEDIA DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "784",
+      "capacity": "45",
+      "acceptance_rate": 5.74,
+      "id_univ": "421"
+    },
+    {
+      "id": "421005",
+      "name": "TEKNIK OTOMASI LISTRIK INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "330",
+      "capacity": "24",
+      "acceptance_rate": 7.27,
+      "id_univ": "421"
+    },
+    {
+      "id": "421002",
+      "name": "TEKNIK PERANCANGAN JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "371",
+      "capacity": "30",
+      "acceptance_rate": 8.09,
+      "id_univ": "421"
+    },
+    {
+      "id": "421012",
+      "name": "TEKNOLOGI INDUSTRI CETAK KEMASAN",
+      "type": "Sarjana Terapan",
+      "interest": "179",
+      "capacity": "41",
+      "acceptance_rate": 22.91,
+      "id_univ": "421"
+    },
+    {
+      "id": "421040",
+      "name": "TEKNOLOGI REKAYASA CETAK DAN GRAFIS 3 DIMENSI",
+      "type": "Sarjana Terapan",
+      "interest": "79",
+      "capacity": "27",
+      "acceptance_rate": 34.18,
+      "id_univ": "421"
+    },
+    {
+      "id": "421015",
+      "name": "TEKNOLOGI REKAYASA KONVERSI ENERGI",
+      "type": "Sarjana Terapan",
+      "interest": "249",
+      "capacity": "36",
+      "acceptance_rate": 14.46,
+      "id_univ": "421"
+    },
+    {
+      "id": "421003",
+      "name": "TEKNOLOGI REKAYASA MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "232",
+      "capacity": "30",
+      "acceptance_rate": 12.93,
+      "id_univ": "421"
+    },
+    {
+      "id": "421014",
+      "name": "TEKNOLOGI REKAYASA MANUFAKTUR (KAMPUS KOTA PEKALONGAN)",
+      "type": "Sarjana Terapan",
+      "interest": "39",
+      "capacity": "15",
+      "acceptance_rate": 38.46,
+      "id_univ": "421"
+    },
+    {
+      "id": "421004",
+      "name": "TEKNOLOGI REKAYASA PEMBANGKIT ENERGI",
+      "type": "Sarjana Terapan",
+      "interest": "190",
+      "capacity": "30",
+      "acceptance_rate": 15.79,
+      "id_univ": "421"
+    },
+    {
+      "id": "421016",
+      "name": "TEKNOLOGI REKAYASA PEMELIHARAAN ALAT BERAT",
+      "type": "Sarjana Terapan",
+      "interest": "335",
+      "capacity": "36",
+      "acceptance_rate": 10.75,
+      "id_univ": "421"
+    },
+    {
+      "id": "421033",
+      "name": "TELEKOMUNIKASI",
+      "type": "Diploma Tiga",
+      "interest": "1235",
+      "capacity": "48",
+      "acceptance_rate": 3.89,
+      "id_univ": "421"
+    },
+    {
+      "id": "421021",
+      "name": "USAHA JASA KONVENSI, PERJALANAN INSENTIF DAN PAMERAN",
+      "type": "Sarjana Terapan",
+      "interest": "641",
+      "capacity": "45",
+      "acceptance_rate": 7.02,
+      "id_univ": "421"
+    },
+    {
+      "id": "421024",
+      "name": "USAHA JASA KONVENSI, PERJALANAN INSENTIF, DAN PAMERAN (KAMPUS KAB. DEMAK)",
+      "type": "Sarjana Terapan",
+      "interest": "18",
+      "capacity": "15",
+      "acceptance_rate": 83.33,
+      "id_univ": "421"
+    }
+  ]
+}

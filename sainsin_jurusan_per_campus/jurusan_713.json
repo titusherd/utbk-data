@@ -1,0 +1,157 @@
+{
+  "data": [
+    {
+      "id": "713024",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "161",
+      "capacity": "76",
+      "acceptance_rate": 47.2,
+      "id_univ": "713"
+    },
+    {
+      "id": "713047",
+      "name": "HUBUNGAN INTERNASIONAL",
+      "type": "Sarjana",
+      "interest": "82",
+      "capacity": "48",
+      "acceptance_rate": 58.54,
+      "id_univ": "713"
+    },
+    {
+      "id": "713025",
+      "name": "ILMU EKONOMI",
+      "type": "Sarjana",
+      "interest": "71",
+      "capacity": "76",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713017",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "292",
+      "capacity": "88",
+      "acceptance_rate": 30.14,
+      "id_univ": "713"
+    },
+    {
+      "id": "713034",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "171",
+      "capacity": "48",
+      "acceptance_rate": 28.07,
+      "id_univ": "713"
+    },
+    {
+      "id": "713008",
+      "name": "ILMU PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "21",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713031",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713018",
+      "name": "JURNALISTIK",
+      "type": "Sarjana",
+      "interest": "29",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713049",
+      "name": "KEBIDANAN",
+      "type": "Sarjana",
+      "interest": null,
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713048",
+      "name": "KESEJAHTERAAN SOSIAL",
+      "type": "Sarjana",
+      "interest": "22",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713003",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713019",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "298",
+      "capacity": "64",
+      "acceptance_rate": 21.48,
+      "id_univ": "713"
+    },
+    {
+      "id": "713001",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "17",
+      "capacity": "42",
+      "acceptance_rate": 100,
+      "id_univ": "713"
+    },
+    {
+      "id": "713016",
+      "name": "PENDIDIKAN DOKTER",
+      "type": "Sarjana",
+      "interest": "896",
+      "capacity": "34",
+      "acceptance_rate": 3.79,
+      "id_univ": "713"
+    },
+    {
+      "id": "713015",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "184",
+      "capacity": "52",
+      "acceptance_rate": 28.26,
+      "id_univ": "713"
+    },
+    {
+      "id": "713007",
+      "name": "TEKNIK ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "67",
+      "capacity": "60",
+      "acceptance_rate": 89.55,
+      "id_univ": "713"
+    },
+    {
+      "id": "713006",
+      "name": "TEKNIK PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "93",
+      "capacity": "52",
+      "acceptance_rate": 55.91,
+      "id_univ": "713"
+    }
+  ]
+}

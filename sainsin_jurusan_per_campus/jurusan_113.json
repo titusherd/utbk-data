@@ -1,0 +1,247 @@
+{
+  "data": [
+    {
+      "id": "113004",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "104",
+      "capacity": "60",
+      "acceptance_rate": 57.69,
+      "id_univ": "113"
+    },
+    {
+      "id": "113005",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "60",
+      "capacity": "58",
+      "acceptance_rate": 96.67,
+      "id_univ": "113"
+    },
+    {
+      "id": "113008",
+      "name": "AKUAKULTUR",
+      "type": "Sarjana",
+      "interest": "17",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "113"
+    },
+    {
+      "id": "113019",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "125",
+      "capacity": "75",
+      "acceptance_rate": 60,
+      "id_univ": "113"
+    },
+    {
+      "id": "113024",
+      "name": "BAHASA DAN KEBUDAYAAN INGGRIS",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "30",
+      "acceptance_rate": 96.77,
+      "id_univ": "113"
+    },
+    {
+      "id": "113027",
+      "name": "BIOSAINS HEWAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "113"
+    },
+    {
+      "id": "113022",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "118",
+      "capacity": "48",
+      "acceptance_rate": 40.68,
+      "id_univ": "113"
+    },
+    {
+      "id": "113014",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "34",
+      "capacity": "43",
+      "acceptance_rate": 100,
+      "id_univ": "113"
+    },
+    {
+      "id": "113013",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "405",
+      "capacity": "65",
+      "acceptance_rate": 16.05,
+      "id_univ": "113"
+    },
+    {
+      "id": "113015",
+      "name": "ILMU ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "148",
+      "capacity": "75",
+      "acceptance_rate": 50.68,
+      "id_univ": "113"
+    },
+    {
+      "id": "113020",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "131",
+      "capacity": "80",
+      "acceptance_rate": 61.07,
+      "id_univ": "113"
+    },
+    {
+      "id": "113011",
+      "name": "ILMU KELAUTAN",
+      "type": "Sarjana",
+      "interest": "17",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "113"
+    },
+    {
+      "id": "113017",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "102",
+      "capacity": "70",
+      "acceptance_rate": 68.63,
+      "id_univ": "113"
+    },
+    {
+      "id": "113007",
+      "name": "KESEHATAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "329",
+      "capacity": "80",
+      "acceptance_rate": 24.32,
+      "id_univ": "113"
+    },
+    {
+      "id": "113023",
+      "name": "KESELAMATAN DAN KESEHATAN KERJA",
+      "type": "Sarjana",
+      "interest": "304",
+      "capacity": "48",
+      "acceptance_rate": 15.79,
+      "id_univ": "113"
+    },
+    {
+      "id": "113018",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "191",
+      "capacity": "80",
+      "acceptance_rate": 41.88,
+      "id_univ": "113"
+    },
+    {
+      "id": "113006",
+      "name": "PERIKANAN",
+      "type": "Sarjana",
+      "interest": "50",
+      "capacity": "30",
+      "acceptance_rate": 60,
+      "id_univ": "113"
+    },
+    {
+      "id": "113021",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "29",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "113"
+    },
+    {
+      "id": "113026",
+      "name": "SAINS KEOLAHRAGAAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "113"
+    },
+    {
+      "id": "113016",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "112",
+      "capacity": "60",
+      "acceptance_rate": 53.57,
+      "id_univ": "113"
+    },
+    {
+      "id": "113009",
+      "name": "SUMBER DAYA AKUATIK",
+      "type": "Sarjana",
+      "interest": "26",
+      "capacity": "27",
+      "acceptance_rate": 100,
+      "id_univ": "113"
+    },
+    {
+      "id": "113003",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "135",
+      "capacity": "55",
+      "acceptance_rate": 40.74,
+      "id_univ": "113"
+    },
+    {
+      "id": "113025",
+      "name": "TEKNIK INFRASRUKTUR DAN LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "113"
+    },
+    {
+      "id": "113002",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "131",
+      "capacity": "55",
+      "acceptance_rate": 41.98,
+      "id_univ": "113"
+    },
+    {
+      "id": "113001",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "118",
+      "capacity": "65",
+      "acceptance_rate": 55.08,
+      "id_univ": "113"
+    },
+    {
+      "id": "113010",
+      "name": "TEKNOLOGI HASIL PERTANIAN",
+      "type": "Sarjana",
+      "interest": "55",
+      "capacity": "60",
+      "acceptance_rate": 100,
+      "id_univ": "113"
+    },
+    {
+      "id": "113012",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "179",
+      "capacity": "60",
+      "acceptance_rate": 33.52,
+      "id_univ": "113"
+    }
+  ]
+}

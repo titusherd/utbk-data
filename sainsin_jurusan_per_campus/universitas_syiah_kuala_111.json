@@ -1,0 +1,724 @@
+{
+  "data": [
+    {
+      "id": "111008",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "379",
+      "capacity": "56",
+      "acceptance_rate": 14.78,
+      "id_univ": "111"
+    },
+    {
+      "id": "111007",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "248",
+      "capacity": "42",
+      "acceptance_rate": 16.94,
+      "id_univ": "111"
+    },
+    {
+      "id": "111034",
+      "name": "AGROTEKNOLOGI (PSDKU GAYO LUES)",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "14",
+      "acceptance_rate": 93.33,
+      "id_univ": "111"
+    },
+    {
+      "id": "111043",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "863",
+      "capacity": "70",
+      "acceptance_rate": 8.11,
+      "id_univ": "111"
+    },
+    {
+      "id": "111075",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "981",
+      "capacity": "28",
+      "acceptance_rate": 2.85,
+      "id_univ": "111"
+    },
+    {
+      "id": "111065",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "1648",
+      "capacity": "28",
+      "acceptance_rate": 1.7,
+      "id_univ": "111"
+    },
+    {
+      "id": "111005",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "282",
+      "capacity": "56",
+      "acceptance_rate": 19.86,
+      "id_univ": "111"
+    },
+    {
+      "id": "111054",
+      "name": "BIMBINGAN KONSELING",
+      "type": "Sarjana",
+      "interest": "1071",
+      "capacity": "53",
+      "acceptance_rate": 4.95,
+      "id_univ": "111"
+    },
+    {
+      "id": "111022",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "142",
+      "capacity": "28",
+      "acceptance_rate": 19.72,
+      "id_univ": "111"
+    },
+    {
+      "id": "111079",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "28",
+      "acceptance_rate": -1,
+      "id_univ": "111"
+    },
+    {
+      "id": "111024",
+      "name": "BUDIDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "100",
+      "capacity": "56",
+      "acceptance_rate": 56,
+      "id_univ": "111"
+    },
+    {
+      "id": "111068",
+      "name": "BUDIDAYA PETERNAKAN",
+      "type": "Diploma Tiga",
+      "interest": "416",
+      "capacity": "21",
+      "acceptance_rate": 5.05,
+      "id_univ": "111"
+    },
+    {
+      "id": "111062",
+      "name": "EKONOMI ISLAM",
+      "type": "Sarjana",
+      "interest": "321",
+      "capacity": "56",
+      "acceptance_rate": 17.45,
+      "id_univ": "111"
+    },
+    {
+      "id": "111041",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "397",
+      "capacity": "56",
+      "acceptance_rate": 14.11,
+      "id_univ": "111"
+    },
+    {
+      "id": "111027",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "1406",
+      "capacity": "32",
+      "acceptance_rate": 2.28,
+      "id_univ": "111"
+    },
+    {
+      "id": "111020",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "45",
+      "capacity": "28",
+      "acceptance_rate": 62.22,
+      "id_univ": "111"
+    },
+    {
+      "id": "111044",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "1826",
+      "capacity": "196",
+      "acceptance_rate": 10.73,
+      "id_univ": "111"
+    },
+    {
+      "id": "111023",
+      "name": "ILMU KELAUTAN",
+      "type": "Sarjana",
+      "interest": "153",
+      "capacity": "56",
+      "acceptance_rate": 36.6,
+      "id_univ": "111"
+    },
+    {
+      "id": "111017",
+      "name": "ILMU KEPERAWATAN",
+      "type": "Sarjana",
+      "interest": "1299",
+      "capacity": "126",
+      "acceptance_rate": 9.7,
+      "id_univ": "111"
+    },
+    {
+      "id": "111059",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "780",
+      "capacity": "63",
+      "acceptance_rate": 8.08,
+      "id_univ": "111"
+    },
+    {
+      "id": "111061",
+      "name": "ILMU PEMERINTAHAN",
+      "type": "Sarjana",
+      "interest": "450",
+      "capacity": "63",
+      "acceptance_rate": 14,
+      "id_univ": "111"
+    },
+    {
+      "id": "111057",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "197",
+      "capacity": "61",
+      "acceptance_rate": 30.96,
+      "id_univ": "111"
+    },
+    {
+      "id": "111032",
+      "name": "ILMU TANAH",
+      "type": "Sarjana",
+      "interest": "87",
+      "capacity": "42",
+      "acceptance_rate": 48.28,
+      "id_univ": "111"
+    },
+    {
+      "id": "111026",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "1295",
+      "capacity": "42",
+      "acceptance_rate": 3.24,
+      "id_univ": "111"
+    },
+    {
+      "id": "111039",
+      "name": "KEHUTANAN",
+      "type": "Sarjana",
+      "interest": "218",
+      "capacity": "42",
+      "acceptance_rate": 19.27,
+      "id_univ": "111"
+    },
+    {
+      "id": "111036",
+      "name": "KEHUTANAN (PSDKU GAYO LUES)",
+      "type": "Sarjana",
+      "interest": "19",
+      "capacity": "21",
+      "acceptance_rate": 100,
+      "id_univ": "111"
+    },
+    {
+      "id": "111064",
+      "name": "KESEHATAN HEWAN",
+      "type": "Diploma Tiga",
+      "interest": "446",
+      "capacity": "11",
+      "acceptance_rate": 2.47,
+      "id_univ": "111"
+    },
+    {
+      "id": "111076",
+      "name": "KEUANGAN DAN PERBANKAN",
+      "type": "Diploma Tiga",
+      "interest": "1194",
+      "capacity": "28",
+      "acceptance_rate": 2.35,
+      "id_univ": "111"
+    },
+    {
+      "id": "111021",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "80",
+      "capacity": "28",
+      "acceptance_rate": 35,
+      "id_univ": "111"
+    },
+    {
+      "id": "111042",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "1306",
+      "capacity": "70",
+      "acceptance_rate": 5.36,
+      "id_univ": "111"
+    },
+    {
+      "id": "111063",
+      "name": "MANAJEMEN (PSDKU GAYO LUES)",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "111"
+    },
+    {
+      "id": "111066",
+      "name": "MANAJEMEN AGRIBISNIS",
+      "type": "Diploma Tiga",
+      "interest": "826",
+      "capacity": "35",
+      "acceptance_rate": 4.24,
+      "id_univ": "111"
+    },
+    {
+      "id": "111077",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "1539",
+      "capacity": "28",
+      "acceptance_rate": 1.82,
+      "id_univ": "111"
+    },
+    {
+      "id": "111073",
+      "name": "MANAJEMEN PERUSAHAAN",
+      "type": "Diploma Tiga",
+      "interest": "991",
+      "capacity": "14",
+      "acceptance_rate": 1.41,
+      "id_univ": "111"
+    },
+    {
+      "id": "111019",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "79",
+      "capacity": "28",
+      "acceptance_rate": 35.44,
+      "id_univ": "111"
+    },
+    {
+      "id": "111031",
+      "name": "PEMANFAATAN SUMBERDAYA PERIKANAN",
+      "type": "Sarjana",
+      "interest": "79",
+      "capacity": "42",
+      "acceptance_rate": 53.16,
+      "id_univ": "111"
+    },
+    {
+      "id": "111053",
+      "name": "PEND. JASMANI KESEHATAN DAN REKREASI",
+      "type": "Sarjana",
+      "interest": "312",
+      "capacity": "70",
+      "acceptance_rate": 22.44,
+      "id_univ": "111"
+    },
+    {
+      "id": "111049",
+      "name": "PENDIDIKAN BAHASA INDONESIA",
+      "type": "Sarjana",
+      "interest": "453",
+      "capacity": "56",
+      "acceptance_rate": 12.36,
+      "id_univ": "111"
+    },
+    {
+      "id": "111050",
+      "name": "PENDIDIKAN BAHASA INGGRIS",
+      "type": "Sarjana",
+      "interest": "471",
+      "capacity": "56",
+      "acceptance_rate": 11.89,
+      "id_univ": "111"
+    },
+    {
+      "id": "111012",
+      "name": "PENDIDIKAN BIOLOGI",
+      "type": "Sarjana",
+      "interest": "224",
+      "capacity": "42",
+      "acceptance_rate": 18.75,
+      "id_univ": "111"
+    },
+    {
+      "id": "111035",
+      "name": "PENDIDIKAN BIOLOGI  (PDSKU GAYO LUES)",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "111"
+    },
+    {
+      "id": "111016",
+      "name": "PENDIDIKAN DOKTER",
+      "type": "Sarjana",
+      "interest": "1882",
+      "capacity": "88",
+      "acceptance_rate": 4.68,
+      "id_univ": "111"
+    },
+    {
+      "id": "111018",
+      "name": "PENDIDIKAN DOKTER GIGI",
+      "type": "Sarjana",
+      "interest": "969",
+      "capacity": "35",
+      "acceptance_rate": 3.61,
+      "id_univ": "111"
+    },
+    {
+      "id": "111001",
+      "name": "PENDIDIKAN DOKTER HEWAN",
+      "type": "Sarjana",
+      "interest": "488",
+      "capacity": "84",
+      "acceptance_rate": 17.21,
+      "id_univ": "111"
+    },
+    {
+      "id": "111047",
+      "name": "PENDIDIKAN EKONOMI",
+      "type": "Sarjana",
+      "interest": "190",
+      "capacity": "56",
+      "acceptance_rate": 29.47,
+      "id_univ": "111"
+    },
+    {
+      "id": "111014",
+      "name": "PENDIDIKAN FISIKA",
+      "type": "Sarjana",
+      "interest": "53",
+      "capacity": "42",
+      "acceptance_rate": 79.25,
+      "id_univ": "111"
+    },
+    {
+      "id": "111048",
+      "name": "PENDIDIKAN GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "184",
+      "capacity": "56",
+      "acceptance_rate": 30.43,
+      "id_univ": "111"
+    },
+    {
+      "id": "111060",
+      "name": "PENDIDIKAN GURU PAUD",
+      "type": "Sarjana",
+      "interest": "309",
+      "capacity": "49",
+      "acceptance_rate": 15.86,
+      "id_univ": "111"
+    },
+    {
+      "id": "111055",
+      "name": "PENDIDIKAN GURU SEKOLAH DASAR",
+      "type": "Sarjana",
+      "interest": "1066",
+      "capacity": "81",
+      "acceptance_rate": 7.6,
+      "id_univ": "111"
+    },
+    {
+      "id": "111052",
+      "name": "PENDIDIKAN KESEJAHTERAAN KELUARGA",
+      "type": "Sarjana",
+      "interest": "362",
+      "capacity": "56",
+      "acceptance_rate": 15.47,
+      "id_univ": "111"
+    },
+    {
+      "id": "111015",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "70",
+      "capacity": "42",
+      "acceptance_rate": 60,
+      "id_univ": "111"
+    },
+    {
+      "id": "111013",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "186",
+      "capacity": "42",
+      "acceptance_rate": 22.58,
+      "id_univ": "111"
+    },
+    {
+      "id": "111045",
+      "name": "PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN",
+      "type": "Sarjana",
+      "interest": "400",
+      "capacity": "49",
+      "acceptance_rate": 12.25,
+      "id_univ": "111"
+    },
+    {
+      "id": "111046",
+      "name": "PENDIDIKAN SEJARAH",
+      "type": "Sarjana",
+      "interest": "241",
+      "capacity": "42",
+      "acceptance_rate": 17.43,
+      "id_univ": "111"
+    },
+    {
+      "id": "111051",
+      "name": "PENDIDIKAN SENI DRAMA TARI DAN MUSIK",
+      "type": "Sarjana",
+      "interest": "111",
+      "capacity": "42",
+      "acceptance_rate": 37.84,
+      "id_univ": "111"
+    },
+    {
+      "id": "111038",
+      "name": "PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "415",
+      "capacity": "42",
+      "acceptance_rate": 10.12,
+      "id_univ": "111"
+    },
+    {
+      "id": "111009",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "141",
+      "capacity": "51",
+      "acceptance_rate": 36.17,
+      "id_univ": "111"
+    },
+    {
+      "id": "111037",
+      "name": "PROTEKSI TANAMAN",
+      "type": "Sarjana",
+      "interest": "55",
+      "capacity": "28",
+      "acceptance_rate": 50.91,
+      "id_univ": "111"
+    },
+    {
+      "id": "111056",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "700",
+      "capacity": "28",
+      "acceptance_rate": 4,
+      "id_univ": "111"
+    },
+    {
+      "id": "111072",
+      "name": "SEKRETARI",
+      "type": "Diploma Tiga",
+      "interest": "402",
+      "capacity": "14",
+      "acceptance_rate": 3.48,
+      "id_univ": "111"
+    },
+    {
+      "id": "111058",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "186",
+      "capacity": "47",
+      "acceptance_rate": 25.27,
+      "id_univ": "111"
+    },
+    {
+      "id": "111030",
+      "name": "STATISTIKA",
+      "type": "Sarjana",
+      "interest": "262",
+      "capacity": "42",
+      "acceptance_rate": 16.03,
+      "id_univ": "111"
+    },
+    {
+      "id": "111006",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "349",
+      "capacity": "56",
+      "acceptance_rate": 16.05,
+      "id_univ": "111"
+    },
+    {
+      "id": "111028",
+      "name": "TEKNIK GEOFISIKA",
+      "type": "Sarjana",
+      "interest": "116",
+      "capacity": "28",
+      "acceptance_rate": 24.14,
+      "id_univ": "111"
+    },
+    {
+      "id": "111033",
+      "name": "TEKNIK GEOLOGI",
+      "type": "Sarjana",
+      "interest": "264",
+      "capacity": "28",
+      "acceptance_rate": 10.61,
+      "id_univ": "111"
+    },
+    {
+      "id": "111025",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "566",
+      "capacity": "42",
+      "acceptance_rate": 7.42,
+      "id_univ": "111"
+    },
+    {
+      "id": "111004",
+      "name": "TEKNIK KIMIA",
+      "type": "Sarjana",
+      "interest": "208",
+      "capacity": "63",
+      "acceptance_rate": 30.29,
+      "id_univ": "111"
+    },
+    {
+      "id": "111040",
+      "name": "TEKNIK KOMPUTER",
+      "type": "Sarjana",
+      "interest": "891",
+      "capacity": "56",
+      "acceptance_rate": 6.29,
+      "id_univ": "111"
+    },
+    {
+      "id": "111082",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "21",
+      "acceptance_rate": -1,
+      "id_univ": "111"
+    },
+    {
+      "id": "111067",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "304",
+      "capacity": "14",
+      "acceptance_rate": 4.61,
+      "id_univ": "111"
+    },
+    {
+      "id": "111003",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "311",
+      "capacity": "42",
+      "acceptance_rate": 13.5,
+      "id_univ": "111"
+    },
+    {
+      "id": "111069",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "368",
+      "capacity": "14",
+      "acceptance_rate": 3.8,
+      "id_univ": "111"
+    },
+    {
+      "id": "111081",
+      "name": "TEKNIK PERMINYAKAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "21",
+      "acceptance_rate": -1,
+      "id_univ": "111"
+    },
+    {
+      "id": "111029",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Sarjana",
+      "interest": "966",
+      "capacity": "42",
+      "acceptance_rate": 4.35,
+      "id_univ": "111"
+    },
+    {
+      "id": "111011",
+      "name": "TEKNIK PERTANIAN",
+      "type": "Sarjana",
+      "interest": "268",
+      "capacity": "49",
+      "acceptance_rate": 18.28,
+      "id_univ": "111"
+    },
+    {
+      "id": "111002",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "736",
+      "capacity": "98",
+      "acceptance_rate": 13.32,
+      "id_univ": "111"
+    },
+    {
+      "id": "111071",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "848",
+      "capacity": "28",
+      "acceptance_rate": 3.3,
+      "id_univ": "111"
+    },
+    {
+      "id": "111080",
+      "name": "TEKNIK SUMBER DAYA AIR",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "21",
+      "acceptance_rate": -1,
+      "id_univ": "111"
+    },
+    {
+      "id": "111078",
+      "name": "TEKNOLOGI INDUSTRI HASIL PERIKANAN",
+      "type": "Sarjana",
+      "interest": "74",
+      "capacity": "18",
+      "acceptance_rate": 24.32,
+      "id_univ": "111"
+    },
+    {
+      "id": "111010",
+      "name": "TEKNOLOGI PANGAN DAN HASIL PERTANIAN",
+      "type": "Sarjana",
+      "interest": "175",
+      "capacity": "56",
+      "acceptance_rate": 32,
+      "id_univ": "111"
+    }
+  ]
+}

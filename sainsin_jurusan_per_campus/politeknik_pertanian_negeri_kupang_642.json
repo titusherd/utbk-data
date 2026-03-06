@@ -1,0 +1,121 @@
+{
+  "data": [
+    {
+      "id": "642005",
+      "name": "AGRIBISNIS PERIKANAN",
+      "type": "Sarjana Terapan",
+      "interest": "9",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642014",
+      "name": "KESEHATAN HEWAN",
+      "type": "Diploma Tiga",
+      "interest": "76",
+      "capacity": "40",
+      "acceptance_rate": 52.63,
+      "id_univ": "642"
+    },
+    {
+      "id": "642013",
+      "name": "MANAJEMEN PERTANIAN LAHAN KERING",
+      "type": "Diploma Tiga",
+      "interest": "20",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642008",
+      "name": "MANAJEMEN SUMBER DAYA HUTAN",
+      "type": "Diploma Tiga",
+      "interest": "20",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642010",
+      "name": "PENGELOLAAN AGRIBISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "40",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642004",
+      "name": "PENGELOLAAN HUTAN",
+      "type": "Sarjana Terapan",
+      "interest": "37",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642001",
+      "name": "PENYULUHAN PERTANIAN LAHAN KERING",
+      "type": "Sarjana Terapan",
+      "interest": "77",
+      "capacity": "50",
+      "acceptance_rate": 64.94,
+      "id_univ": "642"
+    },
+    {
+      "id": "642012",
+      "name": "PRODUKSI TERNAK",
+      "type": "Diploma Tiga",
+      "interest": "17",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642007",
+      "name": "TANAMAN PANGAN DAN HORTIKULTURA",
+      "type": "Diploma Tiga",
+      "interest": "14",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642011",
+      "name": "TEKNOLOGI BUDIDAYA PERIKANAN",
+      "type": "Diploma Tiga",
+      "interest": "19",
+      "capacity": "12",
+      "acceptance_rate": 63.16,
+      "id_univ": "642"
+    },
+    {
+      "id": "642002",
+      "name": "TEKNOLOGI INDUSTRI HORTIKULTURA",
+      "type": "Sarjana Terapan",
+      "interest": "17",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    },
+    {
+      "id": "642003",
+      "name": "TEKNOLOGI PAKAN TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "53",
+      "capacity": "48",
+      "acceptance_rate": 90.57,
+      "id_univ": "642"
+    },
+    {
+      "id": "642006",
+      "name": "TEKNOLOGI REKAYASA PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "13",
+      "capacity": "16",
+      "acceptance_rate": 100,
+      "id_univ": "642"
+    }
+  ]
+}

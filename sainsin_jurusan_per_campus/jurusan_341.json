@@ -1,0 +1,616 @@
+{
+  "data": [
+    {
+      "id": "341001",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "1171",
+      "capacity": "45",
+      "acceptance_rate": 3.84,
+      "id_univ": "341"
+    },
+    {
+      "id": "341002",
+      "name": "AGRONOMI DAN HORTIKULTURA",
+      "type": "Sarjana",
+      "interest": "809",
+      "capacity": "68",
+      "acceptance_rate": 8.41,
+      "id_univ": "341"
+    },
+    {
+      "id": "341039",
+      "name": "AKTUARIA",
+      "type": "Sarjana",
+      "interest": "501",
+      "capacity": "29",
+      "acceptance_rate": 5.79,
+      "id_univ": "341"
+    },
+    {
+      "id": "341059",
+      "name": "AKUNTANSI",
+      "type": "Sarjana Terapan",
+      "interest": "3230",
+      "capacity": "84",
+      "acceptance_rate": 2.6,
+      "id_univ": "341"
+    },
+    {
+      "id": "341057",
+      "name": "ANALISIS KIMIA",
+      "type": "Sarjana Terapan",
+      "interest": "1784",
+      "capacity": "42",
+      "acceptance_rate": 2.35,
+      "id_univ": "341"
+    },
+    {
+      "id": "341003",
+      "name": "ARSITEKTUR LANSKAP",
+      "type": "Sarjana",
+      "interest": "537",
+      "capacity": "30",
+      "acceptance_rate": 5.59,
+      "id_univ": "341"
+    },
+    {
+      "id": "341071",
+      "name": "BIOINFORMATIKA",
+      "type": "Sarjana",
+      "interest": "284",
+      "capacity": "15",
+      "acceptance_rate": 5.28,
+      "id_univ": "341"
+    },
+    {
+      "id": "341004",
+      "name": "BIOKIMIA",
+      "type": "Sarjana",
+      "interest": "497",
+      "capacity": "33",
+      "acceptance_rate": 6.64,
+      "id_univ": "341"
+    },
+    {
+      "id": "341005",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "354",
+      "capacity": "33",
+      "acceptance_rate": 9.32,
+      "id_univ": "341"
+    },
+    {
+      "id": "341037",
+      "name": "BISNIS",
+      "type": "Sarjana",
+      "interest": "1991",
+      "capacity": "72",
+      "acceptance_rate": 3.62,
+      "id_univ": "341"
+    },
+    {
+      "id": "341023",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "724",
+      "capacity": "39",
+      "acceptance_rate": 5.39,
+      "id_univ": "341"
+    },
+    {
+      "id": "341006",
+      "name": "EKONOMI SUMBERDAYA DAN LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "727",
+      "capacity": "39",
+      "acceptance_rate": 5.36,
+      "id_univ": "341"
+    },
+    {
+      "id": "341044",
+      "name": "EKOWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "1360",
+      "capacity": "30",
+      "acceptance_rate": 2.21,
+      "id_univ": "341"
+    },
+    {
+      "id": "341045",
+      "name": "EKOWISATA (KAMPUS SUKABUMI)",
+      "type": "Sarjana Terapan",
+      "interest": "524",
+      "capacity": "27",
+      "acceptance_rate": 5.15,
+      "id_univ": "341"
+    },
+    {
+      "id": "341035",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "211",
+      "capacity": "36",
+      "acceptance_rate": 17.06,
+      "id_univ": "341"
+    },
+    {
+      "id": "341007",
+      "name": "ILMU DAN TEKNOLOGI KELAUTAN",
+      "type": "Sarjana",
+      "interest": "511",
+      "capacity": "39",
+      "acceptance_rate": 7.63,
+      "id_univ": "341"
+    },
+    {
+      "id": "341026",
+      "name": "ILMU EKONOMI SYARIAH",
+      "type": "Sarjana",
+      "interest": "639",
+      "capacity": "39",
+      "acceptance_rate": 6.1,
+      "id_univ": "341"
+    },
+    {
+      "id": "341025",
+      "name": "ILMU GIZI",
+      "type": "Sarjana",
+      "interest": "1229",
+      "capacity": "30",
+      "acceptance_rate": 2.44,
+      "id_univ": "341"
+    },
+    {
+      "id": "341036",
+      "name": "ILMU KELUARGA DAN KONSUMEN",
+      "type": "Sarjana",
+      "interest": "747",
+      "capacity": "36",
+      "acceptance_rate": 4.82,
+      "id_univ": "341"
+    },
+    {
+      "id": "341008",
+      "name": "ILMU KOMPUTER",
+      "type": "Sarjana",
+      "interest": "1532",
+      "capacity": "51",
+      "acceptance_rate": 3.33,
+      "id_univ": "341"
+    },
+    {
+      "id": "341072",
+      "name": "KECERDASAN BUATAN",
+      "type": "Sarjana",
+      "interest": "930",
+      "capacity": "21",
+      "acceptance_rate": 2.26,
+      "id_univ": "341"
+    },
+    {
+      "id": "341063",
+      "name": "KEDOKTERAN",
+      "type": "Sarjana",
+      "interest": "826",
+      "capacity": "15",
+      "acceptance_rate": 1.82,
+      "id_univ": "341"
+    },
+    {
+      "id": "341009",
+      "name": "KEDOKTERAN HEWAN",
+      "type": "Sarjana",
+      "interest": "966",
+      "capacity": "66",
+      "acceptance_rate": 6.83,
+      "id_univ": "341"
+    },
+    {
+      "id": "341010",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "360",
+      "capacity": "36",
+      "acceptance_rate": 10,
+      "id_univ": "341"
+    },
+    {
+      "id": "341011",
+      "name": "KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "1558",
+      "capacity": "53",
+      "acceptance_rate": 3.4,
+      "id_univ": "341"
+    },
+    {
+      "id": "341042",
+      "name": "KOMUNIKASI DIGITAL DAN MEDIA",
+      "type": "Sarjana Terapan",
+      "interest": "4727",
+      "capacity": "63",
+      "acceptance_rate": 1.33,
+      "id_univ": "341"
+    },
+    {
+      "id": "341043",
+      "name": "KOMUNIKASI DIGITAL DAN MEDIA (KAMPUS SUKABUMI)",
+      "type": "Sarjana Terapan",
+      "interest": "858",
+      "capacity": "41",
+      "acceptance_rate": 4.78,
+      "id_univ": "341"
+    },
+    {
+      "id": "341012",
+      "name": "KONSERVASI SUMBERDAYA HUTAN DAN EKOWISATA",
+      "type": "Sarjana",
+      "interest": "705",
+      "capacity": "42",
+      "acceptance_rate": 5.96,
+      "id_univ": "341"
+    },
+    {
+      "id": "341024",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "1301",
+      "capacity": "39",
+      "acceptance_rate": 3,
+      "id_univ": "341"
+    },
+    {
+      "id": "341054",
+      "name": "MANAJEMEN AGRIBISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "3135",
+      "capacity": "84",
+      "acceptance_rate": 2.68,
+      "id_univ": "341"
+    },
+    {
+      "id": "341055",
+      "name": "MANAJEMEN AGRIBISNIS (KAMPUS SUKABUMI)",
+      "type": "Sarjana Terapan",
+      "interest": "739",
+      "capacity": "27",
+      "acceptance_rate": 3.65,
+      "id_univ": "341"
+    },
+    {
+      "id": "341013",
+      "name": "MANAJEMEN HUTAN",
+      "type": "Sarjana",
+      "interest": "555",
+      "capacity": "42",
+      "acceptance_rate": 7.57,
+      "id_univ": "341"
+    },
+    {
+      "id": "341056",
+      "name": "MANAJEMEN INDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "2278",
+      "capacity": "42",
+      "acceptance_rate": 1.84,
+      "id_univ": "341"
+    },
+    {
+      "id": "341049",
+      "name": "MANAJEMEN INDUSTRI JASA MAKANAN DAN GIZI",
+      "type": "Sarjana Terapan",
+      "interest": "2456",
+      "capacity": "42",
+      "acceptance_rate": 1.71,
+      "id_univ": "341"
+    },
+    {
+      "id": "341027",
+      "name": "MANAJEMEN SUMBERDAYA LAHAN",
+      "type": "Sarjana",
+      "interest": "439",
+      "capacity": "27",
+      "acceptance_rate": 6.15,
+      "id_univ": "341"
+    },
+    {
+      "id": "341029",
+      "name": "MANAJEMEN SUMBERDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "348",
+      "capacity": "30",
+      "acceptance_rate": 8.62,
+      "id_univ": "341"
+    },
+    {
+      "id": "341034",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "276",
+      "capacity": "33",
+      "acceptance_rate": 11.96,
+      "id_univ": "341"
+    },
+    {
+      "id": "341033",
+      "name": "METEOROLOGI TERAPAN",
+      "type": "Sarjana",
+      "interest": "393",
+      "capacity": "30",
+      "acceptance_rate": 7.63,
+      "id_univ": "341"
+    },
+    {
+      "id": "341019",
+      "name": "NUTRISI DAN TEKNOLOGI PAKAN",
+      "type": "Sarjana",
+      "interest": "681",
+      "capacity": "48",
+      "acceptance_rate": 7.05,
+      "id_univ": "341"
+    },
+    {
+      "id": "341060",
+      "name": "PARAMEDIK VETERINER",
+      "type": "Sarjana Terapan",
+      "interest": "806",
+      "capacity": "26",
+      "acceptance_rate": 3.23,
+      "id_univ": "341"
+    },
+    {
+      "id": "341073",
+      "name": "PEMULIAAN TANAMAN DAN TEKNOLOGI BENIH",
+      "type": "Sarjana Terapan",
+      "interest": "-1",
+      "capacity": "21",
+      "acceptance_rate": -1,
+      "id_univ": "341"
+    },
+    {
+      "id": "341028",
+      "name": "PROTEKSI TANAMAN",
+      "type": "Sarjana",
+      "interest": "303",
+      "capacity": "30",
+      "acceptance_rate": 9.9,
+      "id_univ": "341"
+    },
+    {
+      "id": "341064",
+      "name": "SAINS BIOMEDIS",
+      "type": "Sarjana",
+      "interest": "499",
+      "capacity": "15",
+      "acceptance_rate": 3.01,
+      "id_univ": "341"
+    },
+    {
+      "id": "341032",
+      "name": "SILVIKULTUR",
+      "type": "Sarjana",
+      "interest": "445",
+      "capacity": "33",
+      "acceptance_rate": 7.42,
+      "id_univ": "341"
+    },
+    {
+      "id": "341070",
+      "name": "SMART AGRICULTURE",
+      "type": "Sarjana",
+      "interest": "527",
+      "capacity": "12",
+      "acceptance_rate": 2.28,
+      "id_univ": "341"
+    },
+    {
+      "id": "341014",
+      "name": "STATISTIKA DAN SAINS DATA",
+      "type": "Sarjana",
+      "interest": "858",
+      "capacity": "36",
+      "acceptance_rate": 4.2,
+      "id_univ": "341"
+    },
+    {
+      "id": "341048",
+      "name": "SUPERVISOR JAMINAN MUTU PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "1511",
+      "capacity": "42",
+      "acceptance_rate": 2.78,
+      "id_univ": "341"
+    },
+    {
+      "id": "341058",
+      "name": "TEKNIK DAN MANAJEMEN LINGKUNGAN",
+      "type": "Sarjana Terapan",
+      "interest": "2360",
+      "capacity": "42",
+      "acceptance_rate": 1.78,
+      "id_univ": "341"
+    },
+    {
+      "id": "341017",
+      "name": "TEKNIK INDUSTRI PERTANIAN",
+      "type": "Sarjana",
+      "interest": "1038",
+      "capacity": "39",
+      "acceptance_rate": 3.76,
+      "id_univ": "341"
+    },
+    {
+      "id": "341076",
+      "name": "TEKNIK KIMIA",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "18",
+      "acceptance_rate": -1,
+      "id_univ": "341"
+    },
+    {
+      "id": "341074",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "18",
+      "acceptance_rate": -1,
+      "id_univ": "341"
+    },
+    {
+      "id": "341015",
+      "name": "TEKNIK PERTANIAN DAN BIOSISTEM",
+      "type": "Sarjana",
+      "interest": "663",
+      "capacity": "36",
+      "acceptance_rate": 5.43,
+      "id_univ": "341"
+    },
+    {
+      "id": "341021",
+      "name": "TEKNIK SIPIL DAN LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "1204",
+      "capacity": "30",
+      "acceptance_rate": 2.49,
+      "id_univ": "341"
+    },
+    {
+      "id": "341050",
+      "name": "TEKNOLOGI DAN MANAJEMEN PEMBENIHAN IKAN",
+      "type": "Sarjana Terapan",
+      "interest": "604",
+      "capacity": "21",
+      "acceptance_rate": 3.48,
+      "id_univ": "341"
+    },
+    {
+      "id": "341051",
+      "name": "TEKNOLOGI DAN MANAJEMEN PEMBENIHAN IKAN (KAMPUS SUKABUMI)",
+      "type": "Sarjana Terapan",
+      "interest": "242",
+      "capacity": "21",
+      "acceptance_rate": 8.68,
+      "id_univ": "341"
+    },
+    {
+      "id": "341022",
+      "name": "TEKNOLOGI DAN MANAJEMEN PERIKANAN BUDIDAYA",
+      "type": "Sarjana",
+      "interest": "324",
+      "capacity": "36",
+      "acceptance_rate": 11.11,
+      "id_univ": "341"
+    },
+    {
+      "id": "341031",
+      "name": "TEKNOLOGI DAN MANAJEMEN PERIKANAN TANGKAP",
+      "type": "Sarjana",
+      "interest": "432",
+      "capacity": "36",
+      "acceptance_rate": 8.33,
+      "id_univ": "341"
+    },
+    {
+      "id": "341061",
+      "name": "TEKNOLOGI DAN MANAJEMEN PRODUKSI PERKEBUNAN",
+      "type": "Sarjana Terapan",
+      "interest": "961",
+      "capacity": "32",
+      "acceptance_rate": 3.33,
+      "id_univ": "341"
+    },
+    {
+      "id": "341052",
+      "name": "TEKNOLOGI DAN MANAJEMEN TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "995",
+      "capacity": "21",
+      "acceptance_rate": 2.11,
+      "id_univ": "341"
+    },
+    {
+      "id": "341053",
+      "name": "TEKNOLOGI DAN MANAJEMEN TERNAK (KAMPUS SUKABUMI)",
+      "type": "Sarjana Terapan",
+      "interest": "372",
+      "capacity": "21",
+      "acceptance_rate": 5.65,
+      "id_univ": "341"
+    },
+    {
+      "id": "341016",
+      "name": "TEKNOLOGI HASIL HUTAN",
+      "type": "Sarjana",
+      "interest": "370",
+      "capacity": "33",
+      "acceptance_rate": 8.92,
+      "id_univ": "341"
+    },
+    {
+      "id": "341030",
+      "name": "TEKNOLOGI HASIL PERAIRAN",
+      "type": "Sarjana",
+      "interest": "260",
+      "capacity": "30",
+      "acceptance_rate": 11.54,
+      "id_univ": "341"
+    },
+    {
+      "id": "341038",
+      "name": "TEKNOLOGI HASIL TERNAK",
+      "type": "Sarjana",
+      "interest": "477",
+      "capacity": "30",
+      "acceptance_rate": 6.29,
+      "id_univ": "341"
+    },
+    {
+      "id": "341018",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "1538",
+      "capacity": "39",
+      "acceptance_rate": 2.54,
+      "id_univ": "341"
+    },
+    {
+      "id": "341062",
+      "name": "TEKNOLOGI PRODUKSI DAN PENGEMBANGAN MASYARAKAT PERTANIAN",
+      "type": "Sarjana Terapan",
+      "interest": "889",
+      "capacity": "21",
+      "acceptance_rate": 2.36,
+      "id_univ": "341"
+    },
+    {
+      "id": "341020",
+      "name": "TEKNOLOGI PRODUKSI TERNAK",
+      "type": "Sarjana",
+      "interest": "460",
+      "capacity": "36",
+      "acceptance_rate": 7.83,
+      "id_univ": "341"
+    },
+    {
+      "id": "341047",
+      "name": "TEKNOLOGI REKAYASA KOMPUTER",
+      "type": "Sarjana Terapan",
+      "interest": "1366",
+      "capacity": "42",
+      "acceptance_rate": 3.07,
+      "id_univ": "341"
+    },
+    {
+      "id": "341046",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "1638",
+      "capacity": "42",
+      "acceptance_rate": 2.56,
+      "id_univ": "341"
+    }
+  ]
+}

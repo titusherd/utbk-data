@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "id": "483004",
+      "name": "KEPERAWATAN",
+      "type": "Diploma Tiga",
+      "interest": "291",
+      "capacity": "60",
+      "acceptance_rate": 20.62,
+      "id_univ": "483"
+    },
+    {
+      "id": "483007",
+      "name": "PROMOSI KESEHATAN",
+      "type": "Sarjana Terapan",
+      "interest": "76",
+      "capacity": "28",
+      "acceptance_rate": 36.84,
+      "id_univ": "483"
+    },
+    {
+      "id": "483003",
+      "name": "TEKNIK BANGUNAN KAPAL",
+      "type": "Diploma Tiga",
+      "interest": "21",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "483"
+    },
+    {
+      "id": "483002",
+      "name": "TEKNIK LISTRIK INDUSTRI",
+      "type": "Diploma Tiga",
+      "interest": "41",
+      "capacity": "24",
+      "acceptance_rate": 58.54,
+      "id_univ": "483"
+    },
+    {
+      "id": "483001",
+      "name": "TEKNIK MESIN ALAT BERAT",
+      "type": "Diploma Tiga",
+      "interest": "48",
+      "capacity": "28",
+      "acceptance_rate": 58.33,
+      "id_univ": "483"
+    },
+    {
+      "id": "483005",
+      "name": "TEKNOLOGI REKAYASA KESELAMATAN",
+      "type": "Sarjana Terapan",
+      "interest": "31",
+      "capacity": "28",
+      "acceptance_rate": 90.32,
+      "id_univ": "483"
+    },
+    {
+      "id": "483006",
+      "name": "TEKNOLOGI REKAYASA OTOMASI",
+      "type": "Sarjana Terapan",
+      "interest": "9",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "483"
+    }
+  ]
+}

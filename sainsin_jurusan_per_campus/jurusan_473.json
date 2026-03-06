@@ -1,0 +1,139 @@
+{
+  "data": [
+    {
+      "id": "473008",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "619",
+      "capacity": "48",
+      "acceptance_rate": 7.75,
+      "id_univ": "473"
+    },
+    {
+      "id": "473002",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "305",
+      "capacity": "48",
+      "acceptance_rate": 15.74,
+      "id_univ": "473"
+    },
+    {
+      "id": "473006",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "370",
+      "capacity": "48",
+      "acceptance_rate": 12.97,
+      "id_univ": "473"
+    },
+    {
+      "id": "473011",
+      "name": "AKUNTANSI SEKTOR PUBLIK",
+      "type": "Sarjana Terapan",
+      "interest": "139",
+      "capacity": "36",
+      "acceptance_rate": 25.9,
+      "id_univ": "473"
+    },
+    {
+      "id": "473005",
+      "name": "BAHASA INGGRIS",
+      "type": "Diploma Tiga",
+      "interest": "137",
+      "capacity": "36",
+      "acceptance_rate": 26.28,
+      "id_univ": "473"
+    },
+    {
+      "id": "473015",
+      "name": "BAHASA INGGRIS UNTUK KOMUNIKASI BISNIS DAN PROFESIONAL",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "473"
+    },
+    {
+      "id": "473012",
+      "name": "PEMASARAN DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "138",
+      "capacity": "24",
+      "acceptance_rate": 17.39,
+      "id_univ": "473"
+    },
+    {
+      "id": "473001",
+      "name": "PERKERETAAPIAN",
+      "type": "Sarjana Terapan",
+      "interest": "1052",
+      "capacity": "48",
+      "acceptance_rate": 4.56,
+      "id_univ": "473"
+    },
+    {
+      "id": "473004",
+      "name": "TEKNIK KOMPUTER KONTROL",
+      "type": "Diploma Tiga",
+      "interest": "105",
+      "capacity": "48",
+      "acceptance_rate": 45.71,
+      "id_univ": "473"
+    },
+    {
+      "id": "473007",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "148",
+      "capacity": "48",
+      "acceptance_rate": 32.43,
+      "id_univ": "473"
+    },
+    {
+      "id": "473003",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Diploma Tiga",
+      "interest": "325",
+      "capacity": "48",
+      "acceptance_rate": 14.77,
+      "id_univ": "473"
+    },
+    {
+      "id": "473013",
+      "name": "TEKNOLOGI REKAYASA ELEKTRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "29",
+      "capacity": "24",
+      "acceptance_rate": 82.76,
+      "id_univ": "473"
+    },
+    {
+      "id": "473014",
+      "name": "TEKNOLOGI REKAYASA OTOMASI",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "473"
+    },
+    {
+      "id": "473009",
+      "name": "TEKNOLOGI REKAYASA OTOMOTIF",
+      "type": "Sarjana Terapan",
+      "interest": "82",
+      "capacity": "48",
+      "acceptance_rate": 58.54,
+      "id_univ": "473"
+    },
+    {
+      "id": "473010",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "105",
+      "capacity": "24",
+      "acceptance_rate": 22.86,
+      "id_univ": "473"
+    }
+  ]
+}

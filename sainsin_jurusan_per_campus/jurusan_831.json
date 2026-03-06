@@ -1,0 +1,130 @@
+{
+  "data": [
+    {
+      "id": "831009",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "69",
+      "capacity": "36",
+      "acceptance_rate": 52.17,
+      "id_univ": "831"
+    },
+    {
+      "id": "831007",
+      "name": "ADMINISTRASI BISNIS TERAPAN",
+      "type": "Sarjana Terapan",
+      "interest": "22",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    },
+    {
+      "id": "831008",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "69",
+      "capacity": "60",
+      "acceptance_rate": 86.96,
+      "id_univ": "831"
+    },
+    {
+      "id": "831014",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    },
+    {
+      "id": "831013",
+      "name": "AKUNTANSI SEKTOR PUBLIK",
+      "type": "Sarjana Terapan",
+      "interest": "16",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    },
+    {
+      "id": "831002",
+      "name": "MANAJEMEN PROYEK KONSTRUKSI",
+      "type": "Sarjana Terapan",
+      "interest": "19",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    },
+    {
+      "id": "831001",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana Terapan",
+      "interest": "111",
+      "capacity": "36",
+      "acceptance_rate": 32.43,
+      "id_univ": "831"
+    },
+    {
+      "id": "831003",
+      "name": "TEKNIK KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "19",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    },
+    {
+      "id": "831012",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "45",
+      "capacity": "36",
+      "acceptance_rate": 80,
+      "id_univ": "831"
+    },
+    {
+      "id": "831011",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "22",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    },
+    {
+      "id": "831004",
+      "name": "TEKNIK PRODUKSI MIGAS",
+      "type": "Sarjana Terapan",
+      "interest": "92",
+      "capacity": "24",
+      "acceptance_rate": 26.09,
+      "id_univ": "831"
+    },
+    {
+      "id": "831010",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "65",
+      "capacity": "36",
+      "acceptance_rate": 55.38,
+      "id_univ": "831"
+    },
+    {
+      "id": "831005",
+      "name": "TEKNOLOGI REKAYASA SISTEM KELISTRIKAN MINYAK DAN GAS",
+      "type": "Sarjana Terapan",
+      "interest": "22",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    },
+    {
+      "id": "831006",
+      "name": "TEKNOLOGI REKAYASA SISTEM MEKANIKAL MINYAK DAN GAS",
+      "type": "Sarjana Terapan",
+      "interest": "21",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "831"
+    }
+  ]
+}

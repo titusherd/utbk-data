@@ -1,0 +1,166 @@
+{
+  "data": [
+    {
+      "id": "471014",
+      "name": " TEKNOLOGI PRODUKSI TANAMAN PANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "24",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471001",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "134",
+      "capacity": "60",
+      "acceptance_rate": 44.78,
+      "id_univ": "471"
+    },
+    {
+      "id": "471009",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "173",
+      "capacity": "36",
+      "acceptance_rate": 20.81,
+      "id_univ": "471"
+    },
+    {
+      "id": "471016",
+      "name": "DESTINASI PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "71",
+      "capacity": "24",
+      "acceptance_rate": 33.8,
+      "id_univ": "471"
+    },
+    {
+      "id": "471004",
+      "name": "MANAJEMEN BISNIS PARIWISATA",
+      "type": "Sarjana Terapan",
+      "interest": "204",
+      "capacity": "60",
+      "acceptance_rate": 29.41,
+      "id_univ": "471"
+    },
+    {
+      "id": "471017",
+      "name": "MANAJEMEN KONSTRUKSI",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471015",
+      "name": "PENGELOLAAN PERHOTELAN",
+      "type": "Sarjana Terapan",
+      "interest": "37",
+      "capacity": "24",
+      "acceptance_rate": 64.86,
+      "id_univ": "471"
+    },
+    {
+      "id": "471012",
+      "name": "PENGEMBANGAN PRODUK AGROINDUSTRI",
+      "type": "Sarjana Terapan",
+      "interest": "16",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471003",
+      "name": "TEKNIK MANUFAKTUR KAPAL",
+      "type": "Sarjana Terapan",
+      "interest": "28",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471007",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "206",
+      "capacity": "48",
+      "acceptance_rate": 23.3,
+      "id_univ": "471"
+    },
+    {
+      "id": "471013",
+      "name": "TEKNOLOGI BUDI DAYA PERIKANAN/TEKNOLOGI AKUAKULTUR",
+      "type": "Sarjana Terapan",
+      "interest": "18",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471002",
+      "name": "TEKNOLOGI PENGOLAHAN HASIL TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "25",
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471011",
+      "name": "TEKNOLOGI PRODUKSI TERNAK",
+      "type": "Sarjana Terapan",
+      "interest": "20",
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471008",
+      "name": "TEKNOLOGI REKAYASA KOMPUTER",
+      "type": "Sarjana Terapan",
+      "interest": "61",
+      "capacity": "24",
+      "acceptance_rate": 39.34,
+      "id_univ": "471"
+    },
+    {
+      "id": "471018",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI BANGUNAN GEDUNG",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471010",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "42",
+      "capacity": "24",
+      "acceptance_rate": 57.14,
+      "id_univ": "471"
+    },
+    {
+      "id": "471005",
+      "name": "TEKNOLOGI REKAYASA MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": "25",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "471"
+    },
+    {
+      "id": "471006",
+      "name": "TEKNOLOGI REKAYASA PERANGKAT LUNAK",
+      "type": "Sarjana Terapan",
+      "interest": "110",
+      "capacity": "60",
+      "acceptance_rate": 54.55,
+      "id_univ": "471"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "data": [
+    {
+      "id": "132009",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "101",
+      "capacity": "93",
+      "acceptance_rate": 92.08,
+      "id_univ": "132"
+    },
+    {
+      "id": "132011",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "134",
+      "capacity": "150",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132010",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "198",
+      "capacity": "28",
+      "acceptance_rate": 14.14,
+      "id_univ": "132"
+    },
+    {
+      "id": "132012",
+      "name": "ILMU ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "121",
+      "capacity": "150",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132015",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "110",
+      "capacity": "98",
+      "acceptance_rate": 89.09,
+      "id_univ": "132"
+    },
+    {
+      "id": "132031",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "175",
+      "capacity": "83",
+      "acceptance_rate": 47.43,
+      "id_univ": "132"
+    },
+    {
+      "id": "132013",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "208",
+      "capacity": "150",
+      "acceptance_rate": 72.12,
+      "id_univ": "132"
+    },
+    {
+      "id": "132002",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "7",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132035",
+      "name": "PENDIDIKAN BAHASA INDONESIA",
+      "type": "Sarjana",
+      "interest": "147",
+      "capacity": "60",
+      "acceptance_rate": 40.82,
+      "id_univ": "132"
+    },
+    {
+      "id": "132020",
+      "name": "PENDIDIKAN EKONOMI",
+      "type": "Sarjana",
+      "interest": "56",
+      "capacity": "70",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132036",
+      "name": "PENDIDIKAN GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "72",
+      "capacity": "55",
+      "acceptance_rate": 76.39,
+      "id_univ": "132"
+    },
+    {
+      "id": "132008",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "26",
+      "capacity": "53",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132007",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "49",
+      "capacity": "70",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132001",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "31",
+      "capacity": "75",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132014",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "314",
+      "capacity": "93",
+      "acceptance_rate": 29.62,
+      "id_univ": "132"
+    },
+    {
+      "id": "132003",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "142",
+      "capacity": "60",
+      "acceptance_rate": 42.25,
+      "id_univ": "132"
+    },
+    {
+      "id": "132004",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "71",
+      "capacity": "75",
+      "acceptance_rate": 100,
+      "id_univ": "132"
+    },
+    {
+      "id": "132005",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "145",
+      "capacity": "60",
+      "acceptance_rate": 41.38,
+      "id_univ": "132"
+    },
+    {
+      "id": "132006",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "216",
+      "capacity": "68",
+      "acceptance_rate": 31.48,
+      "id_univ": "132"
+    }
+  ]
+}

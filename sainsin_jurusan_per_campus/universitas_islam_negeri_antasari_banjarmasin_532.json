@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": "532002",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": null,
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "532"
+    },
+    {
+      "id": "532001",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "73",
+      "capacity": "45",
+      "acceptance_rate": 61.64,
+      "id_univ": "532"
+    }
+  ]
+}

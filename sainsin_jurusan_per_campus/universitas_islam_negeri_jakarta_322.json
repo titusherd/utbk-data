@@ -1,0 +1,238 @@
+{
+  "data": [
+    {
+      "id": "322017",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "716",
+      "capacity": "97",
+      "acceptance_rate": 13.55,
+      "id_univ": "322"
+    },
+    {
+      "id": "322045",
+      "name": "BAHASA DAN SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "510",
+      "capacity": "92",
+      "acceptance_rate": 18.04,
+      "id_univ": "322"
+    },
+    {
+      "id": "322005",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "172",
+      "capacity": "77",
+      "acceptance_rate": 44.77,
+      "id_univ": "322"
+    },
+    {
+      "id": "322009",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "788",
+      "capacity": "77",
+      "acceptance_rate": 9.77,
+      "id_univ": "322"
+    },
+    {
+      "id": "322007",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "61",
+      "capacity": "47",
+      "acceptance_rate": 77.05,
+      "id_univ": "322"
+    },
+    {
+      "id": "322020",
+      "name": "ILMU EKONOMI DAN STUDI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "539",
+      "capacity": "77",
+      "acceptance_rate": 14.29,
+      "id_univ": "322"
+    },
+    {
+      "id": "322021",
+      "name": "ILMU HUBUNGAN INTERNASIONAL",
+      "type": "Sarjana",
+      "interest": "596",
+      "capacity": "90",
+      "acceptance_rate": 15.1,
+      "id_univ": "322"
+    },
+    {
+      "id": "322022",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "623",
+      "capacity": "96",
+      "acceptance_rate": 15.41,
+      "id_univ": "322"
+    },
+    {
+      "id": "322010",
+      "name": "ILMU KEPERAWATAN",
+      "type": "Sarjana",
+      "interest": "656",
+      "capacity": "77",
+      "acceptance_rate": 11.74,
+      "id_univ": "322"
+    },
+    {
+      "id": "322023",
+      "name": "ILMU PERPUSTAKAAN",
+      "type": "Sarjana",
+      "interest": "369",
+      "capacity": "92",
+      "acceptance_rate": 24.93,
+      "id_univ": "322"
+    },
+    {
+      "id": "322028",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "304",
+      "capacity": "100",
+      "acceptance_rate": 32.89,
+      "id_univ": "322"
+    },
+    {
+      "id": "322025",
+      "name": "JURNALISTIK",
+      "type": "Sarjana",
+      "interest": "405",
+      "capacity": "97",
+      "acceptance_rate": 23.95,
+      "id_univ": "322"
+    },
+    {
+      "id": "322008",
+      "name": "KESEHATAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "756",
+      "capacity": "92",
+      "acceptance_rate": 12.17,
+      "id_univ": "322"
+    },
+    {
+      "id": "322030",
+      "name": "KESEJAHTERAAN SOSIAL",
+      "type": "Sarjana",
+      "interest": "450",
+      "capacity": "90",
+      "acceptance_rate": 20,
+      "id_univ": "322"
+    },
+    {
+      "id": "322006",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "119",
+      "capacity": "62",
+      "acceptance_rate": 52.1,
+      "id_univ": "322"
+    },
+    {
+      "id": "322026",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "1009",
+      "capacity": "115",
+      "acceptance_rate": 11.4,
+      "id_univ": "322"
+    },
+    {
+      "id": "322004",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "97",
+      "capacity": "77",
+      "acceptance_rate": 79.38,
+      "id_univ": "322"
+    },
+    {
+      "id": "322011",
+      "name": "PENDIDIKAN DOKTER",
+      "type": "Sarjana",
+      "interest": "1323",
+      "capacity": "77",
+      "acceptance_rate": 5.82,
+      "id_univ": "322"
+    },
+    {
+      "id": "322014",
+      "name": "PENDIDIKAN KIMIA",
+      "type": "Sarjana",
+      "interest": "54",
+      "capacity": "47",
+      "acceptance_rate": 87.04,
+      "id_univ": "322"
+    },
+    {
+      "id": "322012",
+      "name": "PENDIDIKAN MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "124",
+      "capacity": "77",
+      "acceptance_rate": 62.1,
+      "id_univ": "322"
+    },
+    {
+      "id": "322031",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "1383",
+      "capacity": "182",
+      "acceptance_rate": 13.16,
+      "id_univ": "322"
+    },
+    {
+      "id": "322003",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "749",
+      "capacity": "92",
+      "acceptance_rate": 12.28,
+      "id_univ": "322"
+    },
+    {
+      "id": "322001",
+      "name": "SOSIAL EKONOMI PERTANIAN / AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "319",
+      "capacity": "77",
+      "acceptance_rate": 24.14,
+      "id_univ": "322"
+    },
+    {
+      "id": "322044",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "390",
+      "capacity": "100",
+      "acceptance_rate": 25.64,
+      "id_univ": "322"
+    },
+    {
+      "id": "322002",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "836",
+      "capacity": "77",
+      "acceptance_rate": 9.21,
+      "id_univ": "322"
+    },
+    {
+      "id": "322016",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Sarjana",
+      "interest": "425",
+      "capacity": "62",
+      "acceptance_rate": 14.59,
+      "id_univ": "322"
+    }
+  ]
+}

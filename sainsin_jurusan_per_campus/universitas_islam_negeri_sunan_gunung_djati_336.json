@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": "336016",
+      "name": "ADMINISTRASI PUBLIK",
+      "type": "Sarjana",
+      "interest": "610",
+      "capacity": "80",
+      "acceptance_rate": 13.11,
+      "id_univ": "336"
+    },
+    {
+      "id": "336008",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "197",
+      "capacity": "36",
+      "acceptance_rate": 18.27,
+      "id_univ": "336"
+    },
+    {
+      "id": "336019",
+      "name": "BAHASA DAN SASTRA  INGGRIS",
+      "type": "Sarjana",
+      "interest": "334",
+      "capacity": "108",
+      "acceptance_rate": 32.34,
+      "id_univ": "336"
+    },
+    {
+      "id": "336003",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "147",
+      "capacity": "43",
+      "acceptance_rate": 29.25,
+      "id_univ": "336"
+    },
+    {
+      "id": "336004",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "28",
+      "acceptance_rate": 84.85,
+      "id_univ": "336"
+    },
+    {
+      "id": "336014",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "582",
+      "capacity": "72",
+      "acceptance_rate": 12.37,
+      "id_univ": "336"
+    },
+    {
+      "id": "336017",
+      "name": "ILMU KOM. KONST. HUMAS",
+      "type": "Sarjana",
+      "interest": "494",
+      "capacity": "72",
+      "acceptance_rate": 14.57,
+      "id_univ": "336"
+    },
+    {
+      "id": "336018",
+      "name": "ILMU KOM. KONST. JURNALISTIK",
+      "type": "Sarjana",
+      "interest": "319",
+      "capacity": "72",
+      "acceptance_rate": 22.57,
+      "id_univ": "336"
+    },
+    {
+      "id": "336041",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "185",
+      "capacity": "48",
+      "acceptance_rate": 25.95,
+      "id_univ": "336"
+    },
+    {
+      "id": "336005",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "92",
+      "capacity": "36",
+      "acceptance_rate": 39.13,
+      "id_univ": "336"
+    },
+    {
+      "id": "336015",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "985",
+      "capacity": "91",
+      "acceptance_rate": 9.24,
+      "id_univ": "336"
+    },
+    {
+      "id": "336002",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "84",
+      "capacity": "36",
+      "acceptance_rate": 42.86,
+      "id_univ": "336"
+    },
+    {
+      "id": "336020",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "955",
+      "capacity": "93",
+      "acceptance_rate": 9.74,
+      "id_univ": "336"
+    },
+    {
+      "id": "336012",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "275",
+      "capacity": "80",
+      "acceptance_rate": 29.09,
+      "id_univ": "336"
+    },
+    {
+      "id": "336007",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "166",
+      "capacity": "36",
+      "acceptance_rate": 21.69,
+      "id_univ": "336"
+    },
+    {
+      "id": "336006",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "695",
+      "capacity": "55",
+      "acceptance_rate": 7.91,
+      "id_univ": "336"
+    }
+  ]
+}

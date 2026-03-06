@@ -1,0 +1,265 @@
+{
+  "data": [
+    {
+      "id": "385018",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Sarjana",
+      "interest": "1269",
+      "capacity": "140",
+      "acceptance_rate": 11.03,
+      "id_univ": "385"
+    },
+    {
+      "id": "385017",
+      "name": "ADMINISTRASI PUBLIK",
+      "type": "Sarjana",
+      "interest": "1013",
+      "capacity": "140",
+      "acceptance_rate": 13.82,
+      "id_univ": "385"
+    },
+    {
+      "id": "385001",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "646",
+      "capacity": "114",
+      "acceptance_rate": 17.65,
+      "id_univ": "385"
+    },
+    {
+      "id": "385002",
+      "name": "AGROTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "622",
+      "capacity": "116",
+      "acceptance_rate": 18.65,
+      "id_univ": "385"
+    },
+    {
+      "id": "385016",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "1087",
+      "capacity": "178",
+      "acceptance_rate": 16.38,
+      "id_univ": "385"
+    },
+    {
+      "id": "385008",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "475",
+      "capacity": "74",
+      "acceptance_rate": 15.58,
+      "id_univ": "385"
+    },
+    {
+      "id": "385028",
+      "name": "BAHASA INGGRIS UNTUK KOMUNIKASI BISNIS DAN PROFESIONAL",
+      "type": "Sarjana Terapan",
+      "interest": "915",
+      "capacity": "24",
+      "acceptance_rate": 2.62,
+      "id_univ": "385"
+    },
+    {
+      "id": "385027",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "646",
+      "capacity": "32",
+      "acceptance_rate": 4.95,
+      "id_univ": "385"
+    },
+    {
+      "id": "385025",
+      "name": "DESAIN INTERIOR",
+      "type": "Sarjana",
+      "interest": "127",
+      "capacity": "36",
+      "acceptance_rate": 28.35,
+      "id_univ": "385"
+    },
+    {
+      "id": "385011",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "372",
+      "capacity": "74",
+      "acceptance_rate": 19.89,
+      "id_univ": "385"
+    },
+    {
+      "id": "385014",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "610",
+      "capacity": "120",
+      "acceptance_rate": 19.67,
+      "id_univ": "385"
+    },
+    {
+      "id": "385024",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "41",
+      "capacity": "32",
+      "acceptance_rate": 78.05,
+      "id_univ": "385"
+    },
+    {
+      "id": "385020",
+      "name": "HUBUNGAN INTERNASIONAL",
+      "type": "Sarjana",
+      "interest": "417",
+      "capacity": "72",
+      "acceptance_rate": 17.27,
+      "id_univ": "385"
+    },
+    {
+      "id": "385021",
+      "name": "HUKUM",
+      "type": "Sarjana",
+      "interest": "1038",
+      "capacity": "158",
+      "acceptance_rate": 15.22,
+      "id_univ": "385"
+    },
+    {
+      "id": "385019",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "1302",
+      "capacity": "160",
+      "acceptance_rate": 12.29,
+      "id_univ": "385"
+    },
+    {
+      "id": "385006",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "742",
+      "capacity": "140",
+      "acceptance_rate": 18.87,
+      "id_univ": "385"
+    },
+    {
+      "id": "385029",
+      "name": "KEDOKTERAN",
+      "type": "Sarjana",
+      "interest": "590",
+      "capacity": "40",
+      "acceptance_rate": 6.78,
+      "id_univ": "385"
+    },
+    {
+      "id": "385023",
+      "name": "KEWIRAUSAHAAN",
+      "type": "Sarjana",
+      "interest": "469",
+      "capacity": "52",
+      "acceptance_rate": 11.09,
+      "id_univ": "385"
+    },
+    {
+      "id": "385026",
+      "name": "LINGUISTIK INDONESIA",
+      "type": "Sarjana",
+      "interest": "128",
+      "capacity": "24",
+      "acceptance_rate": 18.75,
+      "id_univ": "385"
+    },
+    {
+      "id": "385015",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "1243",
+      "capacity": "220",
+      "acceptance_rate": 17.7,
+      "id_univ": "385"
+    },
+    {
+      "id": "385022",
+      "name": "PARIWISATA",
+      "type": "Sarjana",
+      "interest": "478",
+      "capacity": "60",
+      "acceptance_rate": 12.55,
+      "id_univ": "385"
+    },
+    {
+      "id": "385012",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "384",
+      "capacity": "60",
+      "acceptance_rate": 15.63,
+      "id_univ": "385"
+    },
+    {
+      "id": "385007",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "769",
+      "capacity": "120",
+      "acceptance_rate": 15.6,
+      "id_univ": "385"
+    },
+    {
+      "id": "385004",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "1341",
+      "capacity": "120",
+      "acceptance_rate": 8.95,
+      "id_univ": "385"
+    },
+    {
+      "id": "385003",
+      "name": "TEKNIK KIMIA",
+      "type": "Sarjana",
+      "interest": "639",
+      "capacity": "120",
+      "acceptance_rate": 18.78,
+      "id_univ": "385"
+    },
+    {
+      "id": "385009",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "900",
+      "capacity": "80",
+      "acceptance_rate": 8.89,
+      "id_univ": "385"
+    },
+    {
+      "id": "385013",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "626",
+      "capacity": "60",
+      "acceptance_rate": 9.58,
+      "id_univ": "385"
+    },
+    {
+      "id": "385010",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "778",
+      "capacity": "80",
+      "acceptance_rate": 10.28,
+      "id_univ": "385"
+    },
+    {
+      "id": "385005",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "850",
+      "capacity": "78",
+      "acceptance_rate": 9.18,
+      "id_univ": "385"
+    }
+  ]
+}

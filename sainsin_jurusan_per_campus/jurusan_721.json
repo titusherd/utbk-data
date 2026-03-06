@@ -1,0 +1,454 @@
+{
+  "data": [
+    {
+      "id": "721016",
+      "name": "AGRIBISNIS",
+      "type": "Sarjana",
+      "interest": "94",
+      "capacity": "98",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721023",
+      "name": "AGROBISNIS PERIKANAN",
+      "type": "Sarjana",
+      "interest": "12",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721017",
+      "name": "AGROEKOTEKNOLOGI",
+      "type": "Sarjana",
+      "interest": "36",
+      "capacity": "38",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721031",
+      "name": "AGRONOMI",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721035",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "478",
+      "capacity": "158",
+      "acceptance_rate": 33.05,
+      "id_univ": "721"
+    },
+    {
+      "id": "721048",
+      "name": "ANTROPOLOGI SOSIAL",
+      "type": "Sarjana",
+      "interest": "27",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721008",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "120",
+      "capacity": "60",
+      "acceptance_rate": 50,
+      "id_univ": "721"
+    },
+    {
+      "id": "721014",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "36",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721021",
+      "name": "BUDIDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721033",
+      "name": "EKONOMI PEMBANGNAN",
+      "type": "Sarjana",
+      "interest": "109",
+      "capacity": "103",
+      "acceptance_rate": 94.5,
+      "id_univ": "721"
+    },
+    {
+      "id": "721027",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "747",
+      "capacity": "70",
+      "acceptance_rate": 9.37,
+      "id_univ": "721"
+    },
+    {
+      "id": "721013",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "35",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721037",
+      "name": "ILMU ADMINISTRASI BISNIS",
+      "type": "Sarjana",
+      "interest": "329",
+      "capacity": "63",
+      "acceptance_rate": 19.15,
+      "id_univ": "721"
+    },
+    {
+      "id": "721036",
+      "name": "ILMU ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "166",
+      "capacity": "63",
+      "acceptance_rate": 37.95,
+      "id_univ": "721"
+    },
+    {
+      "id": "721043",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "675",
+      "capacity": "350",
+      "acceptance_rate": 51.85,
+      "id_univ": "721"
+    },
+    {
+      "id": "721019",
+      "name": "ILMU KELAUTAN",
+      "type": "Sarjana",
+      "interest": "35",
+      "capacity": "75",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721004",
+      "name": "ILMU KEPERAWATAN",
+      "type": "Sarjana",
+      "interest": "632",
+      "capacity": "75",
+      "acceptance_rate": 11.87,
+      "id_univ": "721"
+    },
+    {
+      "id": "721003",
+      "name": "ILMU KESEHATAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "640",
+      "capacity": "138",
+      "acceptance_rate": 21.56,
+      "id_univ": "721"
+    },
+    {
+      "id": "721041",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "240",
+      "capacity": "63",
+      "acceptance_rate": 26.25,
+      "id_univ": "721"
+    },
+    {
+      "id": "721038",
+      "name": "ILMU PEMERINTAHAN",
+      "type": "Sarjana",
+      "interest": "158",
+      "capacity": "63",
+      "acceptance_rate": 39.87,
+      "id_univ": "721"
+    },
+    {
+      "id": "721042",
+      "name": "ILMU PERPUSTAKAAN",
+      "type": "Sarjana",
+      "interest": "18",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721039",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "67",
+      "capacity": "45",
+      "acceptance_rate": 67.16,
+      "id_univ": "721"
+    },
+    {
+      "id": "721047",
+      "name": "ILMU SEJARAH",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721030",
+      "name": "ILMU TANAH",
+      "type": "Sarjana",
+      "interest": "12",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721026",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "560",
+      "capacity": "80",
+      "acceptance_rate": 14.29,
+      "id_univ": "721"
+    },
+    {
+      "id": "721025",
+      "name": "KEHUTANAN",
+      "type": "Sarjana",
+      "interest": "40",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721015",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "23",
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721034",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "787",
+      "capacity": "200",
+      "acceptance_rate": 25.41,
+      "id_univ": "721"
+    },
+    {
+      "id": "721020",
+      "name": "MANAJEMEN SUMBERDAYA PERAIRAN",
+      "type": "Sarjana",
+      "interest": "19",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721012",
+      "name": "MATEMATIKA",
+      "type": "Sarjana",
+      "interest": "20",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721024",
+      "name": "PEMANFAATAN SUMBERDAYA PERIKANAN",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721001",
+      "name": "PENDIDIKAN DOKTER",
+      "type": "Sarjana",
+      "interest": "1582",
+      "capacity": "100",
+      "acceptance_rate": 6.32,
+      "id_univ": "721"
+    },
+    {
+      "id": "721002",
+      "name": "PENDIDIKAN DOKTER GIGI",
+      "type": "Sarjana",
+      "interest": "479",
+      "capacity": "25",
+      "acceptance_rate": 5.22,
+      "id_univ": "721"
+    },
+    {
+      "id": "721009",
+      "name": "PERENCANAAN WILAYAH DAN KOTA",
+      "type": "Sarjana",
+      "interest": "94",
+      "capacity": "55",
+      "acceptance_rate": 58.51,
+      "id_univ": "721"
+    },
+    {
+      "id": "721018",
+      "name": "PETERNAKAN",
+      "type": "Sarjana",
+      "interest": "48",
+      "capacity": "75",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721032",
+      "name": "PROTEKSI TANAMAN",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721044",
+      "name": "SASTRA INDONESIA",
+      "type": "Sarjana",
+      "interest": "16",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721045",
+      "name": "SASTRA INGGRIS",
+      "type": "Sarjana",
+      "interest": "116",
+      "capacity": "60",
+      "acceptance_rate": 51.72,
+      "id_univ": "721"
+    },
+    {
+      "id": "721046",
+      "name": "SASTRA JERMAN",
+      "type": "Sarjana",
+      "interest": "12",
+      "capacity": "23",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721029",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "206",
+      "capacity": "60",
+      "acceptance_rate": 29.13,
+      "id_univ": "721"
+    },
+    {
+      "id": "721040",
+      "name": "SOSIOLOGI",
+      "type": "Sarjana",
+      "interest": "34",
+      "capacity": "45",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721005",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "151",
+      "capacity": "60",
+      "acceptance_rate": 39.74,
+      "id_univ": "721"
+    },
+    {
+      "id": "721051",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "157",
+      "capacity": "25",
+      "acceptance_rate": 15.92,
+      "id_univ": "721"
+    },
+    {
+      "id": "721028",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "92",
+      "capacity": "40",
+      "acceptance_rate": 43.48,
+      "id_univ": "721"
+    },
+    {
+      "id": "721006",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "108",
+      "capacity": "45",
+      "acceptance_rate": 41.67,
+      "id_univ": "721"
+    },
+    {
+      "id": "721052",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "30",
+      "acceptance_rate": -1,
+      "id_univ": "721"
+    },
+    {
+      "id": "721010",
+      "name": "TEKNIK PERTANIAN",
+      "type": "Sarjana",
+      "interest": "66",
+      "capacity": "60",
+      "acceptance_rate": 90.91,
+      "id_univ": "721"
+    },
+    {
+      "id": "721007",
+      "name": "TEKNIK SIPIL",
+      "type": "Sarjana",
+      "interest": "378",
+      "capacity": "90",
+      "acceptance_rate": 23.81,
+      "id_univ": "721"
+    },
+    {
+      "id": "721022",
+      "name": "TEKNOLOGI HASIL PERIKANAN",
+      "type": "Sarjana",
+      "interest": "4",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "721"
+    },
+    {
+      "id": "721011",
+      "name": "TEKNOLOGI PANGAN",
+      "type": "Sarjana",
+      "interest": "48",
+      "capacity": "38",
+      "acceptance_rate": 79.17,
+      "id_univ": "721"
+    }
+  ]
+}

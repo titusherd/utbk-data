@@ -1,0 +1,274 @@
+{
+  "data": [
+    {
+      "id": "324014",
+      "name": "AKUNTANSI",
+      "type": "Sarjana",
+      "interest": "2254",
+      "capacity": "160",
+      "acceptance_rate": 7.1,
+      "id_univ": "324"
+    },
+    {
+      "id": "324026",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "2606",
+      "capacity": "60",
+      "acceptance_rate": 2.3,
+      "id_univ": "324"
+    },
+    {
+      "id": "324031",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "15",
+      "acceptance_rate": -1,
+      "id_univ": "324"
+    },
+    {
+      "id": "324018",
+      "name": "EKONOMI PEMBANGUNAN",
+      "type": "Sarjana",
+      "interest": "1085",
+      "capacity": "60",
+      "acceptance_rate": 5.53,
+      "id_univ": "324"
+    },
+    {
+      "id": "324019",
+      "name": "EKONOMI SYARIAH",
+      "type": "Sarjana",
+      "interest": "760",
+      "capacity": "60",
+      "acceptance_rate": 7.89,
+      "id_univ": "324"
+    },
+    {
+      "id": "324011",
+      "name": "FARMASI",
+      "type": "Sarjana",
+      "interest": "1126",
+      "capacity": "30",
+      "acceptance_rate": 2.66,
+      "id_univ": "324"
+    },
+    {
+      "id": "324022",
+      "name": "FISIOTERAPI",
+      "type": "Diploma Tiga",
+      "interest": "3007",
+      "capacity": "35",
+      "acceptance_rate": 1.16,
+      "id_univ": "324"
+    },
+    {
+      "id": "324012",
+      "name": "FISIOTERAPI",
+      "type": "Sarjana",
+      "interest": "880",
+      "capacity": "35",
+      "acceptance_rate": 3.98,
+      "id_univ": "324"
+    },
+    {
+      "id": "324009",
+      "name": "GIZI",
+      "type": "Sarjana",
+      "interest": "1165",
+      "capacity": "70",
+      "acceptance_rate": 6.01,
+      "id_univ": "324"
+    },
+    {
+      "id": "324015",
+      "name": "HUBUNGAN INTERNASIONAL",
+      "type": "Sarjana",
+      "interest": "1264",
+      "capacity": "120",
+      "acceptance_rate": 9.49,
+      "id_univ": "324"
+    },
+    {
+      "id": "324017",
+      "name": "HUKUM",
+      "type": "Sarjana",
+      "interest": "2762",
+      "capacity": "240",
+      "acceptance_rate": 8.69,
+      "id_univ": "324"
+    },
+    {
+      "id": "324032",
+      "name": "HUKUM BISNIS",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "40",
+      "acceptance_rate": -1,
+      "id_univ": "324"
+    },
+    {
+      "id": "324016",
+      "name": "ILMU KOMUNIKASI",
+      "type": "Sarjana",
+      "interest": "3832",
+      "capacity": "180",
+      "acceptance_rate": 4.7,
+      "id_univ": "324"
+    },
+    {
+      "id": "324020",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "928",
+      "capacity": "100",
+      "acceptance_rate": 10.78,
+      "id_univ": "324"
+    },
+    {
+      "id": "324004",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "1442",
+      "capacity": "105",
+      "acceptance_rate": 7.28,
+      "id_univ": "324"
+    },
+    {
+      "id": "324029",
+      "name": "KAJIAN FILM, TELEVISI, DAN MEDIA",
+      "type": "Sarjana",
+      "interest": "974",
+      "capacity": "20",
+      "acceptance_rate": 2.05,
+      "id_univ": "324"
+    },
+    {
+      "id": "324006",
+      "name": "KEDOKTERAN",
+      "type": "Sarjana",
+      "interest": "2138",
+      "capacity": "103",
+      "acceptance_rate": 4.82,
+      "id_univ": "324"
+    },
+    {
+      "id": "324021",
+      "name": "KEPERAWATAN",
+      "type": "Diploma Tiga",
+      "interest": "3162",
+      "capacity": "35",
+      "acceptance_rate": 1.11,
+      "id_univ": "324"
+    },
+    {
+      "id": "324007",
+      "name": "KEPERAWATAN",
+      "type": "Sarjana",
+      "interest": "1407",
+      "capacity": "70",
+      "acceptance_rate": 4.98,
+      "id_univ": "324"
+    },
+    {
+      "id": "324008",
+      "name": "KESEHATAN MASYARAKAT",
+      "type": "Sarjana",
+      "interest": "2063",
+      "capacity": "105",
+      "acceptance_rate": 5.09,
+      "id_univ": "324"
+    },
+    {
+      "id": "324013",
+      "name": "MANAJEMEN",
+      "type": "Sarjana",
+      "interest": "2386",
+      "capacity": "160",
+      "acceptance_rate": 6.71,
+      "id_univ": "324"
+    },
+    {
+      "id": "324025",
+      "name": "PERBANKAN DAN KEUANGAN",
+      "type": "Diploma Tiga",
+      "interest": "2578",
+      "capacity": "60",
+      "acceptance_rate": 2.33,
+      "id_univ": "324"
+    },
+    {
+      "id": "324030",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "334",
+      "capacity": "18",
+      "acceptance_rate": 5.39,
+      "id_univ": "324"
+    },
+    {
+      "id": "324028",
+      "name": "SAINS INFORMASI",
+      "type": "Sarjana",
+      "interest": "651",
+      "capacity": "60",
+      "acceptance_rate": 9.22,
+      "id_univ": "324"
+    },
+    {
+      "id": "324024",
+      "name": "SISTEM INFORMASI",
+      "type": "Diploma Tiga",
+      "interest": "3829",
+      "capacity": "70",
+      "acceptance_rate": 1.83,
+      "id_univ": "324"
+    },
+    {
+      "id": "324005",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "1844",
+      "capacity": "105",
+      "acceptance_rate": 5.69,
+      "id_univ": "324"
+    },
+    {
+      "id": "324010",
+      "name": "TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "761",
+      "capacity": "60",
+      "acceptance_rate": 7.88,
+      "id_univ": "324"
+    },
+    {
+      "id": "324003",
+      "name": "TEKNIK INDUSTRI",
+      "type": "Sarjana",
+      "interest": "1744",
+      "capacity": "70",
+      "acceptance_rate": 4.01,
+      "id_univ": "324"
+    },
+    {
+      "id": "324001",
+      "name": "TEKNIK MESIN",
+      "type": "Sarjana",
+      "interest": "1000",
+      "capacity": "70",
+      "acceptance_rate": 7,
+      "id_univ": "324"
+    },
+    {
+      "id": "324002",
+      "name": "TEKNIK PERKAPALAN",
+      "type": "Sarjana",
+      "interest": "658",
+      "capacity": "35",
+      "acceptance_rate": 5.32,
+      "id_univ": "324"
+    }
+  ]
+}

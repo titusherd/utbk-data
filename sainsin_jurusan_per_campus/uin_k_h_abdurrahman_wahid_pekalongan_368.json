@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "368001",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "137",
+      "capacity": "59",
+      "acceptance_rate": 43.07,
+      "id_univ": "368"
+    },
+    {
+      "id": "368004",
+      "name": "HUKUM BISNIS",
+      "type": "Sarjana",
+      "interest": null,
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "368"
+    },
+    {
+      "id": "368003",
+      "name": "INFORMATIKA",
+      "type": "Sarjana",
+      "interest": "103",
+      "capacity": "59",
+      "acceptance_rate": 57.28,
+      "id_univ": "368"
+    },
+    {
+      "id": "368002",
+      "name": "SAINS DATA",
+      "type": "Sarjana",
+      "interest": "17",
+      "capacity": "40",
+      "acceptance_rate": 100,
+      "id_univ": "368"
+    }
+  ]
+}

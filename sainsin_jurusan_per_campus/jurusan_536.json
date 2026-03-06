@@ -1,0 +1,184 @@
+{
+  "data": [
+    {
+      "id": "536011",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "492",
+      "capacity": "90",
+      "acceptance_rate": 18.29,
+      "id_univ": "536"
+    },
+    {
+      "id": "536014",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "174",
+      "capacity": "45",
+      "acceptance_rate": 25.86,
+      "id_univ": "536"
+    },
+    {
+      "id": "536005",
+      "name": "AKUNTANSI LEMBAGA KEUANGAN SYARIAH",
+      "type": "Sarjana Terapan",
+      "interest": "130",
+      "capacity": "30",
+      "acceptance_rate": 23.08,
+      "id_univ": "536"
+    },
+    {
+      "id": "536017",
+      "name": "ALAT BERAT",
+      "type": "Diploma Tiga",
+      "interest": "94",
+      "capacity": "27",
+      "acceptance_rate": 28.72,
+      "id_univ": "536"
+    },
+    {
+      "id": "536006",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "227",
+      "capacity": "60",
+      "acceptance_rate": 26.43,
+      "id_univ": "536"
+    },
+    {
+      "id": "536019",
+      "name": "ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "25",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "536"
+    },
+    {
+      "id": "536008",
+      "name": "KOMPUTERISASI AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "31",
+      "capacity": "30",
+      "acceptance_rate": 96.77,
+      "id_univ": "536"
+    },
+    {
+      "id": "536010",
+      "name": "MANAJEMEN INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "183",
+      "capacity": "75",
+      "acceptance_rate": 40.98,
+      "id_univ": "536"
+    },
+    {
+      "id": "536004",
+      "name": "SISTEM INFORMASI KOTA CERDAS",
+      "type": "Sarjana Terapan",
+      "interest": "70",
+      "capacity": "30",
+      "acceptance_rate": 42.86,
+      "id_univ": "536"
+    },
+    {
+      "id": "536001",
+      "name": "TEKNIK BANGUNAN RAWA",
+      "type": "Sarjana Terapan",
+      "interest": "18",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "536"
+    },
+    {
+      "id": "536018",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Diploma Tiga",
+      "interest": "374",
+      "capacity": "75",
+      "acceptance_rate": 20.05,
+      "id_univ": "536"
+    },
+    {
+      "id": "536009",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "51",
+      "capacity": "60",
+      "acceptance_rate": 100,
+      "id_univ": "536"
+    },
+    {
+      "id": "536012",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "82",
+      "capacity": "45",
+      "acceptance_rate": 54.88,
+      "id_univ": "536"
+    },
+    {
+      "id": "536016",
+      "name": "TEKNIK PERTAMBANGAN",
+      "type": "Diploma Tiga",
+      "interest": "435",
+      "capacity": "75",
+      "acceptance_rate": 17.24,
+      "id_univ": "536"
+    },
+    {
+      "id": "536015",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "245",
+      "capacity": "75",
+      "acceptance_rate": 30.61,
+      "id_univ": "536"
+    },
+    {
+      "id": "536007",
+      "name": "TEKNOLOGI REKAYASA GEOMATIKA DAN SURVEI",
+      "type": "Sarjana Terapan",
+      "interest": "29",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "536"
+    },
+    {
+      "id": "536002",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "40",
+      "capacity": "30",
+      "acceptance_rate": 75,
+      "id_univ": "536"
+    },
+    {
+      "id": "536020",
+      "name": "TEKNOLOGI REKAYASA OTOMASI",
+      "type": "Sarjana Terapan",
+      "interest": "4",
+      "capacity": "15",
+      "acceptance_rate": 100,
+      "id_univ": "536"
+    },
+    {
+      "id": "536013",
+      "name": "TEKNOLOGI REKAYASA OTOMOTIF",
+      "type": "Sarjana Terapan",
+      "interest": "33",
+      "capacity": "45",
+      "acceptance_rate": 100,
+      "id_univ": "536"
+    },
+    {
+      "id": "536003",
+      "name": "TEKNOLOGI REKAYASA PEMBANGKIT ENERGI",
+      "type": "Sarjana Terapan",
+      "interest": "20",
+      "capacity": "30",
+      "acceptance_rate": 100,
+      "id_univ": "536"
+    }
+  ]
+}

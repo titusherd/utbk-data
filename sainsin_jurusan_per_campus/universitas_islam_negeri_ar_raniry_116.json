@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": "116003",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "35",
+      "capacity": "60",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116009",
+      "name": "BIMBINGAN KONSELING",
+      "type": "Sarjana",
+      "interest": "106",
+      "capacity": "80",
+      "acceptance_rate": 75.47,
+      "id_univ": "116"
+    },
+    {
+      "id": "116005",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "15",
+      "capacity": "10",
+      "acceptance_rate": 66.67,
+      "id_univ": "116"
+    },
+    {
+      "id": "116015",
+      "name": "ILMU ADMINISTRASI NEGARA",
+      "type": "Sarjana",
+      "interest": "75",
+      "capacity": "84",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116013",
+      "name": "ILMU EKONOMI",
+      "type": "Sarjana",
+      "interest": "98",
+      "capacity": "80",
+      "acceptance_rate": 81.63,
+      "id_univ": "116"
+    },
+    {
+      "id": "116008",
+      "name": "ILMU HUKUM",
+      "type": "Sarjana",
+      "interest": "116",
+      "capacity": "94",
+      "acceptance_rate": 81.03,
+      "id_univ": "116"
+    },
+    {
+      "id": "116010",
+      "name": "ILMU PERPUSTAKAAN",
+      "type": "Sarjana",
+      "interest": "40",
+      "capacity": "70",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116014",
+      "name": "ILMU POLITIK",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "14",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116017",
+      "name": "KESEJAHTERAAN SOSIAL",
+      "type": "Sarjana",
+      "interest": "17",
+      "capacity": "14",
+      "acceptance_rate": 82.35,
+      "id_univ": "116"
+    },
+    {
+      "id": "116006",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "3",
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116001",
+      "name": "PENDIDIKAN TEKNIK ELEKTRO",
+      "type": "Sarjana",
+      "interest": "13",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116002",
+      "name": "PENDIDIKAN TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "58",
+      "capacity": "60",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116016",
+      "name": "PSIKOLOGI",
+      "type": "Sarjana",
+      "interest": "138",
+      "capacity": "108",
+      "acceptance_rate": 78.26,
+      "id_univ": "116"
+    },
+    {
+      "id": "116018",
+      "name": "TEKNIK FISIKA",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "10",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116004",
+      "name": "TEKNIK LINGKUNGAN",
+      "type": "Sarjana",
+      "interest": "35",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "116"
+    },
+    {
+      "id": "116007",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": "170",
+      "capacity": "80",
+      "acceptance_rate": 47.06,
+      "id_univ": "116"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "id": "454008",
+      "name": "BISNIS DAN LOGISTIK MARITIM",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "48",
+      "acceptance_rate": 100,
+      "id_univ": "454"
+    },
+    {
+      "id": "454005",
+      "name": "NAUTIKA",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "29",
+      "acceptance_rate": 100,
+      "id_univ": "454"
+    },
+    {
+      "id": "454009",
+      "name": "NAUTIKA",
+      "type": "Diploma Tiga",
+      "interest": null,
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "454"
+    },
+    {
+      "id": "454010",
+      "name": "TEKNIKA",
+      "type": "Diploma Tiga",
+      "interest": null,
+      "capacity": "29",
+      "acceptance_rate": 100,
+      "id_univ": "454"
+    },
+    {
+      "id": "454007",
+      "name": "TEKNOLOGI REKAYASA MEKATRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "36",
+      "acceptance_rate": 100,
+      "id_univ": "454"
+    },
+    {
+      "id": "454006",
+      "name": "TEKNOLOGI REKAYASA PERMESINAN KAPAL",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "29",
+      "acceptance_rate": 100,
+      "id_univ": "454"
+    },
+    {
+      "id": "454004",
+      "name": "TRANSPORTASI LAUT",
+      "type": "Sarjana Terapan",
+      "interest": "542",
+      "capacity": "60",
+      "acceptance_rate": 11.07,
+      "id_univ": "454"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "id": "563002",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "215",
+      "capacity": "46",
+      "acceptance_rate": 21.4,
+      "id_univ": "563"
+    },
+    {
+      "id": "563006",
+      "name": "ALAT BERAT",
+      "type": "Diploma Tiga",
+      "interest": "210",
+      "capacity": "50",
+      "acceptance_rate": 23.81,
+      "id_univ": "563"
+    },
+    {
+      "id": "563005",
+      "name": "PENGELOLAAN PERHOTELAN",
+      "type": "Sarjana Terapan",
+      "interest": "90",
+      "capacity": "45",
+      "acceptance_rate": 50,
+      "id_univ": "563"
+    },
+    {
+      "id": "563009",
+      "name": "PERBANKAN DAN KEUANGAN DIGITAL",
+      "type": "Sarjana Terapan",
+      "interest": "189",
+      "capacity": "60",
+      "acceptance_rate": 31.75,
+      "id_univ": "563"
+    },
+    {
+      "id": "563008",
+      "name": "TATA BOGA",
+      "type": "Diploma Tiga",
+      "interest": "185",
+      "capacity": "60",
+      "acceptance_rate": 32.43,
+      "id_univ": "563"
+    },
+    {
+      "id": "563004",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "139",
+      "capacity": "50",
+      "acceptance_rate": 35.97,
+      "id_univ": "563"
+    },
+    {
+      "id": "563007",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "330",
+      "capacity": "50",
+      "acceptance_rate": 15.15,
+      "id_univ": "563"
+    },
+    {
+      "id": "563003",
+      "name": "TEKNOLOGI LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "67",
+      "capacity": "25",
+      "acceptance_rate": 37.31,
+      "id_univ": "563"
+    },
+    {
+      "id": "563001",
+      "name": "TEKNOLOGI REKAYASA KONSTRUKSI JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "96",
+      "capacity": "37",
+      "acceptance_rate": 38.54,
+      "id_univ": "563"
+    },
+    {
+      "id": "563010",
+      "name": "TEKNOLOGI REKAYASA MANUFAKTUR",
+      "type": "Sarjana Terapan",
+      "interest": null,
+      "capacity": "37",
+      "acceptance_rate": 100,
+      "id_univ": "563"
+    }
+  ]
+}

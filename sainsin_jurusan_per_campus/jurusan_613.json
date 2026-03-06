@@ -1,0 +1,166 @@
+{
+  "data": [
+    {
+      "id": "613014",
+      "name": "ANIMASI",
+      "type": "Sarjana Terapan",
+      "interest": "57",
+      "capacity": "38",
+      "acceptance_rate": 66.67,
+      "id_univ": "613"
+    },
+    {
+      "id": "613016",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "27",
+      "acceptance_rate": -1,
+      "id_univ": "613"
+    },
+    {
+      "id": "613018",
+      "name": "BAHASA DAN KEBUDAYAAN INGGRIS",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "20",
+      "acceptance_rate": -1,
+      "id_univ": "613"
+    },
+    {
+      "id": "613017",
+      "name": "BISNIS DIGITAL",
+      "type": "Sarjana",
+      "interest": "-1",
+      "capacity": "28",
+      "acceptance_rate": -1,
+      "id_univ": "613"
+    },
+    {
+      "id": "613006",
+      "name": "DESAIN INTERIOR",
+      "type": "Sarjana",
+      "interest": "80",
+      "capacity": "59",
+      "acceptance_rate": 73.75,
+      "id_univ": "613"
+    },
+    {
+      "id": "613007",
+      "name": "DESAIN KOMUNIKASI VISUAL",
+      "type": "Sarjana",
+      "interest": "264",
+      "capacity": "104",
+      "acceptance_rate": 39.39,
+      "id_univ": "613"
+    },
+    {
+      "id": "613011",
+      "name": "DESAIN MODE",
+      "type": "Sarjana Terapan",
+      "interest": "56",
+      "capacity": "46",
+      "acceptance_rate": 82.14,
+      "id_univ": "613"
+    },
+    {
+      "id": "613013",
+      "name": "DESAIN PRODUK",
+      "type": "Sarjana",
+      "interest": "26",
+      "capacity": "20",
+      "acceptance_rate": 76.92,
+      "id_univ": "613"
+    },
+    {
+      "id": "613009",
+      "name": "FOTOGRAFI",
+      "type": "Sarjana",
+      "interest": "46",
+      "capacity": "34",
+      "acceptance_rate": 73.91,
+      "id_univ": "613"
+    },
+    {
+      "id": "613008",
+      "name": "KRIYA",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "8",
+      "acceptance_rate": 80,
+      "id_univ": "613"
+    },
+    {
+      "id": "613004",
+      "name": "MUSIK",
+      "type": "Sarjana",
+      "interest": "37",
+      "capacity": "32",
+      "acceptance_rate": 86.49,
+      "id_univ": "613"
+    },
+    {
+      "id": "613003",
+      "name": "PENDIDIKAN SENI PERTUNJUKAN",
+      "type": "Sarjana",
+      "interest": "21",
+      "capacity": "46",
+      "acceptance_rate": 100,
+      "id_univ": "613"
+    },
+    {
+      "id": "613012",
+      "name": "PRODUKSI FILM DAN TELEVISI",
+      "type": "Sarjana Terapan",
+      "interest": "82",
+      "capacity": "43",
+      "acceptance_rate": 52.44,
+      "id_univ": "613"
+    },
+    {
+      "id": "613002",
+      "name": "SENI KARAWITAN",
+      "type": "Sarjana",
+      "interest": "8",
+      "capacity": "28",
+      "acceptance_rate": 100,
+      "id_univ": "613"
+    },
+    {
+      "id": "613005",
+      "name": "SENI MURNI",
+      "type": "Sarjana",
+      "interest": "38",
+      "capacity": "32",
+      "acceptance_rate": 84.21,
+      "id_univ": "613"
+    },
+    {
+      "id": "613010",
+      "name": "SENI PEDALANGAN",
+      "type": "Sarjana",
+      "interest": "1",
+      "capacity": "6",
+      "acceptance_rate": 100,
+      "id_univ": "613"
+    },
+    {
+      "id": "613001",
+      "name": "TARI",
+      "type": "Sarjana",
+      "interest": "33",
+      "capacity": "30",
+      "acceptance_rate": 90.91,
+      "id_univ": "613"
+    },
+    {
+      "id": "613015",
+      "name": "TEATER",
+      "type": "Sarjana",
+      "interest": "4",
+      "capacity": "6",
+      "acceptance_rate": 100,
+      "id_univ": "613"
+    }
+  ]
+}

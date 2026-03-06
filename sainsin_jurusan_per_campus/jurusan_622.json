@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "id": "622001",
+      "name": "HUKUM BISNIS",
+      "type": "Sarjana",
+      "interest": "58",
+      "capacity": "28",
+      "acceptance_rate": 48.28,
+      "id_univ": "622"
+    },
+    {
+      "id": "622002",
+      "name": "KEWIRAUSAHAAN",
+      "type": "Sarjana",
+      "interest": "48",
+      "capacity": "24",
+      "acceptance_rate": 50,
+      "id_univ": "622"
+    },
+    {
+      "id": "622003",
+      "name": "TEKNOLOGI INFORMASI",
+      "type": "Sarjana",
+      "interest": null,
+      "capacity": "24",
+      "acceptance_rate": 100,
+      "id_univ": "622"
+    }
+  ]
+}

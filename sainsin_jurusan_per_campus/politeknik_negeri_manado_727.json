@@ -1,0 +1,184 @@
+{
+  "data": [
+    {
+      "id": "727012",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "107",
+      "capacity": "25",
+      "acceptance_rate": 23.36,
+      "id_univ": "727"
+    },
+    {
+      "id": "727019",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "80",
+      "capacity": "25",
+      "acceptance_rate": 31.25,
+      "id_univ": "727"
+    },
+    {
+      "id": "727006",
+      "name": "AKUNTANSI KEUANGAN",
+      "type": "Sarjana Terapan",
+      "interest": "71",
+      "capacity": "75",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727011",
+      "name": "AKUNTANSI PERPAJAKAN",
+      "type": "Sarjana Terapan",
+      "interest": "57",
+      "capacity": "50",
+      "acceptance_rate": 87.72,
+      "id_univ": "727"
+    },
+    {
+      "id": "727016",
+      "name": "EKOWISATA BAWAH LAUT",
+      "type": "Diploma Tiga",
+      "interest": "10",
+      "capacity": "13",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727001",
+      "name": "KONSTRUKSI BANGUNAN GEDUNG",
+      "type": "Sarjana Terapan",
+      "interest": "28",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727007",
+      "name": "MANAJEMEN BISNIS",
+      "type": "Sarjana Terapan",
+      "interest": "209",
+      "capacity": "100",
+      "acceptance_rate": 47.85,
+      "id_univ": "727"
+    },
+    {
+      "id": "727020",
+      "name": "MANAJEMEN PARIWISATA GLOBAL",
+      "type": "Sarjana Terapan",
+      "interest": "21",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727015",
+      "name": "MANAJEMEN PEMASARAN",
+      "type": "Diploma Tiga",
+      "interest": "26",
+      "capacity": "25",
+      "acceptance_rate": 96.15,
+      "id_univ": "727"
+    },
+    {
+      "id": "727010",
+      "name": "PARIWISATA",
+      "type": "Diploma Tiga",
+      "interest": "75",
+      "capacity": "25",
+      "acceptance_rate": 33.33,
+      "id_univ": "727"
+    },
+    {
+      "id": "727008",
+      "name": "PERHOTELAN",
+      "type": "Sarjana Terapan",
+      "interest": "45",
+      "capacity": "63",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727004",
+      "name": "TEKNIK INFORMATIKA",
+      "type": "Sarjana Terapan",
+      "interest": "188",
+      "capacity": "100",
+      "acceptance_rate": 53.19,
+      "id_univ": "727"
+    },
+    {
+      "id": "727002",
+      "name": "TEKNIK JALAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "25",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727014",
+      "name": "TEKNIK KOMPUTER",
+      "type": "Diploma Tiga",
+      "interest": "89",
+      "capacity": "38",
+      "acceptance_rate": 42.7,
+      "id_univ": "727"
+    },
+    {
+      "id": "727003",
+      "name": "TEKNIK LISTRIK",
+      "type": "Sarjana Terapan",
+      "interest": "32",
+      "capacity": "63",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727018",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "17",
+      "capacity": "38",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727005",
+      "name": "TEKNIK MESIN PRODUKSI DAN PERAWATAN",
+      "type": "Sarjana Terapan",
+      "interest": "34",
+      "capacity": "75",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727009",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "105",
+      "capacity": "25",
+      "acceptance_rate": 23.81,
+      "id_univ": "727"
+    },
+    {
+      "id": "727013",
+      "name": "TEKNOLOGI REKAYASA MEKATRONIKA",
+      "type": "Sarjana Terapan",
+      "interest": "8",
+      "capacity": "50",
+      "acceptance_rate": 100,
+      "id_univ": "727"
+    },
+    {
+      "id": "727017",
+      "name": "USAHA PERJALANAN WISATA",
+      "type": "Diploma Tiga",
+      "interest": "14",
+      "capacity": "13",
+      "acceptance_rate": 92.86,
+      "id_univ": "727"
+    }
+  ]
+}

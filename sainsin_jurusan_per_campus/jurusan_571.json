@@ -1,0 +1,13 @@
+{
+  "data": [
+    {
+      "id": "571001",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "25",
+      "capacity": "32",
+      "acceptance_rate": 100,
+      "id_univ": "571"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": "641014",
+      "name": "ADMINISTRASI BISNIS",
+      "type": "Diploma Tiga",
+      "interest": "420",
+      "capacity": "45",
+      "acceptance_rate": 10.71,
+      "id_univ": "641"
+    },
+    {
+      "id": "641016",
+      "name": "AKUNTANSI",
+      "type": "Diploma Tiga",
+      "interest": "410",
+      "capacity": "60",
+      "acceptance_rate": 14.63,
+      "id_univ": "641"
+    },
+    {
+      "id": "641006",
+      "name": "AKUNTANSI SEKTOR PUBLIK",
+      "type": "Sarjana Terapan",
+      "interest": "446",
+      "capacity": "105",
+      "acceptance_rate": 23.54,
+      "id_univ": "641"
+    },
+    {
+      "id": "641005",
+      "name": "MANAJEMEN PERUSAHAAN",
+      "type": "Sarjana Terapan",
+      "interest": "505",
+      "capacity": "120",
+      "acceptance_rate": 23.76,
+      "id_univ": "641"
+    },
+    {
+      "id": "641012",
+      "name": "MESIN OTOMOTIF",
+      "type": "Diploma Tiga",
+      "interest": "76",
+      "capacity": "39",
+      "acceptance_rate": 51.32,
+      "id_univ": "641"
+    },
+    {
+      "id": "641001",
+      "name": "PERANCANGAN JALAN DAN JEMBATAN",
+      "type": "Sarjana Terapan",
+      "interest": "281",
+      "capacity": "52",
+      "acceptance_rate": 18.51,
+      "id_univ": "641"
+    },
+    {
+      "id": "641007",
+      "name": "PERHOTELAN",
+      "type": "Sarjana Terapan",
+      "interest": "229",
+      "capacity": "88",
+      "acceptance_rate": 38.43,
+      "id_univ": "641"
+    },
+    {
+      "id": "641010",
+      "name": "TEKNIK ELEKTRONIKA",
+      "type": "Diploma Tiga",
+      "interest": "95",
+      "capacity": "30",
+      "acceptance_rate": 31.58,
+      "id_univ": "641"
+    },
+    {
+      "id": "641004",
+      "name": "TEKNIK INSTALASI LISTRIK",
+      "type": "Sarjana Terapan",
+      "interest": "204",
+      "capacity": "45",
+      "acceptance_rate": 22.06,
+      "id_univ": "641"
+    },
+    {
+      "id": "641013",
+      "name": "TEKNIK KOMPUTER DAN JARINGAN",
+      "type": "Diploma Tiga",
+      "interest": "570",
+      "capacity": "75",
+      "acceptance_rate": 13.16,
+      "id_univ": "641"
+    },
+    {
+      "id": "641011",
+      "name": "TEKNIK LISTRIK",
+      "type": "Diploma Tiga",
+      "interest": "99",
+      "capacity": "45",
+      "acceptance_rate": 45.45,
+      "id_univ": "641"
+    },
+    {
+      "id": "641015",
+      "name": "TEKNIK MESIN",
+      "type": "Diploma Tiga",
+      "interest": "95",
+      "capacity": "39",
+      "acceptance_rate": 41.05,
+      "id_univ": "641"
+    },
+    {
+      "id": "641003",
+      "name": "TEKNIK MESIN PRODUKSI DAN PERAWATAN",
+      "type": "Sarjana Terapan",
+      "interest": "66",
+      "capacity": "39",
+      "acceptance_rate": 59.09,
+      "id_univ": "641"
+    },
+    {
+      "id": "641002",
+      "name": "TEKNIK PERANCANGAN IRIGASI DAN PENANGANAN PANTAI",
+      "type": "Sarjana Terapan",
+      "interest": "68",
+      "capacity": "52",
+      "acceptance_rate": 76.47,
+      "id_univ": "641"
+    },
+    {
+      "id": "641009",
+      "name": "TEKNIK SIPIL",
+      "type": "Diploma Tiga",
+      "interest": "348",
+      "capacity": "39",
+      "acceptance_rate": 11.21,
+      "id_univ": "641"
+    },
+    {
+      "id": "641008",
+      "name": "USAHA PERJALANAN WISATA",
+      "type": "Sarjana Terapan",
+      "interest": "188",
+      "capacity": "88",
+      "acceptance_rate": 46.81,
+      "id_univ": "641"
+    }
+  ]
+}

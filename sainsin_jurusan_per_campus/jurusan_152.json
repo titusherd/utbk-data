@@ -1,0 +1,76 @@
+{
+  "data": [
+    {
+      "id": "152007",
+      "name": "ARSITEKTUR",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    },
+    {
+      "id": "152005",
+      "name": "BIOLOGI",
+      "type": "Sarjana",
+      "interest": "10",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    },
+    {
+      "id": "152003",
+      "name": "FISIKA",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    },
+    {
+      "id": "152008",
+      "name": "KEDOKTERAN",
+      "type": "Sarjana",
+      "interest": null,
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    },
+    {
+      "id": "152002",
+      "name": "KIMIA",
+      "type": "Sarjana",
+      "interest": "2",
+      "capacity": "12",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    },
+    {
+      "id": "152006",
+      "name": "SAINS INFORMASI GEOGRAFI",
+      "type": "Sarjana",
+      "interest": "11",
+      "capacity": "20",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    },
+    {
+      "id": "152001",
+      "name": "SISTEM INFORMASI",
+      "type": "Sarjana",
+      "interest": "93",
+      "capacity": "125",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    },
+    {
+      "id": "152004",
+      "name": "STATISTIKA",
+      "type": "Sarjana",
+      "interest": "9",
+      "capacity": "25",
+      "acceptance_rate": 100,
+      "id_univ": "152"
+    }
+  ]
+}
